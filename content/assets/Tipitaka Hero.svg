@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 400" width="1600" height="400">
+  <defs>
+    <linearGradient id="tipitakaBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0e0a05"/>
+      <stop offset="50%" stop-color="#181007"/>
+      <stop offset="100%" stop-color="#261708"/>
+    </linearGradient>
+    <linearGradient id="goldTitle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="60%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#fef08a"/>
+    </linearGradient>
+    <radialGradient id="wheelGlow" cx="85%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.35"/>
+      <stop offset="40%" stop-color="#d97706" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#181007" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Frame Background -->
+  <rect x="0" y="0" width="1600" height="400" rx="24" fill="url(#tipitakaBg)"/>
+  <rect x="2" y="2" width="1596" height="396" rx="22" fill="none" stroke="#78350f" stroke-opacity="0.4" stroke-width="2"/>
+
+  <!-- Radiant Canonical Glow -->
+  <rect x="0" y="0" width="1600" height="400" rx="24" fill="url(#wheelGlow)"/>
+
+  <!-- Left: Category / Metadata Chip -->
+  <g transform="translate(100, 52)">
+    <rect x="0" y="0" width="310" height="36" rx="10" fill="#2d1a08" stroke="#d97706" stroke-width="1.5"/>
+    <circle cx="20" cy="18" r="5" fill="#f59e0b"/>
+    <text x="36" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="800" fill="#fde68a" letter-spacing="1">PĀḶI CANONICAL CORPUS</text>
+  </g>
+
+  <!-- Title & Subtitle Hierarchy -->
+  <text x="100" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="56" font-weight="900" fill="url(#goldTitle)" letter-spacing="1">TIPIṬAKA</text>
+  <text x="104" y="196" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="28" font-weight="700" fill="#fbbf24">Sutta Piṭaka · Vinaya Piṭaka · Abhidhamma Piṭaka</text>
+  <text x="104" y="240" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="28" font-weight="400" fill="#fed7aa">The root word of the Buddha: interleaved Pāḷi text, classical commentaries, and sub-commentaries.</text>
+
+  <!-- Three Baskets Indicator Cards (Bottom Left) -->
+  <g transform="translate(104, 280)">
+    <!-- Basket 1: Sutta -->
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="230" height="46" rx="10" fill="#1c1208" stroke="#d97706" stroke-width="1.5"/>
+      <circle cx="22" cy="23" r="5" fill="#f59e0b"/>
+      <text x="38" y="31" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="700" fill="#fde68a">SUTTA PIṬAKA</text>
+    </g>
+
+    <!-- Basket 2: Vinaya -->
+    <g transform="translate(250, 0)">
+      <rect x="0" y="0" width="240" height="46" rx="10" fill="#1c1208" stroke="#d97706" stroke-width="1.5"/>
+      <circle cx="22" cy="23" r="5" fill="#f59e0b"/>
+      <text x="38" y="31" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="700" fill="#fde68a">VINAYA PIṬAKA</text>
+    </g>
+
+    <!-- Basket 3: Abhidhamma -->
+    <g transform="translate(510, 0)">
+      <rect x="0" y="0" width="310" height="46" rx="10" fill="#1c1208" stroke="#d97706" stroke-width="1.5"/>
+      <circle cx="22" cy="23" r="5" fill="#f59e0b"/>
+      <text x="38" y="31" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="700" fill="#fde68a">ABHIDHAMMA PIṬAKA</text>
+    </g>
+  </g>
+
+  <!-- Right: Stylized Golden Dhammacakka (Wheel of Dhamma) Motif -->
+  <g transform="translate(1330, 200)" opacity="0.9">
+    <!-- Outer aura rings -->
+    <circle cx="0" cy="0" r="145" fill="none" stroke="#f59e0b" stroke-width="1" stroke-dasharray="4 8" opacity="0.4"/>
+    <circle cx="0" cy="0" r="125" fill="none" stroke="#f59e0b" stroke-width="3" opacity="0.8"/>
+    <circle cx="0" cy="0" r="110" fill="none" stroke="#fbbf24" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="38" fill="#2d1a08" stroke="#f59e0b" stroke-width="3"/>
+    <circle cx="0" cy="0" r="14" fill="#fbbf24"/>
+
+    <!-- 8 Noble Spokes of the Dhammacakka -->
+    <!-- Spoke 1 (0 deg) -->
+    <line x1="0" y1="-38" x2="0" y2="-110" stroke="#f59e0b" stroke-width="4.5" stroke-linecap="round"/>
+    <!-- Spoke 2 (45 deg) -->
+    <line x1="27" y1="-27" x2="78" y2="-78" stroke="#f59e0b" stroke-width="4.5" stroke-linecap="round"/>
+    <!-- Spoke 3 (90 deg) -->
+    <line x1="38" y1="0" x2="110" y2="0" stroke="#f59e0b" stroke-width="4.5" stroke-linecap="round"/>
+    <!-- Spoke 4 (135 deg) -->
+    <line x1="27" y1="27" x2="78" y2="78" stroke="#f59e0b" stroke-width="4.5" stroke-linecap="round"/>
+    <!-- Spoke 5 (180 deg) -->
+    <line x1="0" y1="38" x2="0" y2="110" stroke="#f59e0b" stroke-width="4.5" stroke-linecap="round"/>
+    <!-- Spoke 6 (225 deg) -->
+    <line x1="-27" y1="27" x2="-78" y2="78" stroke="#f59e0b" stroke-width="4.5" stroke-linecap="round"/>
+    <!-- Spoke 7 (270 deg) -->
+    <line x1="-38" y1="0" x2="-110" y2="0" stroke="#f59e0b" stroke-width="4.5" stroke-linecap="round"/>
+    <!-- Spoke 8 (315 deg) -->
+    <line x1="-27" y1="-27" x2="-78" y2="-78" stroke="#f59e0b" stroke-width="4.5" stroke-linecap="round"/>
+
+    <!-- Perimeter Pearl Accents -->
+    <circle cx="0" cy="-125" r="4.5" fill="#fef08a"/>
+    <circle cx="88" cy="-88" r="4.5" fill="#fef08a"/>
+    <circle cx="125" cy="0" r="4.5" fill="#fef08a"/>
+    <circle cx="88" cy="88" r="4.5" fill="#fef08a"/>
+    <circle cx="0" cy="125" r="4.5" fill="#fef08a"/>
+    <circle cx="-88" cy="88" r="4.5" fill="#fef08a"/>
+    <circle cx="-125" cy="0" r="4.5" fill="#fef08a"/>
+    <circle cx="-88" cy="-88" r="4.5" fill="#fef08a"/>
+  </g>
+</svg>

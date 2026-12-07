@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1400" width="1400" height="1400">
+  <defs>
+    <radialGradient id="mapBg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#14101e"/>
+      <stop offset="60%" stop-color="#090710"/>
+      <stop offset="100%" stop-color="#030206"/>
+    </radialGradient>
+    <radialGradient id="centerGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.32"/>
+      <stop offset="65%" stop-color="#d97706" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background Canvas -->
+  <rect width="1400" height="1400" rx="24" fill="url(#mapBg)"/>
+  <rect x="2" y="2" width="1396" height="1396" rx="22" fill="none" stroke="#251c38" stroke-width="2"/>
+
+  <!-- Orbital Rings -->
+  <circle cx="700" cy="700" r="130" fill="none" stroke="#231a33" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <circle cx="700" cy="700" r="225" fill="none" stroke="#231a33" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <path d="M 776.95 488.57 A 225 225 0 0 1 844.15 527.24 L 783.28 600.18 A 130 130 0 0 0 744.46 577.84 Z" fill="#231505" stroke="#d97706" stroke-width="2" opacity="0.95"/>
+  <text x="788.78" y="545.72" text-anchor="middle" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="800" fill="#f59e0b">☸️ 4 Truths</text>
+  <path d="M 855.85 537.71 A 225 225 0 0 1 923.56 674.61 L 829.17 685.33 A 130 130 0 0 0 790.04 606.23 Z" fill="#042017" stroke="#059669" stroke-width="2" opacity="0.95"/>
+  <text x="859.55" y="621.08" text-anchor="middle" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="800" fill="#10b981">🧘 Meditation</text>
+  <path d="M 924.79 690.26 A 225 225 0 0 1 899.97 803.13 L 815.54 759.58 A 130 130 0 0 0 829.88 694.37 Z" fill="#061c2b" stroke="#0284c7" stroke-width="2" opacity="0.95"/>
+  <text x="873.85" y="738.22" text-anchor="middle" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="800" fill="#38bdf8">🔍 Wisdom</text>
+  <path d="M 892.29 816.82 A 225 225 0 0 1 855.85 862.29 L 790.04 793.77 A 130 130 0 0 0 811.10 767.50 Z" fill="#141a24" stroke="#64748b" stroke-width="2" opacity="0.95"/>
+  <text x="838.88" y="811.34" text-anchor="middle" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="800" fill="#94a3b8">🌫️ Obstructs</text>
+  <path d="M 844.15 872.76 A 225 225 0 0 1 776.95 911.43 L 744.46 822.16 A 130 130 0 0 0 783.28 799.82 Z" fill="#240812" stroke="#e11d48" stroke-width="2" opacity="0.95"/>
+  <text x="788.78" y="854.28" text-anchor="middle" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="800" fill="#f43f5e">🌅 Awakening</text>
+  <path d="M 623.05 911.43 A 225 225 0 0 1 553.93 871.14 L 615.61 798.88 A 130 130 0 0 0 655.54 822.16 Z" fill="#240919" stroke="#db2777" stroke-width="2" opacity="0.95"/>
+  <text x="610.36" y="853.78" text-anchor="middle" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="800" fill="#ec4899">🤲 Ethics</text>
+  <path d="M 542.35 860.54 A 225 225 0 0 1 505.46 813.04 L 587.60 765.31 A 130 130 0 0 0 608.91 792.75 Z" fill="#1a092b" stroke="#a855f7" stroke-width="2" opacity="0.95"/>
+  <text x="559.43" y="809.20" text-anchor="middle" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="800" fill="#c084fc">🌀 Kamma</text>
+  <path d="M 498.05 799.20 A 225 225 0 0 1 542.35 539.46 L 608.91 607.25 A 130 130 0 0 0 583.32 757.31 Z" fill="#221904" stroke="#ca8a04" stroke-width="2" opacity="0.95"/>
+  <text x="524.53" y="670.07" text-anchor="middle" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="800" fill="#eab308">📜 The Lists</text>
+  <path d="M 553.93 528.86 A 225 225 0 0 1 623.05 488.57 L 655.54 577.84 A 130 130 0 0 0 615.61 601.12 Z" fill="#0d102e" stroke="#6366f1" stroke-width="2" opacity="0.95"/>
+  <text x="610.36" y="546.22" text-anchor="middle" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="800" fill="#818cf8">📚 People</text>
+  <path d="M 787.56 488.40 C 867.56 488.40, 880 75.0, 960 75.0" fill="none" stroke="#d97706" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="960" cy="75.0" r="15.69" fill="#f59e0b" fill-opacity="0.9" stroke="#d97706" stroke-width="1.8"/>
+  <text x="995" y="75.0" text-anchor="start" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc">Four Noble Truths <tspan fill="#f59e0b">[118]</tspan></text>
+  <path d="M 805.53 496.76 C 885.53 496.76, 880 126.5, 960 126.5" fill="none" stroke="#d97706" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="960" cy="126.5" r="16.57" fill="#f59e0b" fill-opacity="0.9" stroke="#d97706" stroke-width="1.8"/>
+  <text x="995" y="126.5" text-anchor="start" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc">Eightfold Path <tspan fill="#f59e0b">[143]</tspan></text>
+  <path d="M 822.70 506.65 C 902.70 506.65, 880 178.0, 960 178.0" fill="none" stroke="#d97706" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="960" cy="178.0" r="9.26" fill="#f59e0b" fill-opacity="0.9" stroke="#d97706" stroke-width="1.8"/>
+  <text x="995" y="178.0" text-anchor="start" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc">Right View <tspan fill="#f59e0b">[8]</tspan></text>
+  <path d="M 838.96 517.98 C 918.96 517.98, 880 229.5, 960 229.5" fill="none" stroke="#d97706" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="960" cy="229.5" r="9.12" fill="#f59e0b" fill-opacity="0.9" stroke="#d97706" stroke-width="1.8"/>
+  <text x="995" y="229.5" text-anchor="start" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc">Right Effort <tspan fill="#f59e0b">[7]</tspan></text>
+  <path d="M 865.61 541.85 C 945.61 541.85, 880 281.0, 960 281.0" fill="none" stroke="#059669" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="960" cy="281.0" r="13.79" fill="#10b981" fill-opacity="0.9" stroke="#059669" stroke-width="1.8"/>
+  <text x="995" y="281.0" text-anchor="start" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc">Jhāna <tspan fill="#10b981">[72]</tspan></text>
+  <path d="M 878.67 556.76 C 958.67 556.76, 880 332.5, 960 332.5" fill="none" stroke="#059669" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="960" cy="332.5" r="8.96" fill="#10b981" fill-opacity="0.9" stroke="#059669" stroke-width="1.8"/>
+  <text x="995" y="332.5" text-anchor="start" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc">Samatha &amp; Vipassanā <tspan fill="#10b981">[6]</tspan></text>
+  <path d="M 890.38 572.74 C 970.38 572.74, 880 384.0, 960 384.0" fill="none" stroke="#059669" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="960" cy="384.0" r="13.79" fill="#10b981" fill-opacity="0.9" stroke="#059669" stroke-width="1.8"/>
+  <text x="995" y="384.0" text-anchor="start" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc">Satipaṭṭhāna <tspan fill="#10b981">[72]</tspan></text>
+  <path d="M 900.67 589.68 C 980.67 589.68, 880 435.5, 960 435.5" fill="none" stroke="#059669" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="960" cy="435.5" r="10.84" fill="#10b981" fill-opacity="0.9" stroke="#059669" stroke-width="1.8"/>
+  <text x="995" y="435.5" text-anchor="start" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc">Ānāpānasati <tspan fill="#10b981">[23]</tspan></text>
+  <path d="M 909.46 607.44 C 989.46 607.44, 880 487.0, 960 487.0" fill="none" stroke="#059669" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="960" cy="487.0" r="8.79" fill="#10b981" fill-opacity="0.9" stroke="#059669" stroke-width="1.8"/>
+  <text x="995" y="487.0" text-anchor="start" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc">Body Mindfulness <tspan fill="#10b981">[5]</tspan></text>
+  <path d="M 916.68 625.90 C 996.68 625.90, 880 538.5, 960 538.5" fill="none" stroke="#059669" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="960" cy="538.5" r="10.10" fill="#10b981" fill-opacity="0.9" stroke="#059669" stroke-width="1.8"/>
+  <text x="995" y="538.5" text-anchor="start" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc">Brahmavihāras <tspan fill="#10b981">[15]</tspan></text>
+  <path d="M 922.27 644.91 C 1002.27 644.91, 880 590.0, 960 590.0" fill="none" stroke="#059669" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="960" cy="590.0" r="9.26" fill="#10b981" fill-opacity="0.9" stroke="#059669" stroke-width="1.8"/>
+  <text x="995" y="590.0" text-anchor="start" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc">Recollections <tspan fill="#10b981">[8]</tspan></text>
+  <path d="M 926.21 664.33 C 1006.21 664.33, 880 641.5, 960 641.5" fill="none" stroke="#059669" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="960" cy="641.5" r="12.06" fill="#10b981" fill-opacity="0.9" stroke="#059669" stroke-width="1.8"/>
+  <text x="995" y="641.5" text-anchor="start" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc">Psychic Bases <tspan fill="#10b981">[40]</tspan></text>
+  <path d="M 929.00 700.00 C 1009.00 700.00, 880 693.0, 960 693.0" fill="none" stroke="#0284c7" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="960" cy="693.0" r="14.46" fill="#38bdf8" fill-opacity="0.9" stroke="#0284c7" stroke-width="1.8"/>
+  <text x="995" y="693.0" text-anchor="start" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc">Dependent Origination <tspan fill="#38bdf8">[87]</tspan></text>
+  <path d="M 928.14 719.80 C 1008.14 719.80, 880 744.5, 960 744.5" fill="none" stroke="#0284c7" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="960" cy="744.5" r="17.46" fill="#38bdf8" fill-opacity="0.9" stroke="#0284c7" stroke-width="1.8"/>
+  <text x="995" y="744.5" text-anchor="start" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc">Aggregates <tspan fill="#38bdf8">[171]</tspan></text>
+  <path d="M 925.58 739.45 C 1005.58 739.45, 880 796.0, 960 796.0" fill="none" stroke="#0284c7" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="960" cy="796.0" r="18.65" fill="#38bdf8" fill-opacity="0.9" stroke="#0284c7" stroke-width="1.8"/>
+  <text x="995" y="796.0" text-anchor="start" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc">Sense Bases <tspan fill="#38bdf8">[212]</tspan></text>
+  <path d="M 921.32 758.81 C 1001.32 758.81, 880 847.5, 960 847.5" fill="none" stroke="#0284c7" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="960" cy="847.5" r="8.79" fill="#38bdf8" fill-opacity="0.9" stroke="#0284c7" stroke-width="1.8"/>
+  <text x="995" y="847.5" text-anchor="start" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc">Three Marks <tspan fill="#38bdf8">[5]</tspan></text>
+  <path d="M 915.41 777.72 C 995.41 777.72, 880 899.0, 960 899.0" fill="none" stroke="#0284c7" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="960" cy="899.0" r="12.77" fill="#38bdf8" fill-opacity="0.9" stroke="#0284c7" stroke-width="1.8"/>
+  <text x="995" y="899.0" text-anchor="start" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc">Not-Self <tspan fill="#38bdf8">[52]</tspan></text>
+  <path d="M 907.88 796.05 C 987.88 796.05, 880 950.5, 960 950.5" fill="none" stroke="#0284c7" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="960" cy="950.5" r="8.96" fill="#38bdf8" fill-opacity="0.9" stroke="#0284c7" stroke-width="1.8"/>
+  <text x="995" y="950.5" text-anchor="start" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc">Emptiness <tspan fill="#38bdf8">[6]</tspan></text>
+  <path d="M 890.38 827.26 C 970.38 827.26, 880 1002.0, 960 1002.0" fill="none" stroke="#64748b" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="960" cy="1002.0" r="11.45" fill="#94a3b8" fill-opacity="0.9" stroke="#64748b" stroke-width="1.8"/>
+  <text x="995" y="1002.0" text-anchor="start" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc">Hindrances <tspan fill="#94a3b8">[31]</tspan></text>
+  <path d="M 878.67 843.24 C 958.67 843.24, 880 1053.5, 960 1053.5" fill="none" stroke="#64748b" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="960" cy="1053.5" r="11.73" fill="#94a3b8" fill-opacity="0.9" stroke="#64748b" stroke-width="1.8"/>
+  <text x="995" y="1053.5" text-anchor="start" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc">Fetters <tspan fill="#94a3b8">[35]</tspan></text>
+  <path d="M 865.61 858.15 C 945.61 858.15, 880 1105.0, 960 1105.0" fill="none" stroke="#64748b" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="960" cy="1105.0" r="11.08" fill="#94a3b8" fill-opacity="0.9" stroke="#64748b" stroke-width="1.8"/>
+  <text x="995" y="1105.0" text-anchor="start" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc">Taints <tspan fill="#94a3b8">[26]</tspan></text>
+  <path d="M 838.96 882.02 C 918.96 882.02, 880 1156.5, 960 1156.5" fill="none" stroke="#e11d48" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="960" cy="1156.5" r="14.84" fill="#f43f5e" fill-opacity="0.9" stroke="#e11d48" stroke-width="1.8"/>
+  <text x="995" y="1156.5" text-anchor="start" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc">Awakening Factors <tspan fill="#f43f5e">[96]</tspan></text>
+  <path d="M 822.70 893.35 C 902.70 893.35, 880 1208.0, 960 1208.0" fill="none" stroke="#e11d48" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="960" cy="1208.0" r="14.76" fill="#f43f5e" fill-opacity="0.9" stroke="#e11d48" stroke-width="1.8"/>
+  <text x="995" y="1208.0" text-anchor="start" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc">Faculties &amp; Powers <tspan fill="#f43f5e">[94]</tspan></text>
+  <path d="M 805.53 903.24 C 885.53 903.24, 880 1259.5, 960 1259.5" fill="none" stroke="#e11d48" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="960" cy="1259.5" r="14.92" fill="#f43f5e" fill-opacity="0.9" stroke="#e11d48" stroke-width="1.8"/>
+  <text x="995" y="1259.5" text-anchor="start" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc">Stages of Awakening <tspan fill="#f43f5e">[98]</tspan></text>
+  <path d="M 787.56 911.60 C 867.56 911.60, 880 1311.0, 960 1311.0" fill="none" stroke="#e11d48" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="960" cy="1311.0" r="11.53" fill="#f43f5e" fill-opacity="0.9" stroke="#e11d48" stroke-width="1.8"/>
+  <text x="995" y="1311.0" text-anchor="start" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc">Nibbāna <tspan fill="#f43f5e">[32]</tspan></text>
+  <path d="M 612.14 911.48 C 532.14 911.48, 520 75.0, 440 75.0" fill="none" stroke="#db2777" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="440" cy="75.0" r="13.40" fill="#ec4899" fill-opacity="0.9" stroke="#db2777" stroke-width="1.8"/>
+  <text x="405" y="75.0" text-anchor="end" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc"><tspan fill="#ec4899">[64]</tspan> Precepts &amp; Virtue</text>
+  <path d="M 593.62 902.79 C 513.62 902.79, 520 126.5, 440 126.5" fill="none" stroke="#db2777" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="440" cy="126.5" r="10.30" fill="#ec4899" fill-opacity="0.9" stroke="#db2777" stroke-width="1.8"/>
+  <text x="405" y="126.5" text-anchor="end" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc"><tspan fill="#ec4899">[17]</tspan> Right Speech</text>
+  <path d="M 575.95 892.49 C 495.95 892.49, 520 178.0, 440 178.0" fill="none" stroke="#db2777" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="440" cy="178.0" r="11.73" fill="#ec4899" fill-opacity="0.9" stroke="#db2777" stroke-width="1.8"/>
+  <text x="405" y="178.0" text-anchor="end" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc"><tspan fill="#ec4899">[35]</tspan> Generosity</text>
+  <path d="M 559.27 880.65 C 479.27 880.65, 520 229.5, 440 229.5" fill="none" stroke="#db2777" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="440" cy="229.5" r="9.88" fill="#ec4899" fill-opacity="0.9" stroke="#db2777" stroke-width="1.8"/>
+  <text x="405" y="229.5" text-anchor="end" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc"><tspan fill="#ec4899">[13]</tspan> Householder Life</text>
+  <path d="M 532.41 856.06 C 452.41 856.06, 520 281.0, 440 281.0" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="440" cy="281.0" r="12.37" fill="#c084fc" fill-opacity="0.9" stroke="#a855f7" stroke-width="1.8"/>
+  <text x="405" y="281.0" text-anchor="end" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc"><tspan fill="#c084fc">[45]</tspan> Kamma</text>
+  <path d="M 519.15 840.48 C 439.15 840.48, 520 332.5, 440 332.5" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="440" cy="332.5" r="13.97" fill="#c084fc" fill-opacity="0.9" stroke="#a855f7" stroke-width="1.8"/>
+  <text x="405" y="332.5" text-anchor="end" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc"><tspan fill="#c084fc">[76]</tspan> Rebirth &amp; Realms</text>
+  <path d="M 507.34 823.78 C 427.34 823.78, 520 384.0, 440 384.0" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="440" cy="384.0" r="9.40" fill="#c084fc" fill-opacity="0.9" stroke="#a855f7" stroke-width="1.8"/>
+  <text x="405" y="384.0" text-anchor="end" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc"><tspan fill="#c084fc">[9]</tspan> Cosmology</text>
+  <path d="M 490.15 791.68 C 410.15 791.68, 520 435.5, 440 435.5" fill="none" stroke="#ca8a04" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="440" cy="435.5" r="8.60" fill="#eab308" fill-opacity="0.9" stroke="#ca8a04" stroke-width="1.8"/>
+  <text x="405" y="435.5" text-anchor="end" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc"><tspan fill="#eab308">[4]</tspan> Triple Gem &amp; Refuge</text>
+  <path d="M 482.81 772.59 C 402.81 772.59, 520 487.0, 440 487.0" fill="none" stroke="#ca8a04" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="440" cy="487.0" r="8.13" fill="#eab308" fill-opacity="0.9" stroke="#ca8a04" stroke-width="1.8"/>
+  <text x="405" y="487.0" text-anchor="end" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc"><tspan fill="#eab308">[2]</tspan> 10 Wholesome Actions</text>
+  <path d="M 477.20 752.91 C 397.20 752.91, 520 538.5, 440 538.5" fill="none" stroke="#ca8a04" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="440" cy="538.5" r="11.80" fill="#eab308" fill-opacity="0.9" stroke="#ca8a04" stroke-width="1.8"/>
+  <text x="405" y="538.5" text-anchor="end" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc"><tspan fill="#eab308">[36]</tspan> Three Roots</text>
+  <path d="M 473.36 732.82 C 393.36 732.82, 520 590.0, 440 590.0" fill="none" stroke="#ca8a04" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="440" cy="590.0" r="9.77" fill="#eab308" fill-opacity="0.9" stroke="#ca8a04" stroke-width="1.8"/>
+  <text x="405" y="590.0" text-anchor="end" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc"><tspan fill="#eab308">[12]</tspan> Three Trainings</text>
+  <path d="M 471.34 712.46 C 391.34 712.46, 520 641.5, 440 641.5" fill="none" stroke="#ca8a04" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="440" cy="641.5" r="13.84" fill="#eab308" fill-opacity="0.9" stroke="#ca8a04" stroke-width="1.8"/>
+  <text x="405" y="641.5" text-anchor="end" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc"><tspan fill="#eab308">[73]</tspan> Feeling (Vedanā)</text>
+  <path d="M 471.14 692.01 C 391.14 692.01, 520 693.0, 440 693.0" fill="none" stroke="#ca8a04" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="440" cy="693.0" r="12.93" fill="#eab308" fill-opacity="0.9" stroke="#ca8a04" stroke-width="1.8"/>
+  <text x="405" y="693.0" text-anchor="end" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc"><tspan fill="#eab308">[55]</tspan> The Elements</text>
+  <path d="M 472.77 671.62 C 392.77 671.62, 520 744.5, 440 744.5" fill="none" stroke="#ca8a04" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="440" cy="744.5" r="9.12" fill="#eab308" fill-opacity="0.9" stroke="#ca8a04" stroke-width="1.8"/>
+  <text x="405" y="744.5" text-anchor="end" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc"><tspan fill="#eab308">[7]</tspan> Four Nutriments</text>
+  <path d="M 476.21 651.45 C 396.21 651.45, 520 796.0, 440 796.0" fill="none" stroke="#ca8a04" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="440" cy="796.0" r="8.13" fill="#eab308" fill-opacity="0.9" stroke="#ca8a04" stroke-width="1.8"/>
+  <text x="405" y="796.0" text-anchor="end" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc"><tspan fill="#eab308">[2]</tspan> 8 Worldly Conditions</text>
+  <path d="M 481.43 631.67 C 401.43 631.67, 520 847.5, 440 847.5" fill="none" stroke="#ca8a04" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="440" cy="847.5" r="9.40" fill="#eab308" fill-opacity="0.9" stroke="#ca8a04" stroke-width="1.8"/>
+  <text x="405" y="847.5" text-anchor="end" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc"><tspan fill="#eab308">[9]</tspan> Underlying Tendencies</text>
+  <path d="M 488.40 612.44 C 408.40 612.44, 520 899.0, 440 899.0" fill="none" stroke="#ca8a04" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="440" cy="899.0" r="12.54" fill="#eab308" fill-opacity="0.9" stroke="#ca8a04" stroke-width="1.8"/>
+  <text x="405" y="899.0" text-anchor="end" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc"><tspan fill="#eab308">[48]</tspan> Formless Attainments</text>
+  <path d="M 497.06 593.91 C 417.06 593.91, 520 950.5, 440 950.5" fill="none" stroke="#ca8a04" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="440" cy="950.5" r="8.39" fill="#eab308" fill-opacity="0.9" stroke="#ca8a04" stroke-width="1.8"/>
+  <text x="405" y="950.5" text-anchor="end" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc"><tspan fill="#eab308">[3]</tspan> Kindness (Saṅgaha)</text>
+  <path d="M 507.34 576.22 C 427.34 576.22, 520 1002.0, 440 1002.0" fill="none" stroke="#ca8a04" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="440" cy="1002.0" r="8.39" fill="#eab308" fill-opacity="0.9" stroke="#ca8a04" stroke-width="1.8"/>
+  <text x="405" y="1002.0" text-anchor="end" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc"><tspan fill="#eab308">[3]</tspan> Noble Treasures</text>
+  <path d="M 519.15 559.52 C 439.15 559.52, 520 1053.5, 440 1053.5" fill="none" stroke="#ca8a04" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="440" cy="1053.5" r="8.13" fill="#eab308" fill-opacity="0.9" stroke="#ca8a04" stroke-width="1.8"/>
+  <text x="405" y="1053.5" text-anchor="end" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc"><tspan fill="#eab308">[2]</tspan> 37 Qualities</text>
+  <path d="M 532.41 543.94 C 452.41 543.94, 520 1105.0, 440 1105.0" fill="none" stroke="#ca8a04" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="440" cy="1105.0" r="9.88" fill="#eab308" fill-opacity="0.9" stroke="#ca8a04" stroke-width="1.8"/>
+  <text x="405" y="1105.0" text-anchor="end" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc"><tspan fill="#eab308">[13]</tspan> Uposatha</text>
+  <path d="M 559.27 519.35 C 479.27 519.35, 520 1156.5, 440 1156.5" fill="none" stroke="#6366f1" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="440" cy="1156.5" r="9.40" fill="#818cf8" fill-opacity="0.9" stroke="#6366f1" stroke-width="1.8"/>
+  <text x="405" y="1156.5" text-anchor="end" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc"><tspan fill="#818cf8">[9]</tspan> The Similes</text>
+  <path d="M 575.95 507.51 C 495.95 507.51, 520 1208.0, 440 1208.0" fill="none" stroke="#6366f1" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="440" cy="1208.0" r="11.60" fill="#818cf8" fill-opacity="0.9" stroke="#6366f1" stroke-width="1.8"/>
+  <text x="405" y="1208.0" text-anchor="end" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc"><tspan fill="#818cf8">[33]</tspan> Saṅgha &amp; Monastics</text>
+  <path d="M 593.62 497.21 C 513.62 497.21, 520 1259.5, 440 1259.5" fill="none" stroke="#6366f1" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="440" cy="1259.5" r="11.45" fill="#818cf8" fill-opacity="0.9" stroke="#6366f1" stroke-width="1.8"/>
+  <text x="405" y="1259.5" text-anchor="end" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc"><tspan fill="#818cf8">[31]</tspan> Women in Suttas</text>
+  <path d="M 612.14 488.52 C 532.14 488.52, 520 1311.0, 440 1311.0" fill="none" stroke="#6366f1" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.45"/>
+  <circle cx="440" cy="1311.0" r="10.20" fill="#818cf8" fill-opacity="0.9" stroke="#6366f1" stroke-width="1.8"/>
+  <text x="405" y="1311.0" text-anchor="end" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#f8fafc"><tspan fill="#818cf8">[16]</tspan> The Buddha's Life</text>
+
+  <!-- Center Hub -->
+  <circle cx="700" cy="700" r="120" fill="url(#centerGlow)"/>
+  <circle cx="700" cy="700" r="100" fill="#160e04" stroke="#d97706" stroke-width="3"/>
+  <circle cx="700" cy="700" r="90" fill="none" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+  <g transform="translate(700, 700)">
+    <circle cx="0" cy="-35" r="20" fill="#2d1a08" stroke="#f59e0b" stroke-width="2"/>
+    <circle cx="0" cy="-35" r="6" fill="#fbbf24"/>
+    <line x1="0" y1="-55" x2="0" y2="-15" stroke="#f59e0b" stroke-width="2"/>
+    <line x1="-20" y1="-35" x2="20" y2="-35" stroke="#f59e0b" stroke-width="2"/>
+    <line x1="-14" y1="-49" x2="14" y2="-21" stroke="#f59e0b" stroke-width="2"/>
+    <line x1="-14" y1="-21" x2="14" y2="-49" stroke="#f59e0b" stroke-width="2"/>
+    
+    <text y="14" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="900" fill="#fde68a" letter-spacing="1">DHAMMA MAP</text>
+    <text y="42" text-anchor="middle" font-family="ui-monospace, monospace" font-size="25" font-weight="700" fill="#f59e0b">2,262 SUTTAS</text>
+    <text y="68" text-anchor="middle" font-family="ui-monospace, monospace" font-size="25" font-weight="600" fill="#fed7aa">50 CONCEPTS</text>
+  </g>
+</svg>

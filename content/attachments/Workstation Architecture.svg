@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 620" width="760" height="620">
+  <defs>
+    <style>
+      .bg { fill: #070d12; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 18px; font-weight: 800; fill: #f0fdfa; letter-spacing: 0.5px; }
+      .subtitle { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13.5px; font-weight: 500; fill: #5eead4; }
+      
+      .col-header { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14.5px; font-weight: 700; fill: #f8fafc; }
+      .col-tag { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12px; font-weight: 600; fill: #2dd4bf; }
+      
+      .item-title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; font-weight: 700; fill: #e2e8f0; }
+      .item-sub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13.5px; font-weight: 400; fill: #94a3b8; }
+      
+      .footer-label { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12.5px; font-weight: 700; fill: #2dd4bf; }
+      .footer-text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13.5px; font-weight: 500; fill: #cbd5e1; }
+    </style>
+    
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0f2023" />
+      <stop offset="100%" stop-color="#091417" />
+    </linearGradient>
+    
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#115e59" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#0f2023" stop-opacity="0.1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Frame Background -->
+  <rect class="bg" width="760" height="620" rx="16" />
+  <rect x="2" y="2" width="756" height="616" rx="14" fill="none" stroke="#134e4a" stroke-opacity="0.4" stroke-width="2" />
+
+  <!-- Top Hero Header -->
+  <g transform="translate(24, 24)">
+    <rect width="712" height="62" rx="10" fill="url(#headerGrad)" stroke="#115e59" stroke-width="1.2" />
+    <circle cx="28" cy="31" r="14" fill="#0d9488" fill-opacity="0.25" />
+    <text x="28" y="36" text-anchor="middle" font-size="14" fill="#2dd4bf">☸</text>
+    <text class="title" x="54" y="29">DHAMMA PRACTICE WORKSTATION</text>
+    <text class="subtitle" x="54" y="49">Architecture of canonical texts, exegesis, doctrinal maps, and practice tools</text>
+  </g>
+
+  <!-- ROW 1 (y: 102, height: 236) -->
+
+  <!-- Card 1: Three Layers of Text -->
+  <g transform="translate(24, 102)">
+    <rect width="224" height="236" rx="10" fill="url(#cardGrad)" stroke="#134e4a" stroke-width="1.2" />
+    <!-- Header banner -->
+    <rect x="10" y="10" width="204" height="34" rx="6" fill="#132a2e" />
+    <text class="col-header" x="20" y="32">Three Layers of Text</text>
+    
+    <!-- Item 1 -->
+    <text class="item-title" x="14" y="66">Mūla (Root Texts)</text>
+    <text class="item-sub" x="14" y="85">Pali + Sujato English</text>
+    <line x1="14" y1="96" x2="210" y2="96" stroke="#1e3a3f" stroke-width="1" />
+    
+    <!-- Item 2 -->
+    <text class="item-title" x="14" y="118">Aṭṭhakathā (Exegesis)</text>
+    <text class="item-sub" x="14" y="137">Classical Pali commentary</text>
+    <line x1="14" y1="148" x2="210" y2="148" stroke="#1e3a3f" stroke-width="1" />
+
+    <!-- Item 3 -->
+    <text class="item-title" x="14" y="170">Ṭīkā (Sub-commentary)</text>
+    <text class="item-sub" x="14" y="189">Scholastic Pali clarifications</text>
+    <line x1="14" y1="200" x2="210" y2="200" stroke="#1e3a3f" stroke-width="1" />
+
+    <text class="col-tag" x="14" y="220">INTERLEAVED CMD+R VIEW</text>
+  </g>
+
+  <!-- Card 2: Doctrinal Navigation -->
+  <g transform="translate(268, 102)">
+    <rect width="224" height="236" rx="10" fill="url(#cardGrad)" stroke="#134e4a" stroke-width="1.2" />
+    <!-- Header banner -->
+    <rect x="10" y="10" width="204" height="34" rx="6" fill="#132a2e" />
+    <text class="col-header" x="20" y="32">Doctrinal Navigation</text>
+    
+    <!-- Content items -->
+    <text class="item-title" x="14" y="66">22 Mātikā Matrices</text>
+    <text class="item-sub" x="14" y="85">Doctrinal matrices &amp; index</text>
+    <line x1="14" y1="96" x2="210" y2="96" stroke="#1e3a3f" stroke-width="1" />
+
+    <text class="item-title" x="14" y="118">Foundational Maps</text>
+    <text class="item-sub" x="14" y="137">Four Truths · Eightfold Path</text>
+    <line x1="14" y1="148" x2="210" y2="148" stroke="#1e3a3f" stroke-width="1" />
+
+    <text class="item-title" x="14" y="170">Paṭiccasamuppāda</text>
+    <text class="item-sub" x="14" y="189">Dependent Origination web</text>
+    <line x1="14" y1="200" x2="210" y2="200" stroke="#1e3a3f" stroke-width="1" />
+
+    <text class="col-tag" x="14" y="220">+19 CROSS-COLLECTION MATRICES</text>
+  </g>
+
+  <!-- Card 3: Practice Support -->
+  <g transform="translate(512, 102)">
+    <rect width="224" height="236" rx="10" fill="url(#cardGrad)" stroke="#134e4a" stroke-width="1.2" />
+    <!-- Header banner -->
+    <rect x="10" y="10" width="204" height="34" rx="6" fill="#132a2e" />
+    <text class="col-header" x="20" y="32">Practice Support</text>
+    
+    <!-- Content items -->
+    <text class="item-title" x="14" y="66">7 Practice Paths</text>
+    <text class="item-sub" x="14" y="85">Breath, satipaṭṭhāna, viriya</text>
+    <line x1="14" y1="96" x2="210" y2="96" stroke="#1e3a3f" stroke-width="1" />
+
+    <text class="item-title" x="14" y="118">Chanting &amp; Verses</text>
+    <text class="item-sub" x="14" y="137">Paritta &amp; verse memory log</text>
+    <line x1="14" y1="148" x2="210" y2="148" stroke="#1e3a3f" stroke-width="1" />
+
+    <text class="item-title" x="14" y="170">Sitting Logs &amp; Guides</text>
+    <text class="item-sub" x="14" y="189">Session notes &amp; eye-safety</text>
+    <line x1="14" y1="200" x2="210" y2="200" stroke="#1e3a3f" stroke-width="1" />
+
+    <text class="col-tag" x="14" y="220">3 QUESTION-DRIVEN PATHWAYS</text>
+  </g>
+
+  <!-- ROW 2 (y: 354, height: 188) -->
+
+  <!-- Card 4: Reading Aids (pali-nlp) -->
+  <g transform="translate(24, 354)">
+    <rect width="224" height="188" rx="10" fill="url(#cardGrad)" stroke="#134e4a" stroke-width="1.2" />
+    <rect x="10" y="10" width="204" height="34" rx="6" fill="#132a2e" />
+    <text class="col-header" x="20" y="32">Reading Aids (NLP)</text>
+    
+    <text class="item-title" x="14" y="66">DPD Word Vocabulary</text>
+    <text class="item-sub" x="14" y="85">Up to 60 headwords / sutta</text>
+    <line x1="14" y1="96" x2="210" y2="96" stroke="#1e3a3f" stroke-width="1" />
+
+    <text class="item-title" x="14" y="118">Graded Pali Reader</text>
+    <text class="item-sub" x="14" y="137">518 suttas by lexical difficulty</text>
+    <line x1="14" y1="148" x2="210" y2="148" stroke="#1e3a3f" stroke-width="1" />
+
+    <text class="col-tag" x="14" y="170">SIMSAPA DPD DICTIONARY LOOKUP</text>
+  </g>
+
+  <!-- Card 5: Study & Research Tools -->
+  <g transform="translate(268, 354)">
+    <rect width="224" height="188" rx="10" fill="url(#cardGrad)" stroke="#134e4a" stroke-width="1.2" />
+    <rect x="10" y="10" width="204" height="34" rx="6" fill="#132a2e" />
+    <text class="col-header" x="20" y="32">Study &amp; Concordance</text>
+    
+    <text class="item-title" x="14" y="66">Historical Indexes</text>
+    <text class="item-sub" x="14" y="85">Prosopography &amp; sacred places</text>
+    <line x1="14" y1="96" x2="210" y2="96" stroke="#1e3a3f" stroke-width="1" />
+
+    <text class="item-title" x="14" y="118">Doctrinal Concordance</text>
+    <text class="item-sub" x="14" y="137">Simile index &amp; pericopes</text>
+    <line x1="14" y1="148" x2="210" y2="148" stroke="#1e3a3f" stroke-width="1" />
+
+    <text class="col-tag" x="14" y="170">CROSS-LINKED DOCTRINE WEB</text>
+  </g>
+
+  <!-- Card 6: Canonical Corpus Coverage -->
+  <g transform="translate(512, 354)">
+    <rect width="224" height="188" rx="10" fill="url(#cardGrad)" stroke="#134e4a" stroke-width="1.2" />
+    <rect x="10" y="10" width="204" height="34" rx="6" fill="#132a2e" />
+    <text class="col-header" x="20" y="32">Nikāya Corpus Scope</text>
+    
+    <text class="item-title" x="14" y="66">Four Main Nikāyas</text>
+    <text class="item-sub" x="14" y="85">DN (8) · MN (22) · SN (11) · AN (35)</text>
+    <line x1="14" y1="96" x2="210" y2="96" stroke="#1e3a3f" stroke-width="1" />
+
+    <text class="item-title" x="14" y="118">Khuddaka Nikāya</text>
+    <text class="item-sub" x="14" y="137">Dhp, Ud, Iti, Snp, Thag, Thig</text>
+    <line x1="14" y1="148" x2="210" y2="148" stroke="#1e3a3f" stroke-width="1" />
+
+    <text class="col-tag" x="14" y="170">ROOT CANONICAL REPOSITORY</text>
+  </g>
+
+  <!-- Bottom Delivery Footer Banner (y: 556, height: 44) -->
+  <g transform="translate(24, 556)">
+    <rect width="712" height="44" rx="8" fill="#0d1b1d" stroke="#134e4a" stroke-width="1" />
+    <text class="footer-label" x="16" y="27">INTEGRATION:</text>
+    <text class="footer-text" x="120" y="27">Toggle Sujato English translation with Cmd+R · Simsapa DPD dictionary on hover</text>
+  </g>
+</svg>

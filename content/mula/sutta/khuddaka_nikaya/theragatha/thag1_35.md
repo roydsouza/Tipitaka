@@ -1,0 +1,40 @@
+---
+id: THAG1
+title_pali: Sāmaññakānitheragāthā
+title_en: Sāmaññakāni
+type: mula
+pitaka: sutta
+nikaya: khuddaka
+sutta_number: 1
+translator: Bhikkhu Sujato
+source: "https://suttacentral.net"
+subcollection: theragatha
+tags:
+  - monk
+  - verses
+  - renunciation
+  - liberation
+  - path
+---
+🏠 [[index|Dashboard]]
+
+# Khuddaka Nikāya: Theragāthā
+**Navigation**: [[mula/sutta/khuddaka_nikaya/theragatha/Mula-Theragatha-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/theragatha/Mula-Theragatha-Index|Theragāthā]]
+
+**Related Texts**: (No Commentary or Ṭīkā migrated)
+**Mātikā**: [[noble_eightfold_path|Noble Eightfold Path]] | [[four_sublime_states|Four Sublime States]]
+
+## THAG1.35: Sāmaññakānitheragāthā — *Sāmaññakāni*
+
+### Section 1
+
+**“Sukhaṁ sukhattho labhate tadācaraṁ,**  
+*Seeking happiness, they find it through this practice.*
+**Kittiñca pappoti yasassa vaḍḍhati;**  
+*They get a good reputation and grow in fame,*
+**Yo ariyamaṭṭhaṅgikamañjasaṁ ujuṁ,**  
+*those who develop the direct route:*
+**Bhāveti maggaṁ amatassa pattiyā”ti.**  
+*the noble eightfold path to realize freedom from death.*
+*… Sāmaññakānitthero ….*
+
