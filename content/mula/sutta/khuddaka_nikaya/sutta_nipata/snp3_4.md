@@ -22,7 +22,7 @@ parallels:
 # Khuddaka Nikāya: Sutta Nipāta
 **Navigation**: [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Sutta Nipāta]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[snp3_4_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[noble_eightfold_path|Noble Eightfold Path]]
 
 ## SNP3.4: Pūraḷāsa (sundarikabhāradvāja) sutta — *With Bhāradvāja of Sundarikā on the Sacrificial Cake*
@@ -45,7 +45,7 @@ parallels:
 *Taking the leftovers of the oblation in his left hand and a pitcher in the right he approached the Buddha.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_4_att|Commentary]]
 
 ### Section 2
 
@@ -63,7 +63,7 @@ parallels:
 *“Sir, what are you by birth?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_4_att|Commentary]]
 
 ### Section 3
 
@@ -71,7 +71,7 @@ parallels:
 *Then the Buddha addressed Bhāradvāja of Sundarikā in verse:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_4_att|Commentary]]
 
 ### Section 4
 
@@ -85,7 +85,7 @@ parallels:
 *I wander in the world owning nothing, reflective.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_4_att|Commentary]]
 
 ### Section 5
 
@@ -99,7 +99,7 @@ parallels:
 *it’s inappropriate to ask me about clan.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_4_att|Commentary]]
 
 ### Section 6
 
@@ -109,7 +109,7 @@ parallels:
 *ask each other whether they are brahmins.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_4_att|Commentary]]
 
 ### Section 7
 
@@ -123,7 +123,7 @@ parallels:
 *with its three lines and twenty-four syllables.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_4_att|Commentary]]
 
 ### Section 8
 
@@ -135,7 +135,7 @@ parallels:
 *performed so many different sacrifices to the gods?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_4_att|Commentary]]
 
 ### Section 9
 
@@ -145,7 +145,7 @@ parallels:
 *receive an oblation, it profits the donor, I say.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_4_att|Commentary]]
 
 ### Section 10
 
@@ -161,7 +161,7 @@ parallels:
 *that others ate the sacrificial cake.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_4_att|Commentary]]
 
 ### Section 11
 
@@ -175,7 +175,7 @@ parallels:
 *peaceful, unclouded, untroubled, <j>with no need for hope.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_4_att|Commentary]]
 
 ### Section 12
 
@@ -189,7 +189,7 @@ parallels:
 *where an oblation is profitable; tell me this.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_4_att|Commentary]]
 
 ### Section 13
 
@@ -197,7 +197,7 @@ parallels:
 *“Well then, brahmin, listen up, I will teach you the Dhamma.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_4_att|Commentary]]
 
 ### Section 14
 
@@ -211,7 +211,7 @@ parallels:
 *is a thoroughbred checked by conscience.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_4_att|Commentary]]
 
 ### Section 15
 
@@ -225,7 +225,7 @@ parallels:
 *should bestow a timely oblation as sacrifice.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_4_att|Commentary]]
 
 ### Section 16
 
@@ -239,7 +239,7 @@ parallels:
 *should bestow a timely oblation as sacrifice.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_4_att|Commentary]]
 
 ### Section 17
 
@@ -253,7 +253,7 @@ parallels:
 *should bestow a timely oblation as sacrifice.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_4_att|Commentary]]
 
 ### Section 18
 
@@ -267,7 +267,7 @@ parallels:
 *should bestow a timely oblation as sacrifice.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_4_att|Commentary]]
 
 ### Section 19
 
@@ -281,7 +281,7 @@ parallels:
 *the Realized One is worthy of the sacrificial cake.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_4_att|Commentary]]
 
 ### Section 20
 
@@ -295,7 +295,7 @@ parallels:
 *the Realized One is worthy of the sacrificial cake.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_4_att|Commentary]]
 
 ### Section 21
 
@@ -311,7 +311,7 @@ parallels:
 *the Realized One is worthy of the sacrificial cake.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_4_att|Commentary]]
 
 ### Section 22
 
@@ -325,7 +325,7 @@ parallels:
 *the Realized One is worthy of the sacrificial cake.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_4_att|Commentary]]
 
 ### Section 23
 
@@ -339,7 +339,7 @@ parallels:
 *the Realized One is worthy of the sacrificial cake.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_4_att|Commentary]]
 
 ### Section 24
 
@@ -353,7 +353,7 @@ parallels:
 *the Realized One is worthy of the sacrificial cake.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_4_att|Commentary]]
 
 ### Section 25
 
@@ -367,7 +367,7 @@ parallels:
 *the Realized One is worthy of the sacrificial cake.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_4_att|Commentary]]
 
 ### Section 26
 
@@ -381,7 +381,7 @@ parallels:
 *the Realized One is worthy of the sacrificial cake.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_4_att|Commentary]]
 
 ### Section 27
 
@@ -395,7 +395,7 @@ parallels:
 *the Realized One is worthy of the sacrificial cake.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_4_att|Commentary]]
 
 ### Section 28
 
@@ -409,7 +409,7 @@ parallels:
 *the Realized One is worthy of the sacrificial cake.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_4_att|Commentary]]
 
 ### Section 29
 
@@ -423,7 +423,7 @@ parallels:
 *the Realized One is worthy of the sacrificial cake.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_4_att|Commentary]]
 
 ### Section 30
 
@@ -441,7 +441,7 @@ parallels:
 *the Realized One is worthy of the sacrificial cake.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_4_att|Commentary]]
 
 ### Section 31
 
@@ -455,7 +455,7 @@ parallels:
 *please eat my sacrificial cake.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_4_att|Commentary]]
 
 ### Section 32
 
@@ -469,7 +469,7 @@ parallels:
 *Since there is such a principle, brahmin, <j>that’s how they live.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_4_att|Commentary]]
 
 ### Section 33
 
@@ -483,7 +483,7 @@ parallels:
 *For he is the field for the seeker of merit.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_4_att|Commentary]]
 
 ### Section 34
 
@@ -497,7 +497,7 @@ parallels:
 *who should eat the <j>religious donation of one like me?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_4_att|Commentary]]
 
 ### Section 35
 
@@ -511,7 +511,7 @@ parallels:
 *and who has cast aside dullness.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_4_att|Commentary]]
 
 ### Section 36
 
@@ -525,7 +525,7 @@ parallels:
 *When such a person comes to the sacrifice,*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_4_att|Commentary]]
 
 ### Section 37
 
@@ -539,7 +539,7 @@ parallels:
 *and in this way your religious donation will succeed.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_4_att|Commentary]]
 
 ### Section 38
 
@@ -553,7 +553,7 @@ parallels:
 *what’s given to the worthy one is very fruitful.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_4_att|Commentary]]
 
 ### Section 39
 
@@ -574,7 +574,7 @@ parallels:
 *Sundarikabhāradvājasuttaṁ catutthaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_4_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

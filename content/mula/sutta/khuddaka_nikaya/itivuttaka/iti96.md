@@ -20,7 +20,7 @@ tags:
 # Khuddaka Nikāya: Itivuttaka
 **Navigation**: [[mula/sutta/khuddaka_nikaya/itivuttaka/Mula-Itivuttaka-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/itivuttaka/Mula-Itivuttaka-Index|Itivuttaka]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[iti96_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[noble_eightfold_path|Noble Eightfold Path]]
 
 ## ITI96: Kāmayogasutta — *Yoked to Sensual Pleasures*
@@ -31,7 +31,7 @@ tags:
 *This was said by the Buddha, the Perfected One: that is what I heard.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti96_att|Commentary]]
 
 ### Section 2
 
@@ -47,7 +47,7 @@ tags:
 *On this it is said:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti96_att|Commentary]]
 
 ### Section 3
 
@@ -61,7 +61,7 @@ tags:
 *with ongoing birth and death.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti96_att|Commentary]]
 
 ### Section 4
 
@@ -75,7 +75,7 @@ tags:
 *are said to be non-returners.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti96_att|Commentary]]
 
 ### Section 5
 
@@ -89,7 +89,7 @@ tags:
 *having reached the ending of defilements.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti96_att|Commentary]]
 
 ### Section 6
 
@@ -99,7 +99,7 @@ tags:
 *Tatiyabhāṇavāraṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti96_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (47 entries, rarest first)

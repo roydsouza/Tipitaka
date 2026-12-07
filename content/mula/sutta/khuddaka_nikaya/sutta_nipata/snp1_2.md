@@ -23,7 +23,7 @@ parallels:
 # Khuddaka Nikāya: Sutta Nipāta
 **Navigation**: [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Sutta Nipāta]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[snp1_2_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[three_refuges|Three Refuges]]
 
 ## SNP1.2: Dhaniyasutta — *Dhaniya the Herdsman*
@@ -42,7 +42,7 @@ parallels:
 *so rain forth, heavens, if you wish.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Dhaniyasuttavaṇṇanā §18
+> - **Commentary (Atthakathā)**: [[snp1_2_att#§18|Dhaniyasuttavaṇṇanā §18]]
 
 ### Section 2
 
@@ -58,7 +58,7 @@ parallels:
 *so rain forth, heavens, if you wish.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Dhaniyasuttavaṇṇanā §19
+> - **Commentary (Atthakathā)**: [[snp1_2_att#§19|Dhaniyasuttavaṇṇanā §19]]
 
 ### Section 3
 
@@ -74,7 +74,7 @@ parallels:
 *so rain forth, heavens, if you wish.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Dhaniyasuttavaṇṇanā §20
+> - **Commentary (Atthakathā)**: [[snp1_2_att#§20|Dhaniyasuttavaṇṇanā §20]]
 
 ### Section 4
 
@@ -90,7 +90,7 @@ parallels:
 *so rain forth, heavens, if you wish.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Dhaniyasuttavaṇṇanā §21
+> - **Commentary (Atthakathā)**: [[snp1_2_att#§21|Dhaniyasuttavaṇṇanā §21]]
 
 ### Section 5
 
@@ -106,7 +106,7 @@ parallels:
 *so rain forth, heavens, if you wish.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Dhaniyasuttavaṇṇanā §22
+> - **Commentary (Atthakathā)**: [[snp1_2_att#§22|Dhaniyasuttavaṇṇanā §22]]
 
 ### Section 6
 
@@ -122,7 +122,7 @@ parallels:
 *so rain forth, heavens, if you wish.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Dhaniyasuttavaṇṇanā §23
+> - **Commentary (Atthakathā)**: [[snp1_2_att#§23|Dhaniyasuttavaṇṇanā §23]]
 
 ### Section 7
 
@@ -138,7 +138,7 @@ parallels:
 *so rain forth, heavens, if you wish.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Dhaniyasuttavaṇṇanā §24
+> - **Commentary (Atthakathā)**: [[snp1_2_att#§24|Dhaniyasuttavaṇṇanā §24]]
 
 ### Section 8
 
@@ -154,7 +154,7 @@ parallels:
 *so rain forth, heavens, if you wish.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Dhaniyasuttavaṇṇanā §25
+> - **Commentary (Atthakathā)**: [[snp1_2_att#§25|Dhaniyasuttavaṇṇanā §25]]
 
 ### Section 9
 
@@ -170,7 +170,7 @@ parallels:
 *so rain forth, heavens, if you wish.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Dhaniyasuttavaṇṇanā §26
+> - **Commentary (Atthakathā)**: [[snp1_2_att#§26|Dhaniyasuttavaṇṇanā §26]]
 
 ### Section 10
 
@@ -186,7 +186,7 @@ parallels:
 *so rain forth, heavens, if you wish.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Dhaniyasuttavaṇṇanā §27
+> - **Commentary (Atthakathā)**: [[snp1_2_att#§27|Dhaniyasuttavaṇṇanā §27]]
 
 ### Section 11
 
@@ -202,7 +202,7 @@ parallels:
 *so rain forth, heavens, if you wish.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Dhaniyasuttavaṇṇanā §28
+> - **Commentary (Atthakathā)**: [[snp1_2_att#§28|Dhaniyasuttavaṇṇanā §28]]
 
 ### Section 12
 
@@ -218,7 +218,7 @@ parallels:
 *so rain forth, heavens, if you wish.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Dhaniyasuttavaṇṇanā §29
+> - **Commentary (Atthakathā)**: [[snp1_2_att#§29|Dhaniyasuttavaṇṇanā §29]]
 
 ### Section 13
 
@@ -232,7 +232,7 @@ parallels:
 *Dhaniya said this:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Dhaniyasuttavaṇṇanā §30
+> - **Commentary (Atthakathā)**: [[snp1_2_att#§30|Dhaniyasuttavaṇṇanā §30]]
 
 ### Section 14
 
@@ -246,7 +246,7 @@ parallels:
 *O great sage, please be our Teacher.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Dhaniyasuttavaṇṇanā §31-32
+> - **Commentary (Atthakathā)**: [[snp1_2_att#§31-32|Dhaniyasuttavaṇṇanā §31-32]]
 
 ### Section 15
 
@@ -260,7 +260,7 @@ parallels:
 *we shall make an end of suffering.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Dhaniyasuttavaṇṇanā §31-32
+> - **Commentary (Atthakathā)**: [[snp1_2_att#§31-32|Dhaniyasuttavaṇṇanā §31-32]]
 
 ### Section 16
 
@@ -276,7 +276,7 @@ parallels:
 *without attachments there’s no delight.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Dhaniyasuttavaṇṇanā §33
+> - **Commentary (Atthakathā)**: [[snp1_2_att#§33|Dhaniyasuttavaṇṇanā §33]]
 
 ### Section 17
 
@@ -293,7 +293,7 @@ parallels:
 *Dhaniyasuttaṁ dutiyaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Dhaniyasuttavaṇṇanā §34
+> - **Commentary (Atthakathā)**: [[snp1_2_att#§34|Dhaniyasuttavaṇṇanā §34]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

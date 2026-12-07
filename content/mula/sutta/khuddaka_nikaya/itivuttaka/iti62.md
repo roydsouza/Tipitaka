@@ -22,7 +22,7 @@ parallels:
 # Khuddaka Nikāya: Itivuttaka
 **Navigation**: [[mula/sutta/khuddaka_nikaya/itivuttaka/Mula-Itivuttaka-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/itivuttaka/Mula-Itivuttaka-Index|Itivuttaka]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[iti62_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[noble_eightfold_path|Noble Eightfold Path]]
 
 ## ITI62: Indriyasutta — *Faculties*
@@ -33,7 +33,7 @@ parallels:
 *This was said by the Buddha, the Perfected One: that is what I heard.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti62_att|Commentary]]
 
 ### Section 2
 
@@ -51,7 +51,7 @@ parallels:
 *On this it is said:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti62_att|Commentary]]
 
 ### Section 3
 
@@ -65,7 +65,7 @@ parallels:
 *enlightenment follows without delay.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti62_att|Commentary]]
 
 ### Section 4
 
@@ -79,7 +79,7 @@ parallels:
 *‘My freedom is unshakable.’*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti62_att|Commentary]]
 
 ### Section 5
 
@@ -93,7 +93,7 @@ parallels:
 *having vanquished Māra with his legions.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti62_att|Commentary]]
 
 ### Section 6
 
@@ -102,7 +102,7 @@ parallels:
 *Tatiyaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti62_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (48 entries, rarest first)

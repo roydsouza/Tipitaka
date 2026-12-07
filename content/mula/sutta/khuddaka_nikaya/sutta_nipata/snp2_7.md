@@ -22,7 +22,7 @@ parallels:
 # Khuddaka Nikāya: Sutta Nipāta
 **Navigation**: [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Sutta Nipāta]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[snp2_7_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[five_precepts|Five Precepts]]
 
 ## SNP2.7: Brāhmaṇadhammikasutta — *Brahmanical Traditions*
@@ -51,7 +51,7 @@ parallels:
 *The Buddha said this:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_7_att|Commentary]]
 
 ### Section 2
 
@@ -65,7 +65,7 @@ parallels:
 *they lived for their own true good.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_7_att|Commentary]]
 
 ### Section 3
 
@@ -79,7 +79,7 @@ parallels:
 *which they guarded as a gift from god.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_7_att|Commentary]]
 
 ### Section 4
 
@@ -93,7 +93,7 @@ parallels:
 *should be given to them.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_7_att|Commentary]]
 
 ### Section 5
 
@@ -107,7 +107,7 @@ parallels:
 *honored those brahmins.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_7_att|Commentary]]
 
 ### Section 6
 
@@ -121,7 +121,7 @@ parallels:
 *from the doors of families.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_7_att|Commentary]]
 
 ### Section 7
 
@@ -135,7 +135,7 @@ parallels:
 *their quest for knowledge and conduct.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_7_att|Commentary]]
 
 ### Section 8
 
@@ -149,7 +149,7 @@ parallels:
 *joining together by mutual consent.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_7_att|Commentary]]
 
 ### Section 9
 
@@ -163,7 +163,7 @@ parallels:
 *after menstruation.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_7_att|Commentary]]
 
 ### Section 10
 
@@ -177,7 +177,7 @@ parallels:
 *and also patience.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_7_att|Commentary]]
 
 ### Section 11
 
@@ -191,7 +191,7 @@ parallels:
 *even in a dream.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_7_att|Commentary]]
 
 ### Section 12
 
@@ -205,7 +205,7 @@ parallels:
 *and also patience.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_7_att|Commentary]]
 
 ### Section 13
 
@@ -219,7 +219,7 @@ parallels:
 *they arranged a sacrifice.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_7_att|Commentary]]
 
 ### Section 14
 
@@ -237,7 +237,7 @@ parallels:
 *the fonts of medicine.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_7_att|Commentary]]
 
 ### Section 15
 
@@ -251,7 +251,7 @@ parallels:
 *they slew no cows.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_7_att|Commentary]]
 
 ### Section 16
 
@@ -269,7 +269,7 @@ parallels:
 *people flourished happily.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_7_att|Commentary]]
 
 ### Section 17
 
@@ -283,7 +283,7 @@ parallels:
 *and the ladies in all their finery.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_7_att|Commentary]]
 
 ### Section 18
 
@@ -297,7 +297,7 @@ parallels:
 *were neatly divided section by section.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_7_att|Commentary]]
 
 ### Section 19
 
@@ -311,7 +311,7 @@ parallels:
 *was coveted by the brahmins.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_7_att|Commentary]]
 
 ### Section 20
 
@@ -327,7 +327,7 @@ parallels:
 *Sacrifice! For you have much money.’*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_7_att|Commentary]]
 
 ### Section 21
 
@@ -345,7 +345,7 @@ parallels:
 *he gave riches to the brahmins.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_7_att|Commentary]]
 
 ### Section 22
 
@@ -359,7 +359,7 @@ parallels:
 *well-made with bright canopies;*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_7_att|Commentary]]
 
 ### Section 23
 
@@ -373,7 +373,7 @@ parallels:
 *he gave riches to the brahmins.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_7_att|Commentary]]
 
 ### Section 24
 
@@ -391,7 +391,7 @@ parallels:
 *approached King Okkāka once more and said,*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_7_att|Commentary]]
 
 ### Section 25
 
@@ -409,7 +409,7 @@ parallels:
 *Sacrifice! For you have much money.’*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_7_att|Commentary]]
 
 ### Section 26
 
@@ -423,7 +423,7 @@ parallels:
 *slain at the sacrifice.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_7_att|Commentary]]
 
 ### Section 27
 
@@ -441,7 +441,7 @@ parallels:
 *the king slew them with a sword.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_7_att|Commentary]]
 
 ### Section 28
 
@@ -455,7 +455,7 @@ parallels:
 *as the sword fell on the cows.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_7_att|Commentary]]
 
 ### Section 29
 
@@ -469,7 +469,7 @@ parallels:
 *this grew to be ninety-eight.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_7_att|Commentary]]
 
 ### Section 30
 
@@ -483,7 +483,7 @@ parallels:
 *the sacrificers forsake righteousness.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_7_att|Commentary]]
 
 ### Section 31
 
@@ -497,7 +497,7 @@ parallels:
 *folk criticize the sacrificer.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_7_att|Commentary]]
 
 ### Section 32
 
@@ -511,7 +511,7 @@ parallels:
 *and wives looked down on their husbands.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_7_att|Commentary]]
 
 ### Section 33
 
@@ -525,7 +525,7 @@ parallels:
 *fell under the sway of sensual pleasures.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_7_att|Commentary]]
 
 ### Section 34
 
@@ -538,7 +538,7 @@ parallels:
 *Brāhmaṇadhammikasuttaṁ sattamaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_7_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

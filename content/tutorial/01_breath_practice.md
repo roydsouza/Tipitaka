@@ -75,7 +75,7 @@ Open it. This is a list of the rarest Pali headwords in the sutta, generated fro
 
 ## Step 6 — Read the commentary
 
-Open MN 118 Commentary (Aṭṭhakathā) alongside the mūla. The commentary is Buddhaghosa's *Papañcasūdanī* in classical Pali with paragraph anchors (`§1`, `§2`, …). You do not need to read Pali to use it — but even if you only glance at the structure, you will notice that Buddhaghosa is systematic: he works through every phrase of the root text in sequence.
+Open [[mn118_att|MN 118 Commentary (Aṭṭhakathā)]] alongside the mūla. The commentary is Buddhaghosa's *Papañcasūdanī* in classical Pali with paragraph anchors (`§1`, `§2`, …). You do not need to read Pali to use it — but even if you only glance at the structure, you will notice that Buddhaghosa is systematic: he works through every phrase of the root text in sequence.
 
 For practice purposes, the commentary is most useful for three things:
 1. **Precise definition of technical terms** — Buddhaghosa defines exactly what *kāya* means in the context of the first tetrad (it is the breath-body, not the gross physical body)

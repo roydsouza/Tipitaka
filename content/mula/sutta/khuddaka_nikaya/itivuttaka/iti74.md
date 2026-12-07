@@ -20,7 +20,7 @@ tags:
 # Khuddaka Nikāya: Itivuttaka
 **Navigation**: [[mula/sutta/khuddaka_nikaya/itivuttaka/Mula-Itivuttaka-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/itivuttaka/Mula-Itivuttaka-Index|Itivuttaka]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[iti74_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[noble_eightfold_path|Noble Eightfold Path]]
 
 ## ITI74: Puttasutta — *A Child*
@@ -31,7 +31,7 @@ tags:
 *This was said by the Buddha, the Perfected One: that is what I heard.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti74_att|Commentary]]
 
 ### Section 2
 
@@ -43,7 +43,7 @@ tags:
 *One who betters their birth, one who equals their birth, one who fails their birth.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti74_att|Commentary]]
 
 ### Section 3
 
@@ -65,7 +65,7 @@ tags:
 *That’s how a child betters their birth.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti74_att|Commentary]]
 
 ### Section 4
 
@@ -87,7 +87,7 @@ tags:
 *That’s how a child equals their birth.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti74_att|Commentary]]
 
 ### Section 5
 
@@ -115,7 +115,7 @@ tags:
 *On this it is said:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti74_att|Commentary]]
 
 ### Section 6
 
@@ -129,7 +129,7 @@ tags:
 *disgracing their family.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti74_att|Commentary]]
 
 ### Section 7
 
@@ -147,7 +147,7 @@ tags:
 *they shine in the assemblies.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti74_att|Commentary]]
 
 ### Section 8
 
@@ -156,7 +156,7 @@ tags:
 *Pañcamaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti74_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

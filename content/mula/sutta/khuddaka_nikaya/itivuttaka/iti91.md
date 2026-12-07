@@ -32,7 +32,7 @@ parallels:
 # Khuddaka Nikāya: Itivuttaka
 **Navigation**: [[mula/sutta/khuddaka_nikaya/itivuttaka/Mula-Itivuttaka-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/itivuttaka/Mula-Itivuttaka-Index|Itivuttaka]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[iti91_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[noble_eightfold_path|Noble Eightfold Path]]
 
 ## ITI91: Jīvikasutta — *Lifestyle*
@@ -43,7 +43,7 @@ parallels:
 *This was said by the Buddha, the Perfected One: that is what I heard.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti91_att|Commentary]]
 
 ### Section 2
 
@@ -73,7 +73,7 @@ parallels:
 *On this it is said:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti91_att|Commentary]]
 
 ### Section 3
 
@@ -87,7 +87,7 @@ parallels:
 *and perish like a funeral firebrand.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti91_att|Commentary]]
 
 ### Section 4
 
@@ -101,7 +101,7 @@ parallels:
 *due to their bad deeds.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti91_att|Commentary]]
 
 ### Section 5
 
@@ -115,7 +115,7 @@ parallels:
 *than to eat the nation’s alms.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti91_att|Commentary]]
 
 ### Section 6
 
@@ -124,7 +124,7 @@ parallels:
 *Dutiyaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti91_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

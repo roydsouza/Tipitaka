@@ -30,7 +30,7 @@ parallels:
 # Khuddaka Nikāya: Sutta Nipāta
 **Navigation**: [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Sutta Nipāta]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[snp3_8_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[noble_eightfold_path|Noble Eightfold Path]]
 
 ## SNP3.8: Sallasutta — *The Dart*
@@ -47,7 +47,7 @@ parallels:
 *and bound to pain.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_8_att|Commentary]]
 
 ### Section 2
 
@@ -61,7 +61,7 @@ parallels:
 *such is the nature of living creatures.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_8_att|Commentary]]
 
 ### Section 3
 
@@ -75,7 +75,7 @@ parallels:
 *are always in danger of death.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_8_att|Commentary]]
 
 ### Section 4
 
@@ -89,7 +89,7 @@ parallels:
 *so is the life of mortals.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_8_att|Commentary]]
 
 ### Section 5
 
@@ -103,7 +103,7 @@ parallels:
 *all are destined to die.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_8_att|Commentary]]
 
 ### Section 6
 
@@ -117,7 +117,7 @@ parallels:
 *nor relatives their kin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_8_att|Commentary]]
 
 ### Section 7
 
@@ -131,7 +131,7 @@ parallels:
 *like a cow to the slaughter.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_8_att|Commentary]]
 
 ### Section 8
 
@@ -145,7 +145,7 @@ parallels:
 *for they understand the way of the world.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_8_att|Commentary]]
 
 ### Section 9
 
@@ -159,7 +159,7 @@ parallels:
 *seeing neither end.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_8_att|Commentary]]
 
 ### Section 10
 
@@ -173,7 +173,7 @@ parallels:
 *then those who see clearly would do the same.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_8_att|Commentary]]
 
 ### Section 11
 
@@ -187,7 +187,7 @@ parallels:
 *and distresses your body.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_8_att|Commentary]]
 
 ### Section 12
 
@@ -201,7 +201,7 @@ parallels:
 *your lamentation is in vain.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_8_att|Commentary]]
 
 ### Section 13
 
@@ -215,7 +215,7 @@ parallels:
 *you fall under the sway of grief.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_8_att|Commentary]]
 
 ### Section 14
 
@@ -229,7 +229,7 @@ parallels:
 *beings flounder while still here.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_8_att|Commentary]]
 
 ### Section 15
 
@@ -243,7 +243,7 @@ parallels:
 *see the way of the world!*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_8_att|Commentary]]
 
 ### Section 16
 
@@ -257,7 +257,7 @@ parallels:
 *they leave this life behind.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_8_att|Commentary]]
 
 ### Section 17
 
@@ -271,7 +271,7 @@ parallels:
 *“I cannot escape this.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_8_att|Commentary]]
 
 ### Section 18
 
@@ -289,7 +289,7 @@ parallels:
 *like the wind a tuft of cotton.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_8_att|Commentary]]
 
 ### Section 19
 
@@ -303,7 +303,7 @@ parallels:
 *and sadness inside.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_8_att|Commentary]]
 
 ### Section 20
 
@@ -318,7 +318,7 @@ parallels:
 *Sallasuttaṁ aṭṭhamaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_8_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

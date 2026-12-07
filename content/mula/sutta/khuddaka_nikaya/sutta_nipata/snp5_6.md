@@ -24,7 +24,7 @@ parallels:
 # Khuddaka Nikāya: Sutta Nipāta
 **Navigation**: [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Sutta Nipāta]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[snp5_6_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[four_noble_truths|Four Noble Truths]] | [[dependent_origination|Dependent Origination]]
 
 ## SNP5.6: Dhotakamāṇavapucchā — *The Questions of Dhotaka*
@@ -43,7 +43,7 @@ parallels:
 *I shall train myself for extinguishment.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_6_att|Commentary]]
 
 ### Section 2
 
@@ -59,7 +59,7 @@ parallels:
 *and train yourself for extinguishment.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_6_att|Commentary]]
 
 ### Section 3
 
@@ -73,7 +73,7 @@ parallels:
 *release me, Sakyan, from my indecisions.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_6_att|Commentary]]
 
 ### Section 4
 
@@ -87,7 +87,7 @@ parallels:
 *you shall cross this flood.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_6_att|Commentary]]
 
 ### Section 5
 
@@ -101,7 +101,7 @@ parallels:
 *unobstructed as space itself.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_6_att|Commentary]]
 
 ### Section 6
 
@@ -117,7 +117,7 @@ parallels:
 *may cross over clinging in the world.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_6_att|Commentary]]
 
 ### Section 7
 
@@ -131,7 +131,7 @@ parallels:
 *may cross over clinging in the world.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_6_att|Commentary]]
 
 ### Section 8
 
@@ -148,7 +148,7 @@ parallels:
 *Dhotakamāṇavapucchā pañcamī.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_6_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

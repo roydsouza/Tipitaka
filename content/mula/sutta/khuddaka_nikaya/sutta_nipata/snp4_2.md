@@ -23,7 +23,7 @@ parallels:
 # Khuddaka Nikāya: Sutta Nipāta
 **Navigation**: [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Sutta Nipāta]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[snp4_2_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[three_marks|Three Marks]] | [[five_aggregates|Five Aggregates]]
 
 ## SNP4.2: Guhaṭṭhakasutta — *Eight on the Cave*
@@ -40,7 +40,7 @@ parallels:
 *for sensual pleasures in the world <j>are not easy to give up.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_2_att|Commentary]]
 
 ### Section 2
 
@@ -54,7 +54,7 @@ parallels:
 *they pray for these pleasures or former ones.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_2_att|Commentary]]
 
 ### Section 3
 
@@ -68,7 +68,7 @@ parallels:
 *“What will become of us <j>when we pass away from here?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_2_att|Commentary]]
 
 ### Section 4
 
@@ -82,7 +82,7 @@ parallels:
 *for the attentive say this life is short.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_2_att|Commentary]]
 
 ### Section 5
 
@@ -96,7 +96,7 @@ parallels:
 *not rid of craving for life after life.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_2_att|Commentary]]
 
 ### Section 6
 
@@ -110,7 +110,7 @@ parallels:
 *forming no attachment to future lives.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_2_att|Commentary]]
 
 ### Section 7
 
@@ -124,7 +124,7 @@ parallels:
 *the attentive don’t cling to the seen and the heard.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_2_att|Commentary]]
 
 ### Section 8
 
@@ -139,7 +139,7 @@ parallels:
 *Guhaṭṭhakasuttaṁ dutiyaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_2_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

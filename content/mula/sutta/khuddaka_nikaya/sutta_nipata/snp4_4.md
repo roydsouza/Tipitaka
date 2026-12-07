@@ -23,7 +23,7 @@ parallels:
 # Khuddaka Nikāya: Sutta Nipāta
 **Navigation**: [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Sutta Nipāta]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[snp4_4_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[three_marks|Three Marks]] | [[five_aggregates|Five Aggregates]]
 
 ## SNP4.4: Suddhaṭṭhakasutta — *Eight on the Pure*
@@ -40,7 +40,7 @@ parallels:
 *they believe in the notion <j>that there is one who observes purity.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_4_att|Commentary]]
 
 ### Section 2
 
@@ -54,7 +54,7 @@ parallels:
 *their view betrays them as one who asserts thus.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_4_att|Commentary]]
 
 ### Section 3
 
@@ -68,7 +68,7 @@ parallels:
 *letting go what was picked up, <j>without creating anything new here.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_4_att|Commentary]]
 
 ### Section 4
 
@@ -82,7 +82,7 @@ parallels:
 *grabbing and releasing a branch.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_4_att|Commentary]]
 
 ### Section 5
 
@@ -96,7 +96,7 @@ parallels:
 *does not visit various teachers, being of vast wisdom.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_4_att|Commentary]]
 
 ### Section 6
 
@@ -110,7 +110,7 @@ parallels:
 *how could anyone in this world judge them?*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_4_att|Commentary]]
 
 ### Section 7
 
@@ -124,7 +124,7 @@ parallels:
 *they long for nothing in the world.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_4_att|Commentary]]
 
 ### Section 8
 
@@ -139,7 +139,7 @@ parallels:
 *Suddhaṭṭhakasuttaṁ catutthaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_4_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

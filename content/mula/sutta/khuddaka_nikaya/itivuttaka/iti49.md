@@ -22,7 +22,7 @@ parallels:
 # Khuddaka Nikāya: Itivuttaka
 **Navigation**: [[mula/sutta/khuddaka_nikaya/itivuttaka/Mula-Itivuttaka-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/itivuttaka/Mula-Itivuttaka-Index|Itivuttaka]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[iti49_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[five_precepts|Five Precepts]]
 
 ## ITI49: Diṭṭhigatasutta — *Misconceptions*
@@ -33,7 +33,7 @@ parallels:
 *This was said by the Buddha, the Perfected One: that is what I heard.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti49_att|Commentary]]
 
 ### Section 2
 
@@ -41,7 +41,7 @@ parallels:
 *“Overcome by two misconceptions, mendicants, some gods and humans get stuck, some overreach, while those with vision see.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti49_att|Commentary]]
 
 ### Section 3
 
@@ -53,7 +53,7 @@ parallels:
 *That is how some get stuck.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti49_att|Commentary]]
 
 ### Section 4
 
@@ -69,7 +69,7 @@ parallels:
 *That is how some overreach.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti49_att|Commentary]]
 
 ### Section 5
 
@@ -87,7 +87,7 @@ parallels:
 *On this it is said:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti49_att|Commentary]]
 
 ### Section 6
 
@@ -101,7 +101,7 @@ parallels:
 *with the ending of craving for continued existence.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti49_att|Commentary]]
 
 ### Section 7
 
@@ -115,7 +115,7 @@ parallels:
 *a mendicant does not come back to future lives.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti49_att|Commentary]]
 
 ### Section 8
 
@@ -125,7 +125,7 @@ parallels:
 *Dutiyo vaggo.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti49_att|Commentary]]
 
 ### Section 9
 
@@ -136,7 +136,7 @@ parallels:
 *saṁvejanīyena te dasa.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti49_att|Commentary]]
 
 ### Section 10
 
@@ -149,7 +149,7 @@ parallels:
 *Dukanipāto niṭṭhito.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti49_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

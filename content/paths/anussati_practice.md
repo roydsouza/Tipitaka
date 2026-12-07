@@ -43,7 +43,7 @@ The core instruction on how lay disciples can establish recollection.
 
 *   **[[an6_10|AN 6.10: Mahānāmasutta]]**  
     *Practice Focus*: The Buddha instructs Mahānāma on the six recollections. He explains that when a noble disciple recollected the qualities of the Buddha, Dhamma, Saṅgha, their own virtue, their own generosity, or the qualities of faith/wisdom that lead to heavenly rebirth, their mind is not obsessed by greed, anger, or delusion. Their mind is straight, gladdened, and enters concentration.  
-    *Commentaries*: Commentary · Sub-commentary
+    *Commentaries*: [[an6_10_att|Commentary]] · [[an6_10_tik|Sub-commentary]]
 
 ---
 
@@ -52,7 +52,7 @@ Expanding the recollections into the busy environments of householders.
 
 *   **[[an11_12|AN 11.12: Mahānāmasutta]]**  
     *Practice Focus*: Mahānāma asks how a lay disciple should live who has already understood the teachings, while living in a crowded, busy home. The Buddha details how to maintain these recollections constantly, even while surrounded by family and household duties.  
-    *Commentaries*: Commentary · Sub-commentary
+    *Commentaries*: [[an11_12_att|Commentary]] · [[an11_12_tik|Sub-commentary]]
 
 ---
 
@@ -61,7 +61,7 @@ Using these recollections as a direct support for concentration and liberation.
 
 *   **[[an6_25|AN 6.25: Anussatiṭṭhānasutta]]**  
     *Practice Focus*: The Buddha lists the recollections as topics of meditation (*anussatiṭṭhānāni*) that should be developed, leading to the eradication of taints and the realization of final release.  
-    *Commentaries*: Commentary · Sub-commentary
+    *Commentaries*: [[an6_25_att|Commentary]] · [[an6_25_tik|Sub-commentary]]
 
 ---
 

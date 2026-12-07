@@ -27,7 +27,7 @@ parallels:
 # Khuddaka Nikāya: Sutta Nipāta
 **Navigation**: [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Sutta Nipāta]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[snp1_5_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[five_precepts|Five Precepts]]
 
 ## SNP1.5: Cundasutta — *Cunda*
@@ -46,7 +46,7 @@ parallels:
 *how many ascetics are there in the world?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Cundasuttavaṇṇanā §83
+> - **Commentary (Atthakathā)**: [[snp1_5_att#§83|Cundasuttavaṇṇanā §83]]
 
 ### Section 2
 
@@ -62,7 +62,7 @@ parallels:
 *the path-liver, and the path-wrecker.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Cundasuttavaṇṇanā §84
+> - **Commentary (Atthakathā)**: [[snp1_5_att#§84|Cundasuttavaṇṇanā §84]]
 
 ### Section 3
 
@@ -78,7 +78,7 @@ parallels:
 *then declare the path-wrecker.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Cundasuttavaṇṇanā §85
+> - **Commentary (Atthakathā)**: [[snp1_5_att#§85|Cundasuttavaṇṇanā §85]]
 
 ### Section 4
 
@@ -92,7 +92,7 @@ parallels:
 *The Buddhas say one such is victor of the path.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Cundasuttavaṇṇanā §86
+> - **Commentary (Atthakathā)**: [[snp1_5_att#§86|Cundasuttavaṇṇanā §86]]
 
 ### Section 5
 
@@ -106,7 +106,7 @@ parallels:
 *is the second mendicant, I say, the teacher of the path.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Cundasuttavaṇṇanā §87
+> - **Commentary (Atthakathā)**: [[snp1_5_att#§87|Cundasuttavaṇṇanā §87]]
 
 ### Section 6
 
@@ -120,7 +120,7 @@ parallels:
 *is the third mendicant, I say, the path-liver.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Cundasuttavaṇṇanā §88
+> - **Commentary (Atthakathā)**: [[snp1_5_att#§88|Cundasuttavaṇṇanā §88]]
 
 ### Section 7
 
@@ -134,7 +134,7 @@ parallels:
 *the path-wrecker’s life is a sham.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Cundasuttavaṇṇanā §89
+> - **Commentary (Atthakathā)**: [[snp1_5_att#§89|Cundasuttavaṇṇanā §89]]
 
 ### Section 8
 
@@ -153,7 +153,7 @@ parallels:
 *Cundasuttaṁ pañcamaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Cundasuttavaṇṇanā §90
+> - **Commentary (Atthakathā)**: [[snp1_5_att#§90|Cundasuttavaṇṇanā §90]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

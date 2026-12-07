@@ -20,7 +20,7 @@ tags:
 # Khuddaka Nikāya: Itivuttaka
 **Navigation**: [[mula/sutta/khuddaka_nikaya/itivuttaka/Mula-Itivuttaka-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/itivuttaka/Mula-Itivuttaka-Index|Itivuttaka]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[iti92_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[noble_eightfold_path|Noble Eightfold Path]]
 
 ## ITI92: Saṅghāṭikaṇṇasutta — *The Corner of the Cloak*
@@ -31,7 +31,7 @@ tags:
 *This was said by the Buddha, the Perfected One: that is what I heard.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti92_att|Commentary]]
 
 ### Section 2
 
@@ -49,7 +49,7 @@ tags:
 *Not seeing the teaching, they do not see me.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti92_att|Commentary]]
 
 ### Section 3
 
@@ -71,7 +71,7 @@ tags:
 *On this it is said:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti92_att|Commentary]]
 
 ### Section 4
 
@@ -89,7 +89,7 @@ tags:
 *the greedy from the greedless.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti92_att|Commentary]]
 
 ### Section 5
 
@@ -103,7 +103,7 @@ tags:
 *as a lake free of wind.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti92_att|Commentary]]
 
 ### Section 6
 
@@ -117,7 +117,7 @@ tags:
 *the greedless to the greedless.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti92_att|Commentary]]
 
 ### Section 7
 
@@ -126,7 +126,7 @@ tags:
 *Tatiyaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti92_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

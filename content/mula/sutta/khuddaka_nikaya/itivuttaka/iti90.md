@@ -31,7 +31,7 @@ parallels:
 # Khuddaka Nikāya: Itivuttaka
 **Navigation**: [[mula/sutta/khuddaka_nikaya/itivuttaka/Mula-Itivuttaka-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/itivuttaka/Mula-Itivuttaka-Index|Itivuttaka]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[iti90_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[noble_eightfold_path|Noble Eightfold Path]]
 
 ## ITI90: Aggappasādasutta — *The Best Kinds of Confidence*
@@ -42,7 +42,7 @@ parallels:
 *This was said by the Buddha, the Perfected One: that is what I heard.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti90_att|Commentary]]
 
 ### Section 2
 
@@ -58,7 +58,7 @@ parallels:
 *Having confidence in the best, the result is the best.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti90_att|Commentary]]
 
 ### Section 3
 
@@ -70,7 +70,7 @@ parallels:
 *Having confidence in the best, the result is the best.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti90_att|Commentary]]
 
 ### Section 4
 
@@ -88,7 +88,7 @@ parallels:
 *On this it is said:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti90_att|Commentary]]
 
 ### Section 5
 
@@ -102,7 +102,7 @@ parallels:
 *supremely worthy of a religious donation;*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti90_att|Commentary]]
 
 ### Section 6
 
@@ -116,7 +116,7 @@ parallels:
 *the supreme field of merit—*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti90_att|Commentary]]
 
 ### Section 7
 
@@ -130,7 +130,7 @@ parallels:
 *fame, reputation, happiness, and strength.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti90_att|Commentary]]
 
 ### Section 8
 
@@ -144,7 +144,7 @@ parallels:
 *they rejoice at reaching the best.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti90_att|Commentary]]
 
 ### Section 9
 
@@ -153,7 +153,7 @@ parallels:
 *Paṭhamaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti90_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

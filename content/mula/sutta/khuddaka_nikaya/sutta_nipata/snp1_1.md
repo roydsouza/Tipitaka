@@ -31,7 +31,7 @@ parallels:
 # Khuddaka Nikāya: Sutta Nipāta
 **Navigation**: [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Sutta Nipāta]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[snp1_1_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[three_unwholesome_roots|Three Unwholesome Roots]] | [[ten_fetters|Ten Fetters]]
 
 ## SNP1.1: Uragasutta — *The Serpent*
@@ -48,7 +48,7 @@ parallels:
 *as a serpent its old worn-out skin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Uragasuttavaṇṇanā §1
+> - **Commentary (Atthakathā)**: [[snp1_1_att#§1|Uragasuttavaṇṇanā §1]]
 
 ### Section 2
 
@@ -62,7 +62,7 @@ parallels:
 *as a serpent its old worn-out skin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Uragasuttavaṇṇanā §2
+> - **Commentary (Atthakathā)**: [[snp1_1_att#§2|Uragasuttavaṇṇanā §2]]
 
 ### Section 3
 
@@ -76,7 +76,7 @@ parallels:
 *as a serpent its old worn-out skin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Uragasuttavaṇṇanā §3
+> - **Commentary (Atthakathā)**: [[snp1_1_att#§3|Uragasuttavaṇṇanā §3]]
 
 ### Section 4
 
@@ -90,7 +90,7 @@ parallels:
 *as a serpent its old worn-out skin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Uragasuttavaṇṇanā §4
+> - **Commentary (Atthakathā)**: [[snp1_1_att#§4|Uragasuttavaṇṇanā §4]]
 
 ### Section 5
 
@@ -104,7 +104,7 @@ parallels:
 *as a serpent its old worn-out skin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Uragasuttavaṇṇanā §5
+> - **Commentary (Atthakathā)**: [[snp1_1_att#§5|Uragasuttavaṇṇanā §5]]
 
 ### Section 6
 
@@ -118,7 +118,7 @@ parallels:
 *as a serpent its old worn-out skin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Uragasuttavaṇṇanā §5
+> - **Commentary (Atthakathā)**: [[snp1_1_att#§5|Uragasuttavaṇṇanā §5]]
 
 ### Section 7
 
@@ -132,7 +132,7 @@ parallels:
 *as a serpent its old worn-out skin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Uragasuttavaṇṇanā §7
+> - **Commentary (Atthakathā)**: [[snp1_1_att#§7|Uragasuttavaṇṇanā §7]]
 
 ### Section 8
 
@@ -146,7 +146,7 @@ parallels:
 *as a serpent its old worn-out skin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Uragasuttavaṇṇanā §8
+> - **Commentary (Atthakathā)**: [[snp1_1_att#§8|Uragasuttavaṇṇanā §8]]
 
 ### Section 9
 
@@ -160,7 +160,7 @@ parallels:
 *as a serpent its old worn-out skin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Uragasuttavaṇṇanā §9
+> - **Commentary (Atthakathā)**: [[snp1_1_att#§9|Uragasuttavaṇṇanā §9]]
 
 ### Section 10
 
@@ -174,7 +174,7 @@ parallels:
 *as a serpent its old worn-out skin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Uragasuttavaṇṇanā §10-13
+> - **Commentary (Atthakathā)**: [[snp1_1_att#§10-13|Uragasuttavaṇṇanā §10-13]]
 
 ### Section 11
 
@@ -188,7 +188,7 @@ parallels:
 *as a serpent its old worn-out skin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Uragasuttavaṇṇanā §10-13
+> - **Commentary (Atthakathā)**: [[snp1_1_att#§10-13|Uragasuttavaṇṇanā §10-13]]
 
 ### Section 12
 
@@ -202,7 +202,7 @@ parallels:
 *as a serpent its old worn-out skin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Uragasuttavaṇṇanā §10-13
+> - **Commentary (Atthakathā)**: [[snp1_1_att#§10-13|Uragasuttavaṇṇanā §10-13]]
 
 ### Section 13
 
@@ -216,7 +216,7 @@ parallels:
 *as a serpent its old worn-out skin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Uragasuttavaṇṇanā §10-13
+> - **Commentary (Atthakathā)**: [[snp1_1_att#§10-13|Uragasuttavaṇṇanā §10-13]]
 
 ### Section 14
 
@@ -230,7 +230,7 @@ parallels:
 *as a serpent its old worn-out skin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Uragasuttavaṇṇanā §14
+> - **Commentary (Atthakathā)**: [[snp1_1_att#§14|Uragasuttavaṇṇanā §14]]
 
 ### Section 15
 
@@ -244,7 +244,7 @@ parallels:
 *as a serpent its old worn-out skin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Uragasuttavaṇṇanā §15
+> - **Commentary (Atthakathā)**: [[snp1_1_att#§15|Uragasuttavaṇṇanā §15]]
 
 ### Section 16
 
@@ -258,7 +258,7 @@ parallels:
 *as a serpent its old worn-out skin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Uragasuttavaṇṇanā §16
+> - **Commentary (Atthakathā)**: [[snp1_1_att#§16|Uragasuttavaṇṇanā §16]]
 
 ### Section 17
 
@@ -273,7 +273,7 @@ parallels:
 *Uragasuttaṁ paṭhamaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Uragasuttavaṇṇanā §17
+> - **Commentary (Atthakathā)**: [[snp1_1_att#§17|Uragasuttavaṇṇanā §17]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

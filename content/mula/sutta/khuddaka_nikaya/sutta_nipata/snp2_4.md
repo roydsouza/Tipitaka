@@ -24,7 +24,7 @@ parallels:
 # Khuddaka Nikāya: Sutta Nipāta
 **Navigation**: [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Sutta Nipāta]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[snp2_4_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[five_precepts|Five Precepts]] | [[three_refuges|Three Refuges]]
 
 ## SNP2.4: Maṅgalasutta — *Blessings*
@@ -41,7 +41,7 @@ parallels:
 *Standing to one side, that deity addressed the Buddha in verse:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_4_att|Commentary]]
 
 ### Section 2
 
@@ -55,7 +55,7 @@ parallels:
 *declare the highest blessing.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_4_att|Commentary]]
 
 ### Section 3
 
@@ -69,7 +69,7 @@ parallels:
 *this is the highest blessing.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_4_att|Commentary]]
 
 ### Section 4
 
@@ -83,7 +83,7 @@ parallels:
 *this is the highest blessing.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_4_att|Commentary]]
 
 ### Section 5
 
@@ -97,7 +97,7 @@ parallels:
 *this is the highest blessing.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_4_att|Commentary]]
 
 ### Section 6
 
@@ -111,7 +111,7 @@ parallels:
 *this is the highest blessing.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_4_att|Commentary]]
 
 ### Section 7
 
@@ -125,7 +125,7 @@ parallels:
 *this is the highest blessing.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_4_att|Commentary]]
 
 ### Section 8
 
@@ -139,7 +139,7 @@ parallels:
 *this is the highest blessing.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_4_att|Commentary]]
 
 ### Section 9
 
@@ -153,7 +153,7 @@ parallels:
 *this is the highest blessing.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_4_att|Commentary]]
 
 ### Section 10
 
@@ -167,7 +167,7 @@ parallels:
 *this is the highest blessing.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_4_att|Commentary]]
 
 ### Section 11
 
@@ -181,7 +181,7 @@ parallels:
 *this is the highest blessing.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_4_att|Commentary]]
 
 ### Section 12
 
@@ -195,7 +195,7 @@ parallels:
 *this is the highest blessing.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_4_att|Commentary]]
 
 ### Section 13
 
@@ -210,7 +210,7 @@ parallels:
 *Maṅgalasuttaṁ catutthaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_4_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

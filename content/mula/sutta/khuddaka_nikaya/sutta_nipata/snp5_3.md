@@ -24,7 +24,7 @@ parallels:
 # Khuddaka Nikāya: Sutta Nipāta
 **Navigation**: [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Sutta Nipāta]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[snp5_3_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[four_noble_truths|Four Noble Truths]] | [[dependent_origination|Dependent Origination]]
 
 ## SNP5.3: Tissametteyyamāṇavapucchā — *The Questions of Tissametteyya*
@@ -47,7 +47,7 @@ parallels:
 *Who here has escaped the seamstress?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_3_att|Commentary]]
 
 ### Section 2
 
@@ -63,7 +63,7 @@ parallels:
 *that’s who has no disturbances.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_3_att|Commentary]]
 
 ### Section 3
 
@@ -78,7 +78,7 @@ parallels:
 *Tissametteyyamāṇavapucchā dutiyā.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_3_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (28 entries, rarest first)

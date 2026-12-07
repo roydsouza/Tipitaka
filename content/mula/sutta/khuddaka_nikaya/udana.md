@@ -22,7 +22,7 @@ tags:
 
 *Inspired Utterances*
 
-**Related Texts**: Commentary (Atthakathā)
+**Related Texts**: [[udana_att|Commentary (Atthakathā)]]
 **Mātikā**: [[three_marks|Three Marks of Existence]], [[dependent_origination|Dependent Origination]], [[five_precepts|Five Precepts]], [[eight_precepts|Eight Precepts]], [[five_spiritual_faculties|Five Spiritual Faculties]]
 
 *Full collection of 80 suttas across 8 vaggas (Uraga, Mucalinda, Nanda, Meghiya, Soṇa, Jaccandha, Cūḷa, Pāṭaligāmiya).*

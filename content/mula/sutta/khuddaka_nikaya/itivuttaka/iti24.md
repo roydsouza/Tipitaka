@@ -27,7 +27,7 @@ parallels:
 # Khuddaka Nikāya: Itivuttaka
 **Navigation**: [[mula/sutta/khuddaka_nikaya/itivuttaka/Mula-Itivuttaka-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/itivuttaka/Mula-Itivuttaka-Index|Itivuttaka]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[iti24_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[five_precepts|Five Precepts]]
 
 ## ITI24: Aṭṭhipuñjasutta — *A Heap of Bones*
@@ -38,7 +38,7 @@ parallels:
 *This was said by the Buddha, the Perfected One: that is what I heard.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti24_att|Commentary]]
 
 ### Section 2
 
@@ -50,7 +50,7 @@ parallels:
 *On this it is said:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti24_att|Commentary]]
 
 ### Section 3
 
@@ -64,7 +64,7 @@ parallels:
 *so said the great seer.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti24_att|Commentary]]
 
 ### Section 4
 
@@ -78,7 +78,7 @@ parallels:
 *near the Mountainfold of the Magadhans.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti24_att|Commentary]]
 
 ### Section 5
 
@@ -96,7 +96,7 @@ parallels:
 *that leads to the stilling of suffering.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti24_att|Commentary]]
 
 ### Section 6
 
@@ -110,7 +110,7 @@ parallels:
 *with the ending of all fetters.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti24_att|Commentary]]
 
 ### Section 7
 
@@ -119,7 +119,7 @@ parallels:
 *Catutthaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti24_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

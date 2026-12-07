@@ -22,7 +22,7 @@ parallels:
 # Khuddaka Nikāya: Sutta Nipāta
 **Navigation**: [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Sutta Nipāta]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[snp3_9_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[noble_eightfold_path|Noble Eightfold Path]]
 
 ## SNP3.9: Vāseṭṭhasutta — *With Vāseṭṭha*
@@ -43,7 +43,7 @@ parallels:
 *“How do you become a brahmin?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 2
 
@@ -55,7 +55,7 @@ parallels:
 *then you’re a brahmin.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 3
 
@@ -69,7 +69,7 @@ parallels:
 *But neither was able to persuade the other.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 4
 
@@ -89,7 +89,7 @@ parallels:
 *“Yes, worthy sir,” replied Bhāradvāja.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 5
 
@@ -101,7 +101,7 @@ parallels:
 *and Vāseṭṭha addressed the Buddha in verse:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 6
 
@@ -115,7 +115,7 @@ parallels:
 *and he of Tārukkha.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 7
 
@@ -129,7 +129,7 @@ parallels:
 *we match our tutors in recitation.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 8
 
@@ -147,7 +147,7 @@ parallels:
 *Oh Clear-eyed One, know this as our debate.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 9
 
@@ -161,7 +161,7 @@ parallels:
 *renowned as the awakened one.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 10
 
@@ -175,7 +175,7 @@ parallels:
 *Gotama in the world.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 11
 
@@ -193,7 +193,7 @@ parallels:
 *so we can recognize a brahmin.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 12
 
@@ -209,7 +209,7 @@ parallels:
 *for species are indeed diverse.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 13
 
@@ -223,7 +223,7 @@ parallels:
 *for species are indeed diverse.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 14
 
@@ -237,7 +237,7 @@ parallels:
 *for species are indeed diverse.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 15
 
@@ -251,7 +251,7 @@ parallels:
 *for species are indeed diverse.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 16
 
@@ -265,7 +265,7 @@ parallels:
 *for species are indeed diverse.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 17
 
@@ -279,7 +279,7 @@ parallels:
 *for species are indeed diverse.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 18
 
@@ -293,7 +293,7 @@ parallels:
 *for species are indeed diverse.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 19
 
@@ -307,7 +307,7 @@ parallels:
 *are not defined by birth.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 20
 
@@ -321,7 +321,7 @@ parallels:
 *not by lips nor by eyebrow,*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 21
 
@@ -335,7 +335,7 @@ parallels:
 *not by groin nor by genitals,*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 22
 
@@ -353,7 +353,7 @@ parallels:
 *as it is for other species.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 23
 
@@ -367,7 +367,7 @@ parallels:
 *are spoken of by convention.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 24
 
@@ -381,7 +381,7 @@ parallels:
 *as a farmer, not a brahmin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 25
 
@@ -395,7 +395,7 @@ parallels:
 *as a professional, not a brahmin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 26
 
@@ -409,7 +409,7 @@ parallels:
 *as a trader, not a brahmin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 27
 
@@ -423,7 +423,7 @@ parallels:
 *as a servant, not a brahmin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 28
 
@@ -437,7 +437,7 @@ parallels:
 *as a bandit, not a brahmin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 29
 
@@ -451,7 +451,7 @@ parallels:
 *as a warrior, not a brahmin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 30
 
@@ -465,7 +465,7 @@ parallels:
 *as a sacrificer, not a brahmin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 31
 
@@ -479,7 +479,7 @@ parallels:
 *as a ruler, not a brahmin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 32
 
@@ -497,7 +497,7 @@ parallels:
 *that’s who I declare a brahmin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 33
 
@@ -511,7 +511,7 @@ parallels:
 *that’s who I declare a brahmin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 34
 
@@ -525,7 +525,7 @@ parallels:
 *that’s who I declare a brahmin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 35
 
@@ -539,7 +539,7 @@ parallels:
 *that’s who I declare a brahmin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 36
 
@@ -553,7 +553,7 @@ parallels:
 *that’s who I declare a brahmin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 37
 
@@ -567,7 +567,7 @@ parallels:
 *that’s who I declare a brahmin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 38
 
@@ -581,7 +581,7 @@ parallels:
 *that’s who I declare a brahmin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 39
 
@@ -595,7 +595,7 @@ parallels:
 *that’s who I declare a brahmin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 40
 
@@ -609,7 +609,7 @@ parallels:
 *that’s who I declare a brahmin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 41
 
@@ -623,7 +623,7 @@ parallels:
 *that’s who I declare a brahmin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 42
 
@@ -637,7 +637,7 @@ parallels:
 *that’s who I declare a brahmin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 43
 
@@ -651,7 +651,7 @@ parallels:
 *that’s who I declare a brahmin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 44
 
@@ -665,7 +665,7 @@ parallels:
 *that’s who I declare a brahmin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 45
 
@@ -679,7 +679,7 @@ parallels:
 *that’s who I declare a brahmin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 46
 
@@ -693,7 +693,7 @@ parallels:
 *that’s who I declare a brahmin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 47
 
@@ -707,7 +707,7 @@ parallels:
 *that’s who I declare a brahmin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 48
 
@@ -721,7 +721,7 @@ parallels:
 *that’s who I declare a brahmin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 49
 
@@ -735,7 +735,7 @@ parallels:
 *that’s who I declare a brahmin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 50
 
@@ -753,7 +753,7 @@ parallels:
 *that’s who I declare a brahmin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 51
 
@@ -767,7 +767,7 @@ parallels:
 *that’s who I declare a brahmin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 52
 
@@ -781,7 +781,7 @@ parallels:
 *that’s who I declare a brahmin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 53
 
@@ -795,7 +795,7 @@ parallels:
 *that’s who I declare a brahmin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 54
 
@@ -809,7 +809,7 @@ parallels:
 *that’s who I declare a brahmin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 55
 
@@ -823,7 +823,7 @@ parallels:
 *that’s who I declare a brahmin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 56
 
@@ -837,7 +837,7 @@ parallels:
 *that’s who I declare a brahmin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 57
 
@@ -851,7 +851,7 @@ parallels:
 *that’s who I declare a brahmin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 58
 
@@ -865,7 +865,7 @@ parallels:
 *that’s who I declare a brahmin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 59
 
@@ -879,7 +879,7 @@ parallels:
 *that’s who I declare a brahmin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 60
 
@@ -893,7 +893,7 @@ parallels:
 *they’re formulated in each case.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 61
 
@@ -907,7 +907,7 @@ parallels:
 *that one is a brahmin by birth.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 62
 
@@ -921,7 +921,7 @@ parallels:
 *and by deeds a non-brahmin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 63
 
@@ -935,7 +935,7 @@ parallels:
 *by deeds are you a servant;*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 64
 
@@ -949,7 +949,7 @@ parallels:
 *by deeds you’re a ruler.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 65
 
@@ -963,7 +963,7 @@ parallels:
 *they’re expert in deeds and their results.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 66
 
@@ -977,7 +977,7 @@ parallels:
 *like a moving chariot’s linchpin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 67
 
@@ -991,7 +991,7 @@ parallels:
 *this is the supreme brahmin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 68
 
@@ -1005,7 +1005,7 @@ parallels:
 *as the Divinity and Sakka to the wise.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 ### Section 69
 
@@ -1018,7 +1018,7 @@ parallels:
 *Vāseṭṭhasuttaṁ navamaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_9_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

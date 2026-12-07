@@ -22,7 +22,7 @@ parallels:
 # Khuddaka Nikāya: Sutta Nipāta
 **Navigation**: [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Sutta Nipāta]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[snp1_8_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[four_sublime_states|Four Sublime States]] | [[three_refuges|Three Refuges]]
 
 ## SNP 1.8: Mettasutta — *The Loving-Kindness Discourse*
@@ -39,7 +39,7 @@ parallels:
 *easy to speak to, gentle and humble;*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Mettasuttavaṇṇanā §143
+> - **Commentary (Atthakathā)**: [[snp1_8_att#§143|Mettasuttavaṇṇanā §143]]
 
 ### Verse 2
 
@@ -53,7 +53,7 @@ parallels:
 *courteous, not fawning on families.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Mettasuttavaṇṇanā §144
+> - **Commentary (Atthakathā)**: [[snp1_8_att#§144|Mettasuttavaṇṇanā §144]]
 
 ### Verse 3
 
@@ -67,7 +67,7 @@ parallels:
 *May all beings be happy!*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Mettasuttavaṇṇanā §145
+> - **Commentary (Atthakathā)**: [[snp1_8_att#§145|Mettasuttavaṇṇanā §145]]
 
 ### Verse 4
 
@@ -81,7 +81,7 @@ parallels:
 *medium, small, tiny or round,*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Mettasuttavaṇṇanā §146
+> - **Commentary (Atthakathā)**: [[snp1_8_att#§146|Mettasuttavaṇṇanā §146]]
 
 ### Verse 5
 
@@ -95,7 +95,7 @@ parallels:
 *may all beings be happy!*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Mettasuttavaṇṇanā §147
+> - **Commentary (Atthakathā)**: [[snp1_8_att#§147|Mettasuttavaṇṇanā §147]]
 
 ### Verse 6
 
@@ -109,7 +109,7 @@ parallels:
 *let them not wish pain on each other.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Mettasuttavaṇṇanā §148
+> - **Commentary (Atthakathā)**: [[snp1_8_att#§148|Mettasuttavaṇṇanā §148]]
 
 ### Verse 7
 
@@ -123,7 +123,7 @@ parallels:
 *unfold a boundless heart.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Mettasuttavaṇṇanā §149
+> - **Commentary (Atthakathā)**: [[snp1_8_att#§149|Mettasuttavaṇṇanā §149]]
 
 ### Verse 8
 
@@ -137,7 +137,7 @@ parallels:
 *unconstricted, without enmity or foe.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Mettasuttavaṇṇanā §150
+> - **Commentary (Atthakathā)**: [[snp1_8_att#§150|Mettasuttavaṇṇanā §150]]
 
 ### Verse 9
 
@@ -151,7 +151,7 @@ parallels:
 *for this, they say, is a divine meditation <j>in this life.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Mettasuttavaṇṇanā §151
+> - **Commentary (Atthakathā)**: [[snp1_8_att#§151|Mettasuttavaṇṇanā §151]]
 
 ### Verse 10
 
@@ -166,7 +166,7 @@ parallels:
 *Mettasuttaṁ aṭṭhamaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Mettasuttavaṇṇanā §152
+> - **Commentary (Atthakathā)**: [[snp1_8_att#§152|Mettasuttavaṇṇanā §152]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

@@ -22,7 +22,7 @@ tags:
 # Khuddaka Nikāya: Sutta Nipāta
 **Navigation**: [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Sutta Nipāta]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[snp1_6_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[five_precepts|Five Precepts]]
 
 ## SNP1.6: Parābhavasutta — *Downfall*
@@ -39,7 +39,7 @@ tags:
 *Standing to one side, that deity addressed the Buddha in verse:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Parābhavasuttavaṇṇanā §91
+> - **Commentary (Atthakathā)**: [[snp1_6_att#§91|Parābhavasuttavaṇṇanā §91]]
 
 ### Section 2
 
@@ -53,7 +53,7 @@ tags:
 *what leads to downfall?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Parābhavasuttavaṇṇanā §91
+> - **Commentary (Atthakathā)**: [[snp1_6_att#§91|Parābhavasuttavaṇṇanā §91]]
 
 ### Section 3
 
@@ -67,7 +67,7 @@ tags:
 *but a hater of the teaching meets their downfall.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Parābhavasuttavaṇṇanā §92
+> - **Commentary (Atthakathā)**: [[snp1_6_att#§92|Parābhavasuttavaṇṇanā §92]]
 
 ### Section 4
 
@@ -81,7 +81,7 @@ tags:
 *what leads to downfall?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Parābhavasuttavaṇṇanā §93
+> - **Commentary (Atthakathā)**: [[snp1_6_att#§93|Parābhavasuttavaṇṇanā §93]]
 
 ### Section 5
 
@@ -95,7 +95,7 @@ tags:
 *and that leads to his downfall.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Parābhavasuttavaṇṇanā §94
+> - **Commentary (Atthakathā)**: [[snp1_6_att#§94|Parābhavasuttavaṇṇanā §94]]
 
 ### Section 6
 
@@ -109,7 +109,7 @@ tags:
 *what leads to downfall?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Parābhavasuttavaṇṇanā §94
+> - **Commentary (Atthakathā)**: [[snp1_6_att#§94|Parābhavasuttavaṇṇanā §94]]
 
 ### Section 7
 
@@ -123,7 +123,7 @@ tags:
 *and that leads to his downfall.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Parābhavasuttavaṇṇanā §96
+> - **Commentary (Atthakathā)**: [[snp1_6_att#§96|Parābhavasuttavaṇṇanā §96]]
 
 ### Section 8
 
@@ -137,7 +137,7 @@ tags:
 *what leads to downfall?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Parābhavasuttavaṇṇanā §96
+> - **Commentary (Atthakathā)**: [[snp1_6_att#§96|Parābhavasuttavaṇṇanā §96]]
 
 ### Section 9
 
@@ -151,7 +151,7 @@ tags:
 *and that leads to his downfall.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Parābhavasuttavaṇṇanā §98
+> - **Commentary (Atthakathā)**: [[snp1_6_att#§98|Parābhavasuttavaṇṇanā §98]]
 
 ### Section 10
 
@@ -165,7 +165,7 @@ tags:
 *what leads to downfall?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Parābhavasuttavaṇṇanā §98
+> - **Commentary (Atthakathā)**: [[snp1_6_att#§98|Parābhavasuttavaṇṇanā §98]]
 
 ### Section 11
 
@@ -179,7 +179,7 @@ tags:
 *and that leads to his downfall.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Parābhavasuttavaṇṇanā §100
+> - **Commentary (Atthakathā)**: [[snp1_6_att#§100|Parābhavasuttavaṇṇanā §100]]
 
 ### Section 12
 
@@ -193,7 +193,7 @@ tags:
 *what leads to downfall?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Parābhavasuttavaṇṇanā §100
+> - **Commentary (Atthakathā)**: [[snp1_6_att#§100|Parābhavasuttavaṇṇanā §100]]
 
 ### Section 13
 
@@ -207,7 +207,7 @@ tags:
 *and that leads to his downfall.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Parābhavasuttavaṇṇanā §102
+> - **Commentary (Atthakathā)**: [[snp1_6_att#§102|Parābhavasuttavaṇṇanā §102]]
 
 ### Section 14
 
@@ -221,7 +221,7 @@ tags:
 *what leads to downfall?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Parābhavasuttavaṇṇanā §102
+> - **Commentary (Atthakathā)**: [[snp1_6_att#§102|Parābhavasuttavaṇṇanā §102]]
 
 ### Section 15
 
@@ -235,7 +235,7 @@ tags:
 *and that leads to his downfall.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Parābhavasuttavaṇṇanā §104
+> - **Commentary (Atthakathā)**: [[snp1_6_att#§104|Parābhavasuttavaṇṇanā §104]]
 
 ### Section 16
 
@@ -249,7 +249,7 @@ tags:
 *what leads to downfall?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Parābhavasuttavaṇṇanā §104
+> - **Commentary (Atthakathā)**: [[snp1_6_att#§104|Parābhavasuttavaṇṇanā §104]]
 
 ### Section 17
 
@@ -263,7 +263,7 @@ tags:
 *and that leads to his downfall.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Parābhavasuttavaṇṇanā §106
+> - **Commentary (Atthakathā)**: [[snp1_6_att#§106|Parābhavasuttavaṇṇanā §106]]
 
 ### Section 18
 
@@ -277,7 +277,7 @@ tags:
 *what leads to downfall?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Parābhavasuttavaṇṇanā §106
+> - **Commentary (Atthakathā)**: [[snp1_6_att#§106|Parābhavasuttavaṇṇanā §106]]
 
 ### Section 19
 
@@ -291,7 +291,7 @@ tags:
 *and that leads to his downfall.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Parābhavasuttavaṇṇanā §108
+> - **Commentary (Atthakathā)**: [[snp1_6_att#§108|Parābhavasuttavaṇṇanā §108]]
 
 ### Section 20
 
@@ -305,7 +305,7 @@ tags:
 *what leads to downfall?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Parābhavasuttavaṇṇanā §108
+> - **Commentary (Atthakathā)**: [[snp1_6_att#§108|Parābhavasuttavaṇṇanā §108]]
 
 ### Section 21
 
@@ -319,7 +319,7 @@ tags:
 *and that leads to his downfall.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Parābhavasuttavaṇṇanā §110
+> - **Commentary (Atthakathā)**: [[snp1_6_att#§110|Parābhavasuttavaṇṇanā §110]]
 
 ### Section 22
 
@@ -333,7 +333,7 @@ tags:
 *what leads to downfall?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Parābhavasuttavaṇṇanā §110
+> - **Commentary (Atthakathā)**: [[snp1_6_att#§110|Parābhavasuttavaṇṇanā §110]]
 
 ### Section 23
 
@@ -347,7 +347,7 @@ tags:
 *and that leads to his downfall.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Parābhavasuttavaṇṇanā §112
+> - **Commentary (Atthakathā)**: [[snp1_6_att#§112|Parābhavasuttavaṇṇanā §112]]
 
 ### Section 24
 
@@ -361,7 +361,7 @@ tags:
 *what leads to downfall?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Parābhavasuttavaṇṇanā §112
+> - **Commentary (Atthakathā)**: [[snp1_6_att#§112|Parābhavasuttavaṇṇanā §112]]
 
 ### Section 25
 
@@ -375,7 +375,7 @@ tags:
 *and that leads to his downfall.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Parābhavasuttavaṇṇanā §114
+> - **Commentary (Atthakathā)**: [[snp1_6_att#§114|Parābhavasuttavaṇṇanā §114]]
 
 ### Section 26
 
@@ -390,7 +390,7 @@ tags:
 *Parābhavasuttaṁ chaṭṭhaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Parābhavasuttavaṇṇanā §114
+> - **Commentary (Atthakathā)**: [[snp1_6_att#§114|Parābhavasuttavaṇṇanā §114]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

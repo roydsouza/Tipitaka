@@ -14,7 +14,7 @@ layer: mula
 **Navigation**: [[mula/vinaya/Mula-Vinaya-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/vinaya/Mula-Vinaya-Index|Vinaya Piṭaka]]
 
 **Related Precepts**: [[matika/five_precepts|Five Precepts (Pañcasīla)]] | [[matika/eight_precepts|Eight Precepts (Aṭṭhaṅgasīla)]]
-**Commentary**: Kaṅkhāvitaraṇī (The Dispeller of Doubts)
+**Commentary**: [[atthakatha/vinaya/kankhavitarani|Kaṅkhāvitaraṇī (The Dispeller of Doubts)]]
 
 ## 🎧 Chanting Recitation
 ![Bhikkhu Pātimokkha Chanting Recitation](../../practice/audio/bhikkhu_patimokkha.mp3)

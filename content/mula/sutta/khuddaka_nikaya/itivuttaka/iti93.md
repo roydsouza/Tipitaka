@@ -20,7 +20,7 @@ tags:
 # Khuddaka Nikāya: Itivuttaka
 **Navigation**: [[mula/sutta/khuddaka_nikaya/itivuttaka/Mula-Itivuttaka-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/itivuttaka/Mula-Itivuttaka-Index|Itivuttaka]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[iti93_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[noble_eightfold_path|Noble Eightfold Path]]
 
 ## ITI93: Aggisutta — *Fire*
@@ -31,7 +31,7 @@ tags:
 *This was said by the Buddha, the Perfected One: that is what I heard.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti93_att|Commentary]]
 
 ### Section 2
 
@@ -49,7 +49,7 @@ tags:
 *On this it is said:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti93_att|Commentary]]
 
 ### Section 3
 
@@ -63,7 +63,7 @@ tags:
 *a person kills living creatures;*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti93_att|Commentary]]
 
 ### Section 4
 
@@ -77,7 +77,7 @@ tags:
 *people are caught up in substantial reality.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti93_att|Commentary]]
 
 ### Section 5
 
@@ -91,7 +91,7 @@ tags:
 *not freed from Māra’s bonds.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti93_att|Commentary]]
 
 ### Section 6
 
@@ -105,7 +105,7 @@ tags:
 *always perceiving ugliness;*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti93_att|Commentary]]
 
 ### Section 7
 
@@ -119,7 +119,7 @@ tags:
 *that leads to penetration.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti93_att|Commentary]]
 
 ### Section 8
 
@@ -133,7 +133,7 @@ tags:
 *completely transcending suffering.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti93_att|Commentary]]
 
 ### Section 9
 
@@ -147,7 +147,7 @@ tags:
 *they come not back to future lives.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti93_att|Commentary]]
 
 ### Section 10
 
@@ -156,7 +156,7 @@ tags:
 *Catutthaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti93_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

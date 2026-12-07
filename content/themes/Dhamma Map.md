@@ -119,4 +119,4 @@ updated: 2026-10-21
 **Precision (calibrated 2026-10-18, reading pass completed 2026-10-21):** On Lilith and Minerva's 80-pair gold sample, raw term density alone was ~50% core (40 of 80). Requiring both reading-pass judges to vote `CORE` raised core precision on that sample to **84%** (31 of 37, with **0 wrong** assignments—the remaining 6 were genuine `ALSO` mentions), while routing single-`CORE` split verdicts to *Also discussed* captured valid discussions with 0 wrong assignments.
 
 ---
-*Built 2026-10-17 by Galena from Roy's approved concept list; the graphic is by Serenity. Related: [[mula/sutta/Mula-Sutta-Index|the Sutta Piṭaka]] · Buddhism ↗ · [[matika/Matika-Index|the Mātikā]].*
+*Built 2026-10-17 by Galena from Roy's approved concept list; the graphic is by Serenity. Related: [[mula/sutta/Mula-Sutta-Index|the Sutta Piṭaka]] · [Buddhism ↗](https://roydsouza.github.io/Buddhism/) · [[matika/Matika-Index|the Mātikā]].*

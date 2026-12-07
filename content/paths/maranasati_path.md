@@ -46,7 +46,7 @@ Understanding why death must be recollected and how to arouse energy.
 
 *   **[[an6_19|AN 6.19: Paṭhamamaraṇassatisutta]]**  
     *Practice Focus*: The Buddha explains that mindfulness of death, when developed, is of great fruit and benefit. He points out that merely contemplating "I might live for a day and a night" is negligent. True mindfulness of death is practicing with the urgency that one might not live even for the time it takes to chew a single mouthful of food.  
-    *Commentaries*: Commentary · Sub-commentary
+    *Commentaries*: [[an6_19_att|Commentary]] · [[an6_19_tik|Sub-commentary]]
 
 ---
 
@@ -55,7 +55,7 @@ Examining the heart for unskilful qualities that would cause regret at death.
 
 *   **[[an6_20|AN 6.20: Dutiyamaraṇassatisutta]]**  
     *Practice Focus*: The Buddha instructs the practitioner to review their mind at evening and morning: "Are there any evil, unskilful qualities in me that would cause me harm if I die tonight?" If so, one should use intense effort to abandon them, just as one would put out a fire in one's turban.  
-    *Commentaries*: Commentary · Sub-commentary
+    *Commentaries*: [[an6_20_att|Commentary]] · [[an6_20_tik|Sub-commentary]]
 
 ---
 
@@ -64,7 +64,7 @@ Contemplating the inevitability of death from all directions.
 
 *   **[[an8_73|AN 8.73: Paṭhamamaraṇassatisutta]]**  
     *Practice Focus*: The Buddha instructs the monks to contemplate death as approaching from the eight directions, reminding them of the impermanence of all formations.  
-    *Commentaries*: Commentary · Sub-commentary
+    *Commentaries*: [[an8_73_att|Commentary]] · [[an8_73_tik|Sub-commentary]]
 
 ---
 
@@ -73,7 +73,7 @@ Facing the death of a beloved teacher and preparing for one's own departure.
 
 *   **[[sn47|SN 47.13: Cundasutta]]**  
     *Practice Focus*: Cunda and Ānanda are grieved by the parinibbāna of Sāriputta. The Buddha comforts them, reminding them that Sāriputta did not take away the virtue, concentration, wisdom, or liberation of the Saṅgha when he died. He urges them to "live as islands to yourselves, with the Dhamma as your island."  
-    *Commentaries*: Commentary · Sub-commentary
+    *Commentaries*: [[sn47_att|Commentary]] · [[sn47_tik|Sub-commentary]]
 
 ---
 

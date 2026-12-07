@@ -54,7 +54,7 @@ Before understanding craving's structure, the practitioner must see precisely *w
 
 *   **[[sn35|SN 35: Saḷāyatanasaṃyutta]]**  
     *Practice Focus*: The Saḷāyatanasaṃyutta exhaustively maps how contact (*phassa*) at the six sense bases — eye, ear, nose, tongue, body, mind — gives rise to feeling, which gives rise to craving. The fires of passion, aversion, and delusion burn at the point of sense contact. Several suttas in this collection describe "restraint of the sense faculties" (*indriyasaṃvara*) as the first-line practice for not feeding craving at its source.  
-    *Commentaries*: Commentary · Sub-commentary
+    *Commentaries*: [[sn35_att|Commentary]] · [[sn35_tik|Sub-commentary]]
 
 ---
 
@@ -64,7 +64,7 @@ Once craving arises through sense contact, it clings to *something* — and the 
 
 *   **[[sn22|SN 22: Khandhasaṃyutta]]**  
     *Practice Focus*: The Khandhasaṃyutta surveys the five aggregates from every angle. Craving (*taṇhā*) for form, for feeling, for perception, for formations, for consciousness is directly named. A practitioner who sees each aggregate as "not mine, not I, not my self" (*n'etaṃ mama, n'eso'ham asmi, na m'eso attā*) loosens craving's grip at the level of what it clings to.  
-    *Commentaries*: Commentary · Sub-commentary
+    *Commentaries*: [[sn22_att|Commentary]] · [[sn22_tik|Sub-commentary]]
 
 ---
 
@@ -74,7 +74,7 @@ The Cūḷavedallasutta is one of the canon's most analytically precise texts. D
 
 *   **[[mn44|MN 44: Cūḷavedallasutta]]**  
     *Practice Focus*: Dhammadinnā explains that craving (*taṇhā*) is the "fettering bond" in the context of feeling — sensing something pleasant, craving follows. She then defines the four kinds of clinging (*upādāna*): to sensual pleasures, to views, to rules and vows, and to a doctrine of self. The cessation of clinging is simply the cessation of craving — the same path that leads to nibbāna.  
-    *Commentaries*: Commentary · Sub-commentary
+    *Commentaries*: [[mn44_att|Commentary]] · [[mn44_tik|Sub-commentary]]
 
 ---
 
@@ -84,7 +84,7 @@ The Mahānidānasutta gives the most detailed canonical treatment of dependent o
 
 *   **[[dn15|DN 15: Mahānidānasutta]]**  
     *Practice Focus*: The Buddha explains that just as craving arises from feeling, name-and-form (*nāmarūpa*) arises from consciousness, and consciousness from name-and-form — they are mutually co-dependent. The sutta then describes the "seven stations of consciousness" and the ways beings cling to becoming. The famous dialogue about a "self" concludes by showing how, with the cessation of craving, neither grasping nor becoming nor birth nor death arise. Read slowly: one link at a time.  
-    *Commentaries*: Commentary · Sub-commentary
+    *Commentaries*: [[dn15_att|Commentary]] · [[dn15_tik|Sub-commentary]]
 
 ---
 
@@ -94,7 +94,7 @@ The Sabbāsavasutta provides the most practical framework for working with cravi
 
 *   **[[mn2|MN 2: Sabbāsavasutta]]**  
     *Practice Focus*: The seven methods — by seeing (*dassana*), restraint (*saṃvara*), using (*paṭisevana*), enduring (*adhivāsana*), avoiding (*parivajjana*), removing (*vinodana*), and developing (*bhāvanā*) — classify the specific causes of craving and the corresponding response. Many "problems" are not things to eliminate but things never to attend to in the first place. The commentary is particularly helpful here.  
-    *Commentaries*: Commentary · Sub-commentary
+    *Commentaries*: [[mn2_att|Commentary]] · [[mn2_tik|Sub-commentary]]
 
 ---
 
@@ -104,7 +104,7 @@ The Aṭṭhakavagga (Chapter 4 of the Sutta Nipāta) is among the oldest strata
 
 *   **[[snp4_1|Snp 4.1]] – [[snp4_16|Snp 4.16]]: Aṭṭhakavagga**  
     *Practice Focus*: The Aṭṭhakavagga returns again and again to the theme of the "one who does not grasp" (*ādānaṃ na gaṇhāti*) — who has put down the burden, who is not caught in disputes about views, who does not define themselves by their attainments. Particularly worth reading in sequence: Snp 4.1 (sense pleasures), 4.5 (the burden), 4.9 (Māgandiyasutta — on not clinging to views even of the Dhamma), 4.14 (non-involvement), 4.15 (the hasty monk who clings to rules), and 4.16 (Sāriputta's non-clinging).  
-    *Commentaries*: Commentary (4.1) · Commentary (4.9) · Commentary (4.16)
+    *Commentaries*: [[snp4_1_att|Commentary (4.1)]] · [[snp4_9_att|Commentary (4.9)]] · [[snp4_16_att|Commentary (4.16)]]
 
 ---
 

@@ -24,7 +24,7 @@ parallels:
 # Khuddaka Nikāya: Sutta Nipāta
 **Navigation**: [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Sutta Nipāta]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[snp4_3_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[three_marks|Three Marks]] | [[five_aggregates|Five Aggregates]]
 
 ## SNP4.3: Duṭṭhaṭṭhakasutta — *Eight on Malice*
@@ -41,7 +41,7 @@ parallels:
 *which is why they’ve no barrenness at all.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_3_att|Commentary]]
 
 ### Section 2
 
@@ -55,7 +55,7 @@ parallels:
 *you’d speak according to your notion.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_3_att|Commentary]]
 
 ### Section 3
 
@@ -69,7 +69,7 @@ parallels:
 *since they speak on themselves of their own accord.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_3_att|Commentary]]
 
 ### Section 4
 
@@ -83,7 +83,7 @@ parallels:
 *who have no pretensions about anything in the world.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_3_att|Commentary]]
 
 ### Section 5
 
@@ -97,7 +97,7 @@ parallels:
 *they become dependent on that, <j>relying on unstable peace.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_3_att|Commentary]]
 
 ### Section 6
 
@@ -111,7 +111,7 @@ parallels:
 *ditches one teaching and takes up another.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_3_att|Commentary]]
 
 ### Section 7
 
@@ -125,7 +125,7 @@ parallels:
 *by what path would they go? They are not involved.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_3_att|Commentary]]
 
 ### Section 8
 
@@ -140,7 +140,7 @@ parallels:
 *Duṭṭhaṭṭhakasuttaṁ tatiyaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_3_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

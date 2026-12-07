@@ -20,7 +20,7 @@ tags:
 # Khuddaka Nikāya: Sutta Nipāta
 **Navigation**: [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Sutta Nipāta]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[snp2_2_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[five_precepts|Five Precepts]]
 
 ## SNP2.2: Āmagandhasutta — *Putrefaction*
@@ -37,7 +37,7 @@ tags:
 *They don’t lie to get what they want.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_2_att|Commentary]]
 
 ### Section 2
 
@@ -51,7 +51,7 @@ tags:
 *Kassapa, you eat putrefaction.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_2_att|Commentary]]
 
 ### Section 3
 
@@ -69,7 +69,7 @@ tags:
 *what do you take to be putrefaction?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_2_att|Commentary]]
 
 ### Section 4
 
@@ -83,7 +83,7 @@ tags:
 *this is putrefaction, not eating meat.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_2_att|Commentary]]
 
 ### Section 5
 
@@ -97,7 +97,7 @@ tags:
 *this is putrefaction, not eating meat.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_2_att|Commentary]]
 
 ### Section 6
 
@@ -111,7 +111,7 @@ tags:
 *this is putrefaction, not eating meat.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_2_att|Commentary]]
 
 ### Section 7
 
@@ -125,7 +125,7 @@ tags:
 *this is putrefaction, not eating meat.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_2_att|Commentary]]
 
 ### Section 8
 
@@ -139,7 +139,7 @@ tags:
 *this is putrefaction, not eating meat.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_2_att|Commentary]]
 
 ### Section 9
 
@@ -153,7 +153,7 @@ tags:
 *this is putrefaction, not eating meat.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_2_att|Commentary]]
 
 ### Section 10
 
@@ -167,7 +167,7 @@ tags:
 *this is putrefaction, not eating meat.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_2_att|Commentary]]
 
 ### Section 11
 
@@ -185,7 +185,7 @@ tags:
 *will cleanse a mortal not free of doubt.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_2_att|Commentary]]
 
 ### Section 12
 
@@ -199,7 +199,7 @@ tags:
 *they don’t cling to the seen and the heard.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_2_att|Commentary]]
 
 ### Section 13
 
@@ -213,7 +213,7 @@ tags:
 *by the sage free of putrefaction, <j>unattached, hard to trace.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_2_att|Commentary]]
 
 ### Section 14
 
@@ -228,7 +228,7 @@ tags:
 *Āmagandhasuttaṁ dutiyaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_2_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

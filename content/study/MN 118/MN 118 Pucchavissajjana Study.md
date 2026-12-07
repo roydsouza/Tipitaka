@@ -9,7 +9,7 @@ notes: "study/notes/MN 118 Pucchavissajjana Notes.md"
 created: 2026-11-28
 ---
 
-[[index|Tipitaka]] › [[Study Index|Study]] › [[study/MN 118/MN 118 Study|MN 118]] › MN 118 Pucchavissajjana › Study
+[[index|Tipitaka]] › [[Study Index|Study]] › [[study/MN 118/MN 118 Study|MN 118]] › [[mn118_pucchavissajjana|MN 118 Pucchavissajjana]] › Study
 
 ![[assets/banners/mn118_pucchavissajjana_banner.jpg]]
 

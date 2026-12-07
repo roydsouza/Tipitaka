@@ -23,7 +23,7 @@ parallels:
 # Khuddaka Nikāya: Sutta Nipāta
 **Navigation**: [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Sutta Nipāta]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[snp5_1_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[four_noble_truths|Four Noble Truths]] | [[dependent_origination|Dependent Origination]]
 
 ## SNP5.1: Vatthugāthā — *Introductory Verses*
@@ -40,7 +40,7 @@ parallels:
 *aspiring to nothingness.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 2
 
@@ -54,7 +54,7 @@ parallels:
 *getting by on gleanings and fruit.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 3
 
@@ -68,7 +68,7 @@ parallels:
 *he performed a great sacrifice.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 4
 
@@ -82,7 +82,7 @@ parallels:
 *another brahmin arrived.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 5
 
@@ -96,7 +96,7 @@ parallels:
 *and asked for five hundred coins.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 6
 
@@ -110,7 +110,7 @@ parallels:
 *and said the following.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 7
 
@@ -124,7 +124,7 @@ parallels:
 *I don’t have five hundred coins.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 8
 
@@ -138,7 +138,7 @@ parallels:
 *let your head explode in seven!”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 9
 
@@ -152,7 +152,7 @@ parallels:
 *Bāvari became distressed.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 10
 
@@ -166,7 +166,7 @@ parallels:
 *he could not enjoy absorption.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 11
 
@@ -180,7 +180,7 @@ parallels:
 *and said the following.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 12
 
@@ -194,7 +194,7 @@ parallels:
 *he has no knowledge at all.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 13
 
@@ -208,7 +208,7 @@ parallels:
 *about heads and head-splitting.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 14
 
@@ -222,7 +222,7 @@ parallels:
 *it is the Victors who have vision.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 15
 
@@ -236,7 +236,7 @@ parallels:
 *Please tell me, goddess.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 16
 
@@ -250,7 +250,7 @@ parallels:
 *a Sakyan, and a beacon.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 17
 
@@ -268,7 +268,7 @@ parallels:
 *he is freed with the ending of attachments.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 18
 
@@ -282,7 +282,7 @@ parallels:
 *he will answer you.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 19
 
@@ -296,7 +296,7 @@ parallels:
 *and he was filled to brimming with joy.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 20
 
@@ -314,7 +314,7 @@ parallels:
 *to the Awakened One, best of men?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 21
 
@@ -328,7 +328,7 @@ parallels:
 *that captain of men understands head-splitting.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 22
 
@@ -342,7 +342,7 @@ parallels:
 *Listen to what I say.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 23
 
@@ -360,7 +360,7 @@ parallels:
 *and see the best of men.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 24
 
@@ -374,7 +374,7 @@ parallels:
 *so we can recognize him.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 25
 
@@ -388,7 +388,7 @@ parallels:
 *complete and in order.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 26
 
@@ -402,7 +402,7 @@ parallels:
 *there is no third.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 27
 
@@ -416,7 +416,7 @@ parallels:
 *he shall govern by principle.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 28
 
@@ -430,7 +430,7 @@ parallels:
 *with veil cast off, supreme.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 29
 
@@ -444,7 +444,7 @@ parallels:
 *but do so only in your mind!*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 30
 
@@ -458,7 +458,7 @@ parallels:
 *the questions in your mind.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 31
 
@@ -472,7 +472,7 @@ parallels:
 *Puṇṇaka and Mettagū,*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 32
 
@@ -486,7 +486,7 @@ parallels:
 *and Jatukaṇṇī the astute,*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 33
 
@@ -500,7 +500,7 @@ parallels:
 *and Piṅgiya the great seer.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 34
 
@@ -514,7 +514,7 @@ parallels:
 *were redolent with the potential <j>of their past deeds.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 35
 
@@ -528,7 +528,7 @@ parallels:
 *with their dreadlocks and hides.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 36
 
@@ -542,7 +542,7 @@ parallels:
 *and Vedisa, and Vanasa.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 37
 
@@ -556,7 +556,7 @@ parallels:
 *and the homestead at Kusinārā.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 38
 
@@ -570,7 +570,7 @@ parallels:
 *fair and delightful.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 39
 
@@ -584,7 +584,7 @@ parallels:
 *they quickly climbed the mountain.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 40
 
@@ -598,7 +598,7 @@ parallels:
 *like a lion roaring in the jungle.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 41
 
@@ -612,7 +612,7 @@ parallels:
 *when it has come into its fullness.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 42
 
@@ -626,7 +626,7 @@ parallels:
 *and asked this question in his mind.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 43
 
@@ -640,7 +640,7 @@ parallels:
 *and how many he teaches.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 44
 
@@ -654,7 +654,7 @@ parallels:
 *He is a master of the three Vedas,*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 45
 
@@ -668,7 +668,7 @@ parallels:
 *and has reached proficiency in his own teaching.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 46
 
@@ -682,7 +682,7 @@ parallels:
 *let us doubt no longer!”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 47
 
@@ -696,7 +696,7 @@ parallels:
 *know them as this, young man.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 48
 
@@ -710,7 +710,7 @@ parallels:
 *with cupped palms, wondered:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 49
 
@@ -724,7 +724,7 @@ parallels:
 *To whom does the Buddha reply?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 50
 
@@ -738,7 +738,7 @@ parallels:
 *and so, O seer, dispel our doubt.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 51
 
@@ -752,7 +752,7 @@ parallels:
 *and enthusiasm and energy.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 52
 
@@ -766,7 +766,7 @@ parallels:
 *and fell with his head to the Buddha’s feet.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 53
 
@@ -780,7 +780,7 @@ parallels:
 *bows to your feet, O Clear-eyed One!”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 54
 
@@ -794,7 +794,7 @@ parallels:
 *May you live long, young man.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 55
 
@@ -808,7 +808,7 @@ parallels:
 *whatever you want.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 ### Section 56
 
@@ -824,7 +824,7 @@ parallels:
 *The introductory verses are finished.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_1_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

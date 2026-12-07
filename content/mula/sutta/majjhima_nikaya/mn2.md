@@ -28,7 +28,7 @@ parallels:
 # Majjhima Nikāya: MN 2 — Sabbāsavasutta
 **Navigation**: [[mula/sutta/majjhima_nikaya/Mula-Majjhima-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/majjhima_nikaya/Mula-Majjhima-Index|Majjhima Nikāya]]
 
-**Related Texts**: Commentary (Atthakathā) | Sub-commentary (Tīkā)
+**Related Texts**: [[mn2_att|Commentary (Atthakathā)]] | [[mn2_tik|Sub-commentary (Tīkā)]]
 
 ---
 
@@ -36,8 +36,8 @@ parallels:
 *All the Defilements*
 
 > [!info]- Related Commentary & Sub-commentary
-> - **Commentary (Atthakathā)**: Sabbāsavasuttavaṇṇanā (Commentary)
-> - **Sub-commentary (Ṭīkā)**: Sabbāsavasuttavaṇṇanāṭīkā (Sub-commentary)
+> - **Commentary (Atthakathā)**: [[mn2_att#2. Sabbāsavasuttavaṇṇanā|Sabbāsavasuttavaṇṇanā (Commentary)]]
+> - **Sub-commentary (Ṭīkā)**: [[mn2_tik#2. Sabbāsavasuttavaṇṇanā|Sabbāsavasuttavaṇṇanāṭīkā (Sub-commentary)]]
 
 **Evaṁ me sutaṁ—**  
 *So I have heard.*

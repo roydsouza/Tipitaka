@@ -24,7 +24,7 @@ parallels:
 # Khuddaka Nikāya: Sutta Nipāta
 **Navigation**: [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Sutta Nipāta]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[snp5_7_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[four_noble_truths|Four Noble Truths]] | [[dependent_origination|Dependent Origination]]
 
 ## SNP5.7: Upasīvamāṇavapucchā — *The Questions of Upasīva*
@@ -43,7 +43,7 @@ parallels:
 *depending on which I may cross this flood.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_7_att|Commentary]]
 
 ### Section 2
 
@@ -59,7 +59,7 @@ parallels:
 *watch day and night for the ending of craving.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_7_att|Commentary]]
 
 ### Section 3
 
@@ -75,7 +75,7 @@ parallels:
 *might they remain there without travelling on?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_7_att|Commentary]]
 
 ### Section 4
 
@@ -91,7 +91,7 @@ parallels:
 *they might remain there without travelling on.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_7_att|Commentary]]
 
 ### Section 5
 
@@ -105,7 +105,7 @@ parallels:
 *would the consciousness of that sort pass away?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_7_att|Commentary]]
 
 ### Section 6
 
@@ -121,7 +121,7 @@ parallels:
 *comes to an end and cannot be reckoned.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_7_att|Commentary]]
 
 ### Section 7
 
@@ -135,7 +135,7 @@ parallels:
 *for truly you understand this matter.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_7_att|Commentary]]
 
 ### Section 8
 
@@ -152,7 +152,7 @@ parallels:
 *Upasīvamāṇavapucchā chaṭṭhī.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_7_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

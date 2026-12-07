@@ -15,7 +15,7 @@ const config: QuartzConfig = {
     analytics: null,
     locale: "en-US",
     baseUrl: "roydsouza.github.io/Tipitaka",
-    ignorePatterns: ["private", "templates", ".obsidian", "Incoming", "Inbox.md", "About This Vault.md", "README.md", "CLAUDE.md", "scratch", "meta", "archive", "atthakatha", "tika"],
+    ignorePatterns: ["private", "templates", ".obsidian", "Incoming", "Inbox.md", "About This Vault.md", "README.md", "CLAUDE.md", "scratch", "meta", "archive"],
     defaultDateType: "created",
     theme: {
       fontOrigin: "googleFonts",

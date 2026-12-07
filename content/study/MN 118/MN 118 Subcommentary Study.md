@@ -9,7 +9,7 @@ notes: "study/notes/MN 118 Subcommentary Notes.md"
 created: 2026-11-29
 ---
 
-[[index|Tipitaka]] › [[Study Index|Study]] › [[study/MN 118/MN 118 Commentary Study|MN 118 Commentary]] › MN 118 Subcommentary › Study
+[[index|Tipitaka]] › [[Study Index|Study]] › [[study/MN 118/MN 118 Commentary Study|MN 118 Commentary]] › [[mn118_tik|MN 118 Subcommentary]] › Study
 
 ![[assets/banners/mn118_tika_banner.jpg]]
 

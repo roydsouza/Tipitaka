@@ -20,7 +20,7 @@ tags:
 # Khuddaka Nikāya: Sutta Nipāta
 **Navigation**: [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Sutta Nipāta]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[snp2_8_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[five_precepts|Five Precepts]]
 
 ## SNP2.8: Dhamma (nāvā) sutta — *The Boat*
@@ -37,7 +37,7 @@ tags:
 *and being learned, they reveal the teaching.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_8_att|Commentary]]
 
 ### Section 2
 
@@ -51,7 +51,7 @@ tags:
 *through diligently sticking close to such a person.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_8_att|Commentary]]
 
 ### Section 3
 
@@ -65,7 +65,7 @@ tags:
 *one proceeds to death still plagued by doubts.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_8_att|Commentary]]
 
 ### Section 4
 
@@ -79,7 +79,7 @@ tags:
 *how could they help others across?*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_8_att|Commentary]]
 
 ### Section 5
 
@@ -93,7 +93,7 @@ tags:
 *how could they help others to contemplate?*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_8_att|Commentary]]
 
 ### Section 6
 
@@ -107,7 +107,7 @@ tags:
 *with skill, care, and intelligence.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_8_att|Commentary]]
 
 ### Section 7
 
@@ -121,7 +121,7 @@ tags:
 *so long as they are prepared to listen carefully.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_8_att|Commentary]]
 
 ### Section 8
 
@@ -136,7 +136,7 @@ tags:
 *Nāvāsuttaṁ aṭṭhamaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_8_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

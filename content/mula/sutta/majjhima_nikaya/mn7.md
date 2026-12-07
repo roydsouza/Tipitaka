@@ -27,7 +27,7 @@ parallels:
 # Majjhima Nikāya: MN 7 — Vatthasutta
 **Navigation**: [[mula/sutta/majjhima_nikaya/Mula-Majjhima-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/majjhima_nikaya/Mula-Majjhima-Index|Majjhima Nikāya]]
 
-**Related Texts**: Commentary (Atthakathā) | Sub-commentary (Tīkā)
+**Related Texts**: [[mn7_att|Commentary (Atthakathā)]] | [[mn7_tik|Sub-commentary (Tīkā)]]
 
 ---
 
@@ -35,8 +35,8 @@ parallels:
 *The Simile of the Cloth*
 
 > [!info]- Related Commentary & Sub-commentary
-> - **Commentary (Atthakathā)**: Vatthasuttavaṇṇanā (Commentary)
-> - **Sub-commentary (Ṭīkā)**: Vatthasuttavaṇṇanāṭīkā (Sub-commentary)
+> - **Commentary (Atthakathā)**: [[mn7_att#7. Vatthasuttavaṇṇanā|Vatthasuttavaṇṇanā (Commentary)]]
+> - **Sub-commentary (Ṭīkā)**: [[mn7_tik#7. Vatthasuttavaṇṇanā|Vatthasuttavaṇṇanāṭīkā (Sub-commentary)]]
 
 **Evaṁ me sutaṁ—**  
 *So I have heard.*

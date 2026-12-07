@@ -47,7 +47,7 @@ Suppose you want to understand the seven awakening factors (*satta bojjhaṅgā*
 
 Each entry is a direct wikilink. Click through to see how the *same* factors appear in completely different teaching contexts — in breath meditation, in sense-restraint, in the dying moment.
 
-**Step 3:** Go deeper with SN 46. Open [[sn46|SN 46]] and scan the first few suttas. The Bojjhaṅgasaṃyutta is the canonical home of the awakening factors — 56 suttas devoted exclusively to them. The commentary (SN 46 Commentary) explains the situational application: some factors are cultivated when the mind is sluggish; others when it is agitated.
+**Step 3:** Go deeper with SN 46. Open [[sn46|SN 46]] and scan the first few suttas. The Bojjhaṅgasaṃyutta is the canonical home of the awakening factors — 56 suttas devoted exclusively to them. The commentary ([[sn46_att|SN 46 Commentary]]) explains the situational application: some factors are cultivated when the mind is sluggish; others when it is agitated.
 
 This is the mātikā web in use: you entered at a list, traced a theme across three nikāyas, and arrived at its deepest canonical treatment — all within the vault.
 

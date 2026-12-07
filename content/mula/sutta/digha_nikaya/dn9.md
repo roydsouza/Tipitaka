@@ -22,7 +22,7 @@ parallels:
 # Dīgha Nikāya 9: Poṭṭhapādasutta
 **Navigation**: [[mula/sutta/digha_nikaya/Mula-Digha-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/digha_nikaya/Mula-Digha-Index|Dīgha Nikāya]]
 
-**Related Texts**: Commentary (Atthakathā) | Sub-commentary (Tīkā)
+**Related Texts**: [[dn9_att|Commentary (Atthakathā)]] | [[dn9_tik|Sub-commentary (Tīkā)]]
 **Mātikā**: [[matika/five_aggregates|Five Aggregates (Pañcupādānakkhandhā)]]
 
 ## Poṭṭhapādasutta
@@ -33,7 +33,7 @@ parallels:
 
 
 > [!info]- Commentary — Opening — Evaṁ me sutaṁ
-> **Atthakathā**: Sumaṅgalavilāsinī §406  ·  **Tīkā**: Ṭīkā §406
+> **Atthakathā**: [[dn9_att#§406|Sumaṅgalavilāsinī §406]]  ·  **Tīkā**: [[dn9_tik#§406|Ṭīkā §406]]
 
 **Evaṁ me sutaṁ—**  
 *So I have heard.*
@@ -43,7 +43,7 @@ parallels:
 
 
 > [!info]- Commentary — Setting — Poṭṭhapāda at the Tindukācīra
-> **Atthakathā**: Sumaṅgalavilāsinī §407  ·  **Tīkā**: Ṭīkā §407
+> **Atthakathā**: [[dn9_att#§407|Sumaṅgalavilāsinī §407]]  ·  **Tīkā**: [[dn9_tik#§407|Ṭīkā §407]]
 
 **Tena kho pana samayena poṭṭhapādo paribbājako samayappavādake tindukācīre ekasālake mallikāya ārāme paṭivasati mahatiyā paribbājakaparisāya saddhiṁ tiṁsamattehi paribbājakasatehi.**  
 *Now at that time the wanderer Poṭṭhapāda was residing together with three hundred wanderers in Mallikā’s single-halled monastery for philosophical debates, hedged by pale-moon ebony trees.*
@@ -101,7 +101,7 @@ parallels:
 
 
 > [!info]- Commentary — How perception arises and ceases (abhisaññānirodha)
-> **Atthakathā**: Sumaṅgalavilāsinī §410  ·  **Tīkā**: Ṭīkā §410
+> **Atthakathā**: [[dn9_att#§410|Sumaṅgalavilāsinī §410]]  ·  **Tīkā**: [[dn9_tik#§410|Ṭīkā §410]]
 
 **Svāgataṁ, bhante, bhagavato.**  
 *Welcome to the Blessed One, sir!*
@@ -455,7 +455,7 @@ parallels:
 
 
 > [!info]- Commentary — Perception arises first, knowledge after (saññā → ñāṇa)
-> **Atthakathā**: Sumaṅgalavilāsinī §413  ·  **Tīkā**: Ṭīkā §413
+> **Atthakathā**: [[dn9_att#§413|Sumaṅgalavilāsinī §413]]  ·  **Tīkā**: [[dn9_tik#§413|Ṭīkā §413]]
 
 **“Saññā kho, poṭṭhapāda, paṭhamaṁ uppajjati, pacchā ñāṇaṁ, saññuppādā ca pana ñāṇuppādo hoti.**  
 *“Perception arises first and knowledge afterwards. The arising of perception leads to the arising of knowledge.*
@@ -477,14 +477,14 @@ parallels:
 
 
 > [!info]- Commentary — Is perception the self? (saññā = attā?)
-> **Atthakathā**: Sumaṅgalavilāsinī §416  ·  **Tīkā**: Ṭīkā §416
+> **Atthakathā**: [[dn9_att#§416|Sumaṅgalavilāsinī §416]]  ·  **Tīkā**: [[dn9_tik#§416|Ṭīkā §416]]
 
 **“Saññā nu kho, bhante, purisassa attā, udāhu aññā saññā añño attā”ti?**  
 *“Sir, is perception a person’s self, or are perception and self different things?”*
 
 
 > [!info]- Commentary — What kind of self do you hold? (kaṁ attānaṁ paccesi)
-> **Atthakathā**: Sumaṅgalavilāsinī §417  ·  **Tīkā**: Ṭīkā §417
+> **Atthakathā**: [[dn9_att#§417|Sumaṅgalavilāsinī §417]]  ·  **Tīkā**: [[dn9_tik#§417|Ṭīkā §417]]
 
 **“Kaṁ pana tvaṁ, poṭṭhapāda, attānaṁ paccesī”ti?**  
 *“But Poṭṭhapāda, do you believe in a self?”*
@@ -630,7 +630,7 @@ parallels:
 
 
 > [!info]- Commentary — The wanderers' verbal barrage (vācāsaṇṇitoḍaka)
-> **Atthakathā**: Sumaṅgalavilāsinī §421  ·  **Tīkā**: Ṭīkā §421
+> **Atthakathā**: [[dn9_att#§421|Sumaṅgalavilāsinī §421]]  ·  **Tīkā**: [[dn9_tik#§421|Ṭīkā §421]]
 
 **Atha kho te paribbājakā acirapakkantassa bhagavato poṭṭhapādaṁ paribbājakaṁ samantato vācā sannitodakena sañjhabbharimakaṁsu:**  
 *Soon after the Buddha left, those wanderers beset Poṭṭhapāda on all sides with sneering and jeering.*
@@ -667,7 +667,7 @@ parallels:
 
 
 > [!info]- Commentary — Citta Hatthisāriputta and Poṭṭhapāda approach the Buddha
-> **Atthakathā**: Sumaṅgalavilāsinī §422  ·  **Tīkā**: Ṭīkā §422
+> **Atthakathā**: [[dn9_att#§422|Sumaṅgalavilāsinī §422]]  ·  **Tīkā**: [[dn9_tik#§422|Ṭīkā §422]]
 
 **Atha kho dvīhatīhassa accayena citto ca hatthisāriputto poṭṭhapādo ca paribbājako yena bhagavā tenupasaṅkamiṁsu; upasaṅkamitvā citto hatthisāriputto bhagavantaṁ abhivādetvā ekamantaṁ nisīdi.**  
 *Then after two or three days had passed, Citta Hatthisāriputta and Poṭṭhapāda went to see the Buddha. Citta Hatthisāriputta bowed and sat down to one side.*
@@ -1022,7 +1022,7 @@ parallels:
 
 
 > [!info]- Commentary — Three kinds of acquired self (tayo attapaṭilābhā)
-> **Atthakathā**: Sumaṅgalavilāsinī §428  ·  **Tīkā**: Ṭīkā §428
+> **Atthakathā**: [[dn9_att#§428|Sumaṅgalavilāsinī §428]]  ·  **Tīkā**: [[dn9_tik#§428|Ṭīkā §428]]
 
 **“Tayo kho me, poṭṭhapāda, attapaṭilābhā—**  
 *“Poṭṭhapāda, there are these three kinds of incarnation:*
@@ -1053,7 +1053,7 @@ parallels:
 
 
 > [!info]- Commentary — Wisdom's fulfillment (paññāpāripūri)
-> **Atthakathā**: Sumaṅgalavilāsinī §429  ·  **Tīkā**: Ṭīkā §429
+> **Atthakathā**: [[dn9_att#§429|Sumaṅgalavilāsinī §429]]  ·  **Tīkā**: [[dn9_tik#§429|Ṭīkā §429]]
 
 **‘yathāpaṭipannānaṁ vo saṅkilesikā dhammā pahīyissanti, vodāniyā dhammā abhivaḍḍhissanti, paññāpāripūriṁ vepullattañca diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharissathā’ti.**  
 *‘When you practice accordingly, corrupting qualities will be given up in you and cleansing qualities will grow. You’ll enter and remain in the fullness and abundance of wisdom, having realized it with your own insight in this very life.’*
@@ -1215,7 +1215,7 @@ parallels:
 
 
 > [!info]- Commentary — Past/future/present self — mere designation (nāmamatta)
-> **Atthakathā**: Sumaṅgalavilāsinī §438  ·  **Tīkā**: Ṭīkā §438
+> **Atthakathā**: [[dn9_att#§438|Sumaṅgalavilāsinī §438]]  ·  **Tīkā**: [[dn9_tik#§438|Ṭīkā §438]]
 
 **Sace taṁ, citta, evaṁ puccheyyuṁ:**  
 *Citta, suppose they were to ask you,*

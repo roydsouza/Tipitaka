@@ -20,7 +20,7 @@ tags:
 # Khuddaka Nikāya: Itivuttaka
 **Navigation**: [[mula/sutta/khuddaka_nikaya/itivuttaka/Mula-Itivuttaka-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/itivuttaka/Mula-Itivuttaka-Index|Itivuttaka]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[iti82_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[noble_eightfold_path|Noble Eightfold Path]]
 
 ## ITI82: Devasaddasutta — *The Cry of the Gods*
@@ -31,7 +31,7 @@ tags:
 *This was said by the Buddha, the Perfected One: that is what I heard.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti82_att|Commentary]]
 
 ### Section 2
 
@@ -47,7 +47,7 @@ tags:
 *This is the first occasion a cry is uttered among the gods.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti82_att|Commentary]]
 
 ### Section 3
 
@@ -59,7 +59,7 @@ tags:
 *This is the second occasion a cry is uttered among the gods.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti82_att|Commentary]]
 
 ### Section 4
 
@@ -77,7 +77,7 @@ tags:
 *On this it is said:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti82_att|Commentary]]
 
 ### Section 5
 
@@ -91,7 +91,7 @@ tags:
 *even the deities revere them:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti82_att|Commentary]]
 
 ### Section 6
 
@@ -105,7 +105,7 @@ tags:
 *your liberation is unhindered.’*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti82_att|Commentary]]
 
 ### Section 7
 
@@ -119,7 +119,7 @@ tags:
 *they might fall under the sway of Death.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti82_att|Commentary]]
 
 ### Section 8
 
@@ -128,7 +128,7 @@ tags:
 *Tatiyaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti82_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

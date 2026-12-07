@@ -27,7 +27,7 @@ parallels:
 # Khuddaka Nikāya: Sutta Nipāta
 **Navigation**: [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Sutta Nipāta]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[snp1_4_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[five_spiritual_faculties|Five Spiritual Faculties]]
 
 ## SNP1.4: Kasībhāradvājasutta — *Kasībhāradvāja*
@@ -48,7 +48,7 @@ parallels:
 *Then the Buddha went to where the distribution was taking place and stood to one side.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Kasibhāradvājasuttavaṇṇanā §76-77
+> - **Commentary (Atthakathā)**: [[snp1_4_att#§76-77|Kasibhāradvājasuttavaṇṇanā §76-77]]
 
 ### Section 2
 
@@ -62,7 +62,7 @@ parallels:
 *You too should plough and sow, then you may eat.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Kasibhāradvājasuttavaṇṇanā §76-77
+> - **Commentary (Atthakathā)**: [[snp1_4_att#§76-77|Kasibhāradvājasuttavaṇṇanā §76-77]]
 
 ### Section 3
 
@@ -75,7 +75,7 @@ parallels:
 *‘I too plough and sow, brahmin, and then I eat.’”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Kasibhāradvājasuttavaṇṇanā §76-77
+> - **Commentary (Atthakathā)**: [[snp1_4_att#§76-77|Kasibhāradvājasuttavaṇṇanā §76-77]]
 
 ### Section 4
 
@@ -83,7 +83,7 @@ parallels:
 *Then Bhāradvāja the Farmer addressed the Buddha in verse:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Kasibhāradvājasuttavaṇṇanā §76-77
+> - **Commentary (Atthakathā)**: [[snp1_4_att#§76-77|Kasibhāradvājasuttavaṇṇanā §76-77]]
 
 ### Section 5
 
@@ -97,7 +97,7 @@ parallels:
 *so I can recognize your farming.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Kasibhāradvājasuttavaṇṇanā §76-77
+> - **Commentary (Atthakathā)**: [[snp1_4_att#§76-77|Kasibhāradvājasuttavaṇṇanā §76-77]]
 
 ### Section 6
 
@@ -111,7 +111,7 @@ parallels:
 *mindfulness my plowshare and goad.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Kasibhāradvājasuttavaṇṇanā §76-77
+> - **Commentary (Atthakathā)**: [[snp1_4_att#§76-77|Kasibhāradvājasuttavaṇṇanā §76-77]]
 
 ### Section 7
 
@@ -125,7 +125,7 @@ parallels:
 *and gentleness is my release.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Kasibhāradvājasuttavaṇṇanā §78
+> - **Commentary (Atthakathā)**: [[snp1_4_att#§78|Kasibhāradvājasuttavaṇṇanā §78]]
 
 ### Section 8
 
@@ -139,7 +139,7 @@ parallels:
 *where there is no sorrow.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Kasibhāradvājasuttavaṇṇanā §79
+> - **Commentary (Atthakathā)**: [[snp1_4_att#§79|Kasibhāradvājasuttavaṇṇanā §79]]
 
 ### Section 9
 
@@ -153,7 +153,7 @@ parallels:
 *you’re released from all suffering.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Kasibhāradvājasuttavaṇṇanā §80
+> - **Commentary (Atthakathā)**: [[snp1_4_att#§80|Kasibhāradvājasuttavaṇṇanā §80]]
 
 ### Section 10
 
@@ -167,7 +167,7 @@ parallels:
 *For the worthy Gotama does the farming that has freedom from death as its fruit.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Kasibhāradvājasuttavaṇṇanā §80
+> - **Commentary (Atthakathā)**: [[snp1_4_att#§80|Kasibhāradvājasuttavaṇṇanā §80]]
 
 ### Section 11
 
@@ -181,7 +181,7 @@ parallels:
 *Since there is such a principle, brahmin, <j>that’s how they live.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Kasibhāradvājasuttavaṇṇanā §81
+> - **Commentary (Atthakathā)**: [[snp1_4_att#§81|Kasibhāradvājasuttavaṇṇanā §81]]
 
 ### Section 12
 
@@ -195,7 +195,7 @@ parallels:
 *For he is the field for the seeker of merit.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Kasibhāradvājasuttavaṇṇanā §81
+> - **Commentary (Atthakathā)**: [[snp1_4_att#§81|Kasibhāradvājasuttavaṇṇanā §81]]
 
 ### Section 13
 
@@ -207,7 +207,7 @@ parallels:
 *Well then, brahmin, throw out the milk-rice where there is little that grows, or drop it into water that has no living creatures.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Kasibhāradvājasuttavaṇṇanā §82
+> - **Commentary (Atthakathā)**: [[snp1_4_att#§82|Kasibhāradvājasuttavaṇṇanā §82]]
 
 ### Section 14
 
@@ -221,7 +221,7 @@ parallels:
 *In the same way, when the milk-rice was placed in the water, it sizzled and hissed, steaming and fuming.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Kasibhāradvājasuttavaṇṇanā §82
+> - **Commentary (Atthakathā)**: [[snp1_4_att#§82|Kasibhāradvājasuttavaṇṇanā §82]]
 
 ### Section 15
 
@@ -237,7 +237,7 @@ parallels:
 *May I receive the going forth, the ordination in the worthy Gotama’s presence?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Kasibhāradvājasuttavaṇṇanā §82
+> - **Commentary (Atthakathā)**: [[snp1_4_att#§82|Kasibhāradvājasuttavaṇṇanā §82]]
 
 ### Section 16
 
@@ -252,7 +252,7 @@ parallels:
 *Kasibhāradvājasuttaṁ catutthaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Kasibhāradvājasuttavaṇṇanā §82
+> - **Commentary (Atthakathā)**: [[snp1_4_att#§82|Kasibhāradvājasuttavaṇṇanā §82]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

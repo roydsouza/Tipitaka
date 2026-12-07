@@ -54,10 +54,10 @@ Virtues that bring happiness in this life and the next for householders.
 
 *   **[[an8_54|AN 8.54: Dīghajāṇusutta]]**  
     *Practice Focus*: The Buddha instructs Dīghajāṇu on the householder's gradual path: accomplishment in initiative, protection, good friendship, and balanced living (*sama-jīvitā*), leading to happiness in this life, and faith, virtue, generosity, and wisdom leading to happiness in future lives.  
-    *Commentaries*: Commentary · Sub-commentary
+    *Commentaries*: [[an8_54_att|Commentary]] · [[an8_54_tik|Sub-commentary]]
 *   **[[an4_99|AN 4.99: Sikkhāpadasutta]]**  
     *Practice Focus*: Contemplating ethical training. The Buddha explains the four types of practitioners based on whether they practice for their own benefit, others' benefit, neither, or both. Taking up precepts benefits both oneself and others.  
-    *Commentaries*: Commentary · Sub-commentary
+    *Commentaries*: [[an4_99_att|Commentary]] · [[an4_99_tik|Sub-commentary]]
 
 ---
 
@@ -66,7 +66,7 @@ Understanding the true nature of practice: not tormenting oneself or others.
 
 *   **[[mn51|MN 51: Kandarakasutta]]**  
     *Practice Focus*: The four types of persons: those who torment themselves (ascetics), those who torment others (slaughterers, tyrants), those who torment both, and those who torment neither (the practitioner of the gradual training who lives in peace).  
-    *Commentaries*: Commentary · Sub-commentary
+    *Commentaries*: [[mn51_att|Commentary]] · [[mn51_tik|Sub-commentary]]
 
 ---
 
@@ -75,7 +75,7 @@ Detailing the steps of monastic training and sensory restraint.
 
 *   **[[mn27|MN 27: Cūḷahatthipadopamasutta]]**  
     *Practice Focus*: The gradual training described as the "elephant's footprint." The Buddha details the steps from hearing the Dhamma, leaving household life, practicing virtue, guarding the sense doors, mindfulness, contentment, abandoning the hindrances, entering the jhānas, and attaining the three knowledges.  
-    *Commentaries*: Commentary · Sub-commentary
+    *Commentaries*: [[mn27_att|Commentary]] · [[mn27_tik|Sub-commentary]]
 
 ---
 
@@ -84,7 +84,7 @@ The classic, fully-expanded canonical gradual training.
 
 *   **[[dn2|DN 2: Sāmaññaphalasutta]]**  
     *Practice Focus*: The classic gradual training sutta. The Buddha outlines for King Ajātasattu the visible fruits of the ascetic life, describing every step of the gradual training with beautiful, memorable similes.  
-    *Commentaries*: Commentary · Sub-commentary
+    *Commentaries*: [[dn2_att|Commentary]] · [[dn2_tik|Sub-commentary]]
 
 ---
 
@@ -93,13 +93,13 @@ How the gradual path functions as a sequence of natural cause and effect (*dhamm
 
 *   **[[an7_65|AN 7.65: Hirīottappasutta]]**  
     *Practice Focus*: Shame and fear of wrongdoing (*hirī-ottappa*) as the absolute foundation for the entire chain of liberation, leading sequentially through sense restraint, ethics, right concentration, and dispassion.  
-    *Commentaries*: Commentary · Sub-commentary
+    *Commentaries*: [[an7_65_att|Commentary]] · [[an7_65_tik|Sub-commentary]]
 *   **[[an8_53|AN 8.53: Gotamīsutta]]**  
     *Practice Focus*: The eight criteria given to Mahāpajāpatī Gotamī to distinguish the true Dhamma-Vinaya (leading to dispassion, energy, fewness of wishes, etc.) from what is not the Teacher's instruction.  
-    *Commentaries*: Commentary · Sub-commentary
+    *Commentaries*: [[an8_53_att|Commentary]] · [[an8_53_tik|Sub-commentary]]
 *   **[[an11_1|AN 11.1: Kimatthiyasutta]]** & **[[an11_2|AN 11.2: Cetanākaraṇīyasutta]]** (with **[[an11_3|AN 11.3]]**–**[[an11_5|5]]**)  
     *Practice Focus*: The Buddha explains that progress from virtue up to liberation is a natural law (*dhammatā*). For an ethical person, there is no need to make a wish ("may I be free"); the mind naturally moves from joy to tranquility, immersion, true vision, and freedom.  
-    *Commentaries*: Commentary 11.1, 11.2, 11.3–5 · Sub-commentary 11.1, 11.2–5
+    *Commentaries*: [[an11_1_att|Commentary 11.1]], [[an11_2_att|11.2]], [[an11_3_5_att|11.3–5]] · [[an11_1_tik|Sub-commentary 11.1]], [[an11_2_5_tik|11.2–5]]
 
 ---
 

@@ -24,7 +24,7 @@ parallels:
 # Khuddaka Nikāya: Sutta Nipāta
 **Navigation**: [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Sutta Nipāta]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[snp3_3_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[noble_eightfold_path|Noble Eightfold Path]]
 
 ## SNP3.3: Subhāsitasutta — *Well-Spoken Words*
@@ -45,7 +45,7 @@ parallels:
 *The Buddha said this:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_3_att|Commentary]]
 
 ### Section 2
 
@@ -63,7 +63,7 @@ parallels:
 *Then the Holy One, the Teacher, went on to say:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_3_att|Commentary]]
 
 ### Section 3
 
@@ -77,7 +77,7 @@ parallels:
 *and fourth, speak truthfully, not falsely.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_3_att|Commentary]]
 
 ### Section 4
 
@@ -91,7 +91,7 @@ parallels:
 *Then Vaṅgīsa extolled the Buddha in his presence with fitting verses:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_3_att|Commentary]]
 
 ### Section 5
 
@@ -105,7 +105,7 @@ parallels:
 *such speech is truly well spoken.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_3_att|Commentary]]
 
 ### Section 6
 
@@ -119,7 +119,7 @@ parallels:
 *that bring nothing bad to others.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_3_att|Commentary]]
 
 ### Section 7
 
@@ -133,7 +133,7 @@ parallels:
 *are grounded in truth.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_3_att|Commentary]]
 
 ### Section 8
 
@@ -148,7 +148,7 @@ parallels:
 *Subhāsitasuttaṁ tatiyaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_3_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

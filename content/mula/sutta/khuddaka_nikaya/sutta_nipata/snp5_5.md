@@ -24,7 +24,7 @@ parallels:
 # Khuddaka Nikāya: Sutta Nipāta
 **Navigation**: [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Sutta Nipāta]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[snp5_5_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[four_noble_truths|Four Noble Truths]] | [[dependent_origination|Dependent Origination]]
 
 ## SNP5.5: Mettagūmāṇavapucchā — *The Questions of Mettagū*
@@ -43,7 +43,7 @@ parallels:
 *in all their countless forms in the world?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_5_att|Commentary]]
 
 ### Section 2
 
@@ -59,7 +59,7 @@ parallels:
 *in all its countless forms in the world.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_5_att|Commentary]]
 
 ### Section 3
 
@@ -73,7 +73,7 @@ parallels:
 *contemplating the inception of suffering and rebirth.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_5_att|Commentary]]
 
 ### Section 4
 
@@ -91,7 +91,7 @@ parallels:
 *for truly you understand this matter.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_5_att|Commentary]]
 
 ### Section 5
 
@@ -107,7 +107,7 @@ parallels:
 *may cross over clinging in the world.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_5_att|Commentary]]
 
 ### Section 6
 
@@ -121,7 +121,7 @@ parallels:
 *may cross over clinging in the world.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_5_att|Commentary]]
 
 ### Section 7
 
@@ -137,7 +137,7 @@ parallels:
 *having cast aside consciousness, don’t continue in existence.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_5_att|Commentary]]
 
 ### Section 8
 
@@ -151,7 +151,7 @@ parallels:
 *of rebirth, old age, sorrow and lamenting right here.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_5_att|Commentary]]
 
 ### Section 9
 
@@ -165,7 +165,7 @@ parallels:
 *for truly you understand this matter.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_5_att|Commentary]]
 
 ### Section 10
 
@@ -179,7 +179,7 @@ parallels:
 *hopefully the Buddha may regularly instruct me.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_5_att|Commentary]]
 
 ### Section 11
 
@@ -193,7 +193,7 @@ parallels:
 *crossed to the far shore, kind, wishless.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_5_att|Commentary]]
 
 ### Section 12
 
@@ -208,7 +208,7 @@ parallels:
 *Mettagūmāṇavapucchā catutthī.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_5_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

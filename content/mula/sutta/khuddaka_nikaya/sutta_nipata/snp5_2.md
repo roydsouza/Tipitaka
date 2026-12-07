@@ -27,7 +27,7 @@ parallels:
 # Khuddaka Nikāya: Sutta Nipāta
 **Navigation**: [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Sutta Nipāta]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[snp5_2_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[four_noble_truths|Four Noble Truths]] | [[dependent_origination|Dependent Origination]]
 
 ## SNP5.2: Ajitamāṇavapucchā — *The Questions of Ajita*
@@ -46,7 +46,7 @@ parallels:
 *What is its greatest fear?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_2_att|Commentary]]
 
 ### Section 2
 
@@ -62,7 +62,7 @@ parallels:
 *Suffering is its greatest fear.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_2_att|Commentary]]
 
 ### Section 3
 
@@ -78,7 +78,7 @@ parallels:
 *by what are they locked out?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_2_att|Commentary]]
 
 ### Section 4
 
@@ -94,7 +94,7 @@ parallels:
 *they are locked out by wisdom.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_2_att|Commentary]]
 
 ### Section 5
 
@@ -110,7 +110,7 @@ parallels:
 *where does this all cease?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_2_att|Commentary]]
 
 ### Section 6
 
@@ -128,7 +128,7 @@ parallels:
 *here they cease.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_2_att|Commentary]]
 
 ### Section 7
 
@@ -142,7 +142,7 @@ parallels:
 *to tell me their behavior, good fellow.’*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_2_att|Commentary]]
 
 ### Section 8
 
@@ -157,7 +157,7 @@ parallels:
 *Ajitamāṇavapucchā paṭhamā.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_2_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

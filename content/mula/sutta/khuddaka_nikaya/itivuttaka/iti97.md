@@ -30,7 +30,7 @@ parallels:
 # Khuddaka Nikāya: Itivuttaka
 **Navigation**: [[mula/sutta/khuddaka_nikaya/itivuttaka/Mula-Itivuttaka-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/itivuttaka/Mula-Itivuttaka-Index|Itivuttaka]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[iti97_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[noble_eightfold_path|Noble Eightfold Path]]
 
 ## ITI97: Kalyāṇasīlasutta — *Good Morals*
@@ -41,7 +41,7 @@ parallels:
 *This was said by the Buddha, the Perfected One: that is what I heard.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti97_att|Commentary]]
 
 ### Section 2
 
@@ -49,7 +49,7 @@ parallels:
 *“Mendicants, in this teaching and training a mendicant of good morals, good practice, and good wisdom is called consummate, accomplished, a supreme person.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti97_att|Commentary]]
 
 ### Section 3
 
@@ -63,7 +63,7 @@ parallels:
 *Such is one of good morality.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti97_att|Commentary]]
 
 ### Section 4
 
@@ -77,7 +77,7 @@ parallels:
 *Such is one of good morality and good practice.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti97_att|Commentary]]
 
 ### Section 5
 
@@ -89,7 +89,7 @@ parallels:
 *That’s how a mendicant has good wisdom;*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti97_att|Commentary]]
 
 ### Section 6
 
@@ -101,7 +101,7 @@ parallels:
 *On this it is said:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti97_att|Commentary]]
 
 ### Section 7
 
@@ -115,7 +115,7 @@ parallels:
 *a conscientious mendicant.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti97_att|Commentary]]
 
 ### Section 8
 
@@ -129,7 +129,7 @@ parallels:
 *an unpretentious mendicant.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti97_att|Commentary]]
 
 ### Section 9
 
@@ -143,7 +143,7 @@ parallels:
 *an undefiled mendicant.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti97_att|Commentary]]
 
 ### Section 10
 
@@ -157,7 +157,7 @@ parallels:
 *has given up everything, they say.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti97_att|Commentary]]
 
 ### Section 11
 
@@ -166,7 +166,7 @@ parallels:
 *Aṭṭhamaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti97_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

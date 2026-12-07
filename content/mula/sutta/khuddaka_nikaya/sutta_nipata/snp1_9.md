@@ -25,7 +25,7 @@ parallels:
 # Khuddaka Nikāya: Sutta Nipāta
 **Navigation**: [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Sutta Nipāta]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[snp1_9_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[three_refuges|Three Refuges]]
 
 ## SNP1.9: Hemavatasutta — *Hemavata*
@@ -44,7 +44,7 @@ parallels:
 *the Teacher of peerless name.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Hemavatasuttavaṇṇanā §153
+> - **Commentary (Atthakathā)**: [[snp1_9_att#§153|Hemavatasuttavaṇṇanā §153]]
 
 ### Section 2
 
@@ -60,7 +60,7 @@ parallels:
 *when it comes to likes and dislikes?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Hemavatasuttavaṇṇanā §154
+> - **Commentary (Atthakathā)**: [[snp1_9_att#§154|Hemavatasuttavaṇṇanā §154]]
 
 ### Section 3
 
@@ -76,7 +76,7 @@ parallels:
 *when it comes to his likes and dislikes.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Hemavatasuttavaṇṇanā §155
+> - **Commentary (Atthakathā)**: [[snp1_9_att#§155|Hemavatasuttavaṇṇanā §155]]
 
 ### Section 4
 
@@ -92,7 +92,7 @@ parallels:
 *And doesn’t he not neglect absorption?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Hemavatasuttavaṇṇanā §156
+> - **Commentary (Atthakathā)**: [[snp1_9_att#§156|Hemavatasuttavaṇṇanā §156]]
 
 ### Section 5
 
@@ -108,7 +108,7 @@ parallels:
 *the Buddha does not neglect absorption.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Hemavatasuttavaṇṇanā §157
+> - **Commentary (Atthakathā)**: [[snp1_9_att#§157|Hemavatasuttavaṇṇanā §157]]
 
 ### Section 6
 
@@ -124,7 +124,7 @@ parallels:
 *as well as speaking nonsense?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Hemavatasuttavaṇṇanā §158
+> - **Commentary (Atthakathā)**: [[snp1_9_att#§158|Hemavatasuttavaṇṇanā §158]]
 
 ### Section 7
 
@@ -140,7 +140,7 @@ parallels:
 *and thoughtfully speaks wise counsel.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Hemavatasuttavaṇṇanā §159
+> - **Commentary (Atthakathā)**: [[snp1_9_att#§159|Hemavatasuttavaṇṇanā §159]]
 
 ### Section 8
 
@@ -156,7 +156,7 @@ parallels:
 *Does his eye see clearly in all things?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Hemavatasuttavaṇṇanā §160
+> - **Commentary (Atthakathā)**: [[snp1_9_att#§160|Hemavatasuttavaṇṇanā §160]]
 
 ### Section 9
 
@@ -172,7 +172,7 @@ parallels:
 *the Buddha, whose eye sees clearly in all things.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Hemavatasuttavaṇṇanā §161
+> - **Commentary (Atthakathā)**: [[snp1_9_att#§161|Hemavatasuttavaṇṇanā §161]]
 
 ### Section 10
 
@@ -188,7 +188,7 @@ parallels:
 *Doesn’t he have no future lives?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Hemavatasuttavaṇṇanā §162
+> - **Commentary (Atthakathā)**: [[snp1_9_att#§162|Hemavatasuttavaṇṇanā §162]]
 
 ### Section 11
 
@@ -204,7 +204,7 @@ parallels:
 *there’ll be no more future lives for him.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Hemavatasuttavaṇṇanā §163
+> - **Commentary (Atthakathā)**: [[snp1_9_att#§163|Hemavatasuttavaṇṇanā §163]]
 
 ### Section 12
 
@@ -218,7 +218,7 @@ parallels:
 *as per the teaching you praise.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Hemavatasuttavaṇṇanā §164
+> - **Commentary (Atthakathā)**: [[snp1_9_att#§164|Hemavatasuttavaṇṇanā §164]]
 
 ### Section 13
 
@@ -232,7 +232,7 @@ parallels:
 *as per the teaching you rejoice in.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Hemavatasuttavaṇṇanā §165-166
+> - **Commentary (Atthakathā)**: [[snp1_9_att#§165-166|Hemavatasuttavaṇṇanā §165-166]]
 
 ### Section 14
 
@@ -246,7 +246,7 @@ parallels:
 *come now, let us see Gotama.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Hemavatasuttavaṇṇanā §165-166
+> - **Commentary (Atthakathā)**: [[snp1_9_att#§165-166|Hemavatasuttavaṇṇanā §165-166]]
 
 ### Section 15
 
@@ -260,7 +260,7 @@ parallels:
 *come now, let us see Gotama.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Hemavatasuttavaṇṇanā §167
+> - **Commentary (Atthakathā)**: [[snp1_9_att#§167|Hemavatasuttavaṇṇanā §167]]
 
 ### Section 16
 
@@ -274,7 +274,7 @@ parallels:
 *release from the snare of death.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Hemavatasuttavaṇṇanā §168
+> - **Commentary (Atthakathā)**: [[snp1_9_att#§168|Hemavatasuttavaṇṇanā §168]]
 
 ### Section 17
 
@@ -288,7 +288,7 @@ parallels:
 *let us ask Gotama.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Hemavatasuttavaṇṇanā §169
+> - **Commentary (Atthakathā)**: [[snp1_9_att#§169|Hemavatasuttavaṇṇanā §169]]
 
 ### Section 18
 
@@ -304,7 +304,7 @@ parallels:
 *is the world troubled in what?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Hemavatasuttavaṇṇanā §170
+> - **Commentary (Atthakathā)**: [[snp1_9_att#§170|Hemavatasuttavaṇṇanā §170]]
 
 ### Section 19
 
@@ -320,7 +320,7 @@ parallels:
 *the world’s troubled in six.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Hemavatasuttavaṇṇanā §171
+> - **Commentary (Atthakathā)**: [[snp1_9_att#§171|Hemavatasuttavaṇṇanā §171]]
 
 ### Section 20
 
@@ -334,7 +334,7 @@ parallels:
 *how is one released from all suffering?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Hemavatasuttavaṇṇanā §172
+> - **Commentary (Atthakathā)**: [[snp1_9_att#§172|Hemavatasuttavaṇṇanā §172]]
 
 ### Section 21
 
@@ -348,7 +348,7 @@ parallels:
 *you’re released from all suffering.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Hemavatasuttavaṇṇanā §173
+> - **Commentary (Atthakathā)**: [[snp1_9_att#§173|Hemavatasuttavaṇṇanā §173]]
 
 ### Section 22
 
@@ -362,7 +362,7 @@ parallels:
 *you’re released from all suffering.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Hemavatasuttavaṇṇanā §174
+> - **Commentary (Atthakathā)**: [[snp1_9_att#§174|Hemavatasuttavaṇṇanā §174]]
 
 ### Section 23
 
@@ -376,7 +376,7 @@ parallels:
 *does not sink in the deep?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Hemavatasuttavaṇṇanā §175
+> - **Commentary (Atthakathā)**: [[snp1_9_att#§175|Hemavatasuttavaṇṇanā §175]]
 
 ### Section 24
 
@@ -390,7 +390,7 @@ parallels:
 *crosses the flood so hard to cross.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Hemavatasuttavaṇṇanā §176
+> - **Commentary (Atthakathā)**: [[snp1_9_att#§176|Hemavatasuttavaṇṇanā §176]]
 
 ### Section 25
 
@@ -404,7 +404,7 @@ parallels:
 *does not sink in the deep.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Hemavatasuttavaṇṇanā §177
+> - **Commentary (Atthakathā)**: [[snp1_9_att#§177|Hemavatasuttavaṇṇanā §177]]
 
 ### Section 26
 
@@ -418,7 +418,7 @@ parallels:
 *the great seer treading the holy road.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Hemavatasuttavaṇṇanā §178
+> - **Commentary (Atthakathā)**: [[snp1_9_att#§178|Hemavatasuttavaṇṇanā §178]]
 
 ### Section 27
 
@@ -432,7 +432,7 @@ parallels:
 *the great seer treading the noble road.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Hemavatasuttavaṇṇanā §179
+> - **Commentary (Atthakathā)**: [[snp1_9_att#§179|Hemavatasuttavaṇṇanā §179]]
 
 ### Section 28
 
@@ -446,7 +446,7 @@ parallels:
 *the undefiled one who has crossed the flood.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Hemavatasuttavaṇṇanā §180
+> - **Commentary (Atthakathā)**: [[snp1_9_att#§180|Hemavatasuttavaṇṇanā §180]]
 
 ### Section 29
 
@@ -460,7 +460,7 @@ parallels:
 *you are our supreme Teacher.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Hemavatasuttavaṇṇanā §181
+> - **Commentary (Atthakathā)**: [[snp1_9_att#§181|Hemavatasuttavaṇṇanā §181]]
 
 ### Section 30
 
@@ -475,7 +475,7 @@ parallels:
 *Hemavatasuttaṁ navamaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Hemavatasuttavaṇṇanā §182
+> - **Commentary (Atthakathā)**: [[snp1_9_att#§182|Hemavatasuttavaṇṇanā §182]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

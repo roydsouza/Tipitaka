@@ -22,7 +22,7 @@ parallels:
 # Khuddaka Nikāya: Sutta Nipāta
 **Navigation**: [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Sutta Nipāta]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[snp2_6_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[five_precepts|Five Precepts]]
 
 ## SNP2.6: Kapilasutta (dhammacariyasutta) — *A Righteous Life*
@@ -39,7 +39,7 @@ parallels:
 *from the lay life to homelessness*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_6_att|Commentary]]
 
 ### Section 2
 
@@ -53,7 +53,7 @@ parallels:
 *as poison grows inside them.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_6_att|Commentary]]
 
 ### Section 3
 
@@ -67,7 +67,7 @@ parallels:
 *in the Dhamma taught by the Buddha.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_6_att|Commentary]]
 
 ### Section 4
 
@@ -81,7 +81,7 @@ parallels:
 *is the path that leads to hell.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_6_att|Commentary]]
 
 ### Section 5
 
@@ -95,7 +95,7 @@ parallels:
 *falls into suffering after death.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_6_att|Commentary]]
 
 ### Section 6
 
@@ -109,7 +109,7 @@ parallels:
 *for it’s hard to clean one full of grime.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_6_att|Commentary]]
 
 ### Section 7
 
@@ -123,7 +123,7 @@ parallels:
 *of bad behavior and alms-resort,*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_6_att|Commentary]]
 
 ### Section 8
 
@@ -137,7 +137,7 @@ parallels:
 *Get rid of the rubbish!*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_6_att|Commentary]]
 
 ### Section 9
 
@@ -151,7 +151,7 @@ parallels:
 *of bad behavior and alms-resort,*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_6_att|Commentary]]
 
 ### Section 10
 
@@ -166,7 +166,7 @@ parallels:
 *Dhammacariyasuttaṁ chaṭṭhaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_6_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

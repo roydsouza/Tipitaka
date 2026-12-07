@@ -20,7 +20,7 @@ tags:
 # Khuddaka Nikāya: Sutta Nipāta
 **Navigation**: [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Sutta Nipāta]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[snp3_5_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[noble_eightfold_path|Noble Eightfold Path]]
 
 ## SNP3.5: Māghasutta — *With Māgha*
@@ -39,7 +39,7 @@ tags:
 *and said to the Buddha:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_5_att|Commentary]]
 
 ### Section 2
 
@@ -53,7 +53,7 @@ tags:
 *Giving and sacrificing like this, worthy Gotama, do I accrue much merit?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_5_att|Commentary]]
 
 ### Section 3
 
@@ -69,7 +69,7 @@ tags:
 *Then Māgha addressed the Buddha in verse:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_5_att|Commentary]]
 
 ### Section 4
 
@@ -89,7 +89,7 @@ tags:
 *how is their offering purifed?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_5_att|Commentary]]
 
 ### Section 5
 
@@ -105,7 +105,7 @@ tags:
 *such a one would succeed due to those <j>who are worthy of donations.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_5_att|Commentary]]
 
 ### Section 6
 
@@ -121,7 +121,7 @@ tags:
 *explain to me who is worthy of donations.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_5_att|Commentary]]
 
 ### Section 7
 
@@ -135,7 +135,7 @@ tags:
 *should bestow a timely oblation as sacrifice.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_5_att|Commentary]]
 
 ### Section 8
 
@@ -149,7 +149,7 @@ tags:
 *should bestow a timely oblation as sacrifice.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_5_att|Commentary]]
 
 ### Section 9
 
@@ -163,7 +163,7 @@ tags:
 *should bestow a timely oblation as sacrifice.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_5_att|Commentary]]
 
 ### Section 10
 
@@ -177,7 +177,7 @@ tags:
 *should bestow a timely oblation as sacrifice.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_5_att|Commentary]]
 
 ### Section 11
 
@@ -191,7 +191,7 @@ tags:
 *should bestow a timely oblation as sacrifice.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_5_att|Commentary]]
 
 ### Section 12
 
@@ -205,7 +205,7 @@ tags:
 *should bestow a timely oblation as sacrifice.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_5_att|Commentary]]
 
 ### Section 13
 
@@ -219,7 +219,7 @@ tags:
 *should bestow a timely offering as sacrifice.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_5_att|Commentary]]
 
 ### Section 14
 
@@ -233,7 +233,7 @@ tags:
 *should bestow a timely oblation as sacrifice.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_5_att|Commentary]]
 
 ### Section 15
 
@@ -247,7 +247,7 @@ tags:
 *should bestow a timely oblation as sacrifice.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_5_att|Commentary]]
 
 ### Section 16
 
@@ -261,7 +261,7 @@ tags:
 *should bestow a timely oblation as sacrifice.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_5_att|Commentary]]
 
 ### Section 17
 
@@ -275,7 +275,7 @@ tags:
 *should bestow a timely oblation as sacrifice.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_5_att|Commentary]]
 
 ### Section 18
 
@@ -289,7 +289,7 @@ tags:
 *should bestow a timely oblation as sacrifice.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_5_att|Commentary]]
 
 ### Section 19
 
@@ -303,7 +303,7 @@ tags:
 *should bestow a timely oblation as sacrifice.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_5_att|Commentary]]
 
 ### Section 20
 
@@ -317,7 +317,7 @@ tags:
 *should bestow a timely oblation as sacrifice.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_5_att|Commentary]]
 
 ### Section 21
 
@@ -331,7 +331,7 @@ tags:
 *should bestow a timely offering as sacrifice.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_5_att|Commentary]]
 
 ### Section 22
 
@@ -347,7 +347,7 @@ tags:
 *for truly you understand this matter.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_5_att|Commentary]]
 
 ### Section 23
 
@@ -361,7 +361,7 @@ tags:
 *explain to me how to accomplish the sacrifice.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_5_att|Commentary]]
 
 ### Section 24
 
@@ -377,7 +377,7 @@ tags:
 *the sacrificer sheds their flaws.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_5_att|Commentary]]
 
 ### Section 25
 
@@ -391,7 +391,7 @@ tags:
 *ever diligent day and night.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_5_att|Commentary]]
 
 ### Section 26
 
@@ -409,7 +409,7 @@ tags:
 *Brilliant One, how is one reborn in the realm of divinity?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_5_att|Commentary]]
 
 ### Section 27
 
@@ -425,7 +425,7 @@ tags:
 *is reborn in the realm of divinity, I say.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_5_att|Commentary]]
 
 ### Section 28
 
@@ -438,7 +438,7 @@ tags:
 *Māghasuttaṁ pañcamaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_5_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

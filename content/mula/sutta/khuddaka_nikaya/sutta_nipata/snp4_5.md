@@ -23,7 +23,7 @@ parallels:
 # Khuddaka Nikāya: Sutta Nipāta
 **Navigation**: [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Sutta Nipāta]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[snp4_5_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[three_marks|Three Marks]] | [[five_aggregates|Five Aggregates]]
 
 ## SNP4.5: Paramaṭṭhakasutta — *Eight on the Ultimate*
@@ -40,7 +40,7 @@ parallels:
 *that’s why they’re not beyond disputes.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_5_att|Commentary]]
 
 ### Section 2
 
@@ -54,7 +54,7 @@ parallels:
 *they see all others as inferior.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_5_att|Commentary]]
 
 ### Section 3
 
@@ -68,7 +68,7 @@ parallels:
 *on what’s seen, heard, or thought, <j>or on precepts and vows.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_5_att|Commentary]]
 
 ### Section 4
 
@@ -82,7 +82,7 @@ parallels:
 *nor conceive themselves “worse” or “better”.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_5_att|Commentary]]
 
 ### Section 5
 
@@ -96,7 +96,7 @@ parallels:
 *and believe in no view at all.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_5_att|Commentary]]
 
 ### Section 6
 
@@ -110,7 +110,7 @@ parallels:
 *after judging among the teachings.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_5_att|Commentary]]
 
 ### Section 7
 
@@ -124,7 +124,7 @@ parallels:
 *how could anyone in this world judge them?*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_5_att|Commentary]]
 
 ### Section 8
 
@@ -139,7 +139,7 @@ parallels:
 *Paramaṭṭhakasuttaṁ pañcamaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_5_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

@@ -20,7 +20,7 @@ tags:
 # Khuddaka Nikāya: Itivuttaka
 **Navigation**: [[mula/sutta/khuddaka_nikaya/itivuttaka/Mula-Itivuttaka-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/itivuttaka/Mula-Itivuttaka-Index|Itivuttaka]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[iti75_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[noble_eightfold_path|Noble Eightfold Path]]
 
 ## ITI75: Avuṭṭhikasutta — *A Rainless Cloud*
@@ -31,7 +31,7 @@ tags:
 *This was said by the Buddha, the Perfected One: that is what I heard.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti75_att|Commentary]]
 
 ### Section 2
 
@@ -43,7 +43,7 @@ tags:
 *One like a rainless cloud, one who rains locally, one who rains all over.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti75_att|Commentary]]
 
 ### Section 3
 
@@ -55,7 +55,7 @@ tags:
 *That’s how an individual is like a rainless cloud.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti75_att|Commentary]]
 
 ### Section 4
 
@@ -67,7 +67,7 @@ tags:
 *That’s how an individual rains locally.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti75_att|Commentary]]
 
 ### Section 5
 
@@ -85,7 +85,7 @@ tags:
 *On this it is said:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti75_att|Commentary]]
 
 ### Section 6
 
@@ -103,7 +103,7 @@ tags:
 *they say, the meanest of men.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti75_att|Commentary]]
 
 ### Section 7
 
@@ -117,7 +117,7 @@ tags:
 *so say the wise.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti75_att|Commentary]]
 
 ### Section 8
 
@@ -131,7 +131,7 @@ tags:
 *saying, “Give! Give!”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti75_att|Commentary]]
 
 ### Section 9
 
@@ -145,7 +145,7 @@ tags:
 *soaking the uplands and valleys.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti75_att|Commentary]]
 
 ### Section 10
 
@@ -163,7 +163,7 @@ tags:
 *those who have become supplicants.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti75_att|Commentary]]
 
 ### Section 11
 
@@ -172,7 +172,7 @@ tags:
 *Chaṭṭhaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti75_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

@@ -23,7 +23,7 @@ parallels:
 # Khuddaka Nikāya: Sutta Nipāta
 **Navigation**: [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Sutta Nipāta]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[snp3_2_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[noble_eightfold_path|Noble Eightfold Path]]
 
 ## SNP3.2: Padhānasutta — *Striving*
@@ -40,7 +40,7 @@ parallels:
 *for the sake of sanctuary from the yoke.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_2_att|Commentary]]
 
 ### Section 2
 
@@ -54,7 +54,7 @@ parallels:
 *on the verge of death.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_2_att|Commentary]]
 
 ### Section 3
 
@@ -68,7 +68,7 @@ parallels:
 *Living, you can make merits.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_2_att|Commentary]]
 
 ### Section 4
 
@@ -82,7 +82,7 @@ parallels:
 *so what will striving do for you?*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_2_att|Commentary]]
 
 ### Section 5
 
@@ -96,7 +96,7 @@ parallels:
 *as he stood beside the Buddha.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_2_att|Commentary]]
 
 ### Section 6
 
@@ -110,7 +110,7 @@ parallels:
 *you’re here for your own purpose.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_2_att|Commentary]]
 
 ### Section 7
 
@@ -124,7 +124,7 @@ parallels:
 *are fit for Māra to address.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_2_att|Commentary]]
 
 ### Section 8
 
@@ -138,7 +138,7 @@ parallels:
 *why do you beg me to live?*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_2_att|Commentary]]
 
 ### Section 9
 
@@ -152,7 +152,7 @@ parallels:
 *should it not dry up my blood?*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_2_att|Commentary]]
 
 ### Section 10
 
@@ -170,7 +170,7 @@ parallels:
 *and wisdom and immersion.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_2_att|Commentary]]
 
 ### Section 11
 
@@ -184,7 +184,7 @@ parallels:
 *behold a being’s purity!*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_2_att|Commentary]]
 
 ### Section 12
 
@@ -198,7 +198,7 @@ parallels:
 *and the fourth is said to be craving.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_2_att|Commentary]]
 
 ### Section 13
 
@@ -212,7 +212,7 @@ parallels:
 *contempt and obstinacy are your eighth.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_2_att|Commentary]]
 
 ### Section 14
 
@@ -226,7 +226,7 @@ parallels:
 *while scorning others.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_2_att|Commentary]]
 
 ### Section 15
 
@@ -240,7 +240,7 @@ parallels:
 *but in victory there lies bliss.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_2_att|Commentary]]
 
 ### Section 16
 
@@ -254,7 +254,7 @@ parallels:
 *than live on in defeat.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_2_att|Commentary]]
 
 ### Section 17
 
@@ -268,7 +268,7 @@ parallels:
 *traveled by those true to their vows.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_2_att|Commentary]]
 
 ### Section 18
 
@@ -282,7 +282,7 @@ parallels:
 *they’ll never make me retreat!*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_2_att|Commentary]]
 
 ### Section 19
 
@@ -296,7 +296,7 @@ parallels:
 *like an unfired pot with a stone.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_2_att|Commentary]]
 
 ### Section 20
 
@@ -310,7 +310,7 @@ parallels:
 *guiding many disciples.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_2_att|Commentary]]
 
 ### Section 21
 
@@ -324,7 +324,7 @@ parallels:
 *to where there is no sorrow.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_2_att|Commentary]]
 
 ### Section 22
 
@@ -338,7 +338,7 @@ parallels:
 *in the mindful Awakened One.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_2_att|Commentary]]
 
 ### Section 23
 
@@ -352,7 +352,7 @@ parallels:
 *‘perhaps there’s something tasty.’*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_2_att|Commentary]]
 
 ### Section 24
 
@@ -366,7 +366,7 @@ parallels:
 *I leave Gotama disappointed.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_2_att|Commentary]]
 
 ### Section 25
 
@@ -381,7 +381,7 @@ parallels:
 *Padhānasuttaṁ dutiyaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_2_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

@@ -23,7 +23,7 @@ parallels:
 # Khuddaka Nikāya: Sutta Nipāta
 **Navigation**: [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Sutta Nipāta]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[snp2_5_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[five_precepts|Five Precepts]]
 
 ## SNP2.5: Sūcilomasutta — *With Spiky*
@@ -46,7 +46,7 @@ parallels:
 *I’ll soon find out whether he’s an ascetic or a faker.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_5_att|Commentary]]
 
 ### Section 2
 
@@ -64,7 +64,7 @@ parallels:
 *But your touch is nasty.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_5_att|Commentary]]
 
 ### Section 3
 
@@ -74,7 +74,7 @@ parallels:
 *If you don’t answer me, I’ll drive you insane, or explode your heart, or grab you by the feet and throw you to the far shore of the Ganges!”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_5_att|Commentary]]
 
 ### Section 4
 
@@ -86,7 +86,7 @@ parallels:
 *Then Spiky addressed the Buddha in verse:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_5_att|Commentary]]
 
 ### Section 5
 
@@ -100,7 +100,7 @@ parallels:
 *like a crow let loose by boys.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_5_att|Commentary]]
 
 ### Section 6
 
@@ -114,7 +114,7 @@ parallels:
 *like a crow let loose by boys.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_5_att|Commentary]]
 
 ### Section 7
 
@@ -128,7 +128,7 @@ parallels:
 *are like camel’s foot creeper <j>creeping through the woods.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_5_att|Commentary]]
 
 ### Section 8
 
@@ -143,7 +143,7 @@ parallels:
 *Sūcilomasuttaṁ pañcamaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp2_5_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

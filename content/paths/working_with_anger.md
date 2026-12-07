@@ -54,7 +54,7 @@ The first step is learning to recognize ill will as a mental event — something
 
 *   **[[mn10|MN 10: Satipaṭṭhānasutta]]** / **[[dn22|DN 22: Mahāsatipaṭṭhānasutta]]**  
     *Practice Focus*: In the section on contemplating mind-states (*cittānupassanā*), the practitioner knows when a mind with aversion (*sadosaṃ vā cittaṃ*) is present. In the section on mental objects (*dhammānupassanā*), ill will is named as the second of the five hindrances. The text describes recognizing its arising, its passing away, and how it does not arise in one who has abandoned it.  
-    *Commentaries*: Commentary · Sub-commentary
+    *Commentaries*: [[mn10_att|Commentary]] · [[mn10_tik|Sub-commentary]]
 
 ---
 
@@ -64,7 +64,7 @@ When recognition fails and the mind has already been captured by aversion, the B
 
 *   **[[mn20|MN 20: Vitakkasaṇṭhānasutta]]**  
     *Practice Focus*: The five methods — replacing the thought with its opposite (*paṭipakkha*), seeing its danger, not attending to it, stilling its formation, and crushing mind with mind — are applied to thoughts of ill will (*byāpāda*) along with sensual desire and harmfulness. The sutta ends with a simile of a skilled carpenter using a fine peg to drive out a rough one.  
-    *Commentaries*: Commentary · Sub-commentary
+    *Commentaries*: [[mn20_att|Commentary]] · [[mn20_tik|Sub-commentary]]
 
 ---
 
@@ -74,7 +74,7 @@ The Vatthūpamasutta uses a direct and unsparing list of sixteen mental impuriti
 
 *   **[[mn7|MN 7: Vatthūpamasutta]]**  
     *Practice Focus*: The simile of the dirty cloth makes clear that a mind with ill will cannot attain liberation any more than dirty cloth can hold color. After confessing each impurity, the practitioner cultivates the four brahmavihārā — loving-kindness, compassion, appreciative joy, equanimity — pervading all directions.  
-    *Commentaries*: Commentary · Sub-commentary
+    *Commentaries*: [[mn7_att|Commentary]] · [[mn7_tik|Sub-commentary]]
 
 ---
 
@@ -84,7 +84,7 @@ The Bojjhaṅgasaṃyutta teaches how to work with the awakening factors (*bojjh
 
 *   **[[sn46|SN 46: Bojjhaṅgasaṃyutta]]**  
     *Practice Focus*: Several suttas describe loving-kindness (*mettā*), compassion (*karuṇā*), and equanimity (*upekkhā*) as direct remedies when the mind is afflicted by ill will and cruelty. The awakening factor of joy (*pīti-sambojjhaṅga*) is particularly relevant: it is impossible for a mind saturated with genuine joy to simultaneously sustain aversion.  
-    *Commentaries*: Commentary · Sub-commentary
+    *Commentaries*: [[sn46_att|Commentary]] · [[sn46_tik|Sub-commentary]]
 
 ---
 
@@ -94,7 +94,7 @@ This sutta provides the most direct canonical account of what happens when lovin
 
 *   **[[an11_15|AN 11.15: Mettānisaṃsasutta]]**  
     *Practice Focus*: The eleven fruits of mettā bhāvanā are enumerated: sleeping comfortably, waking comfortably, not seeing bad dreams, being dear to humans and non-humans, protected by devas, unharmed by fire and poison, concentrating quickly, dying without confusion, and — if not penetrating higher — reborn in a Brahmā-world. This gives the practitioner a clear picture of the trajectory.  
-    *Commentaries*: Commentary · Sub-commentary
+    *Commentaries*: [[an11_15_att|Commentary]] · [[an11_15_tik|Sub-commentary]]
 
 ---
 
@@ -104,7 +104,7 @@ The Metta Sutta is the canonical mettā practice text — the aspiration, the sc
 
 *   **[[snp1_8|Snp 1.8: Karaṇīyamettasutta]]**  
     *Practice Focus*: The text begins with the requisite virtues for mettā practice, then gives the meditation instruction: extending goodwill "as a mother would protect her only child with her own life." The radiation is boundless — above, below, across — without obstruction, hatred, or enmity. This is read and chanted; the Pali is worth memorizing for use in formal practice.  
-    *Commentaries*: Commentary
+    *Commentaries*: [[snp1_8_att|Commentary]]
 
 ---
 

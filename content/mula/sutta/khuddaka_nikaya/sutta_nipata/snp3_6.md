@@ -23,7 +23,7 @@ parallels:
 # Khuddaka Nikāya: Sutta Nipāta
 **Navigation**: [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Sutta Nipāta]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[snp3_6_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[noble_eightfold_path|Noble Eightfold Path]]
 
 ## SNP3.6: Sabhiyasutta — *With Sabhiya*
@@ -40,7 +40,7 @@ parallels:
 *“Sabhiya, you should live the spiritual life with whatever ascetic or brahmin answers these questions.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 2
 
@@ -58,7 +58,7 @@ parallels:
 *they questioned Sabhiya in return.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 3
 
@@ -77,7 +77,7 @@ parallels:
 *Why don’t I return to a lesser life so I can enjoy sensual pleasures?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 4
 
@@ -89,7 +89,7 @@ parallels:
 *Why don’t I ask him this question?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 5
 
@@ -109,7 +109,7 @@ parallels:
 *since he is so young in age and newly gone forth?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 6
 
@@ -121,7 +121,7 @@ parallels:
 *Though young, the ascetic Gotama has great psychic power and might. Why don’t I ask him this question?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 7
 
@@ -135,7 +135,7 @@ parallels:
 *and addressed the Buddha in verse:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 8
 
@@ -151,7 +151,7 @@ parallels:
 *Answer my questions in turn, <j>in accordance with the truth.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 9
 
@@ -167,7 +167,7 @@ parallels:
 *answering your questions in turn, <j>in accordance with the truth.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 10
 
@@ -181,7 +181,7 @@ parallels:
 *question you have.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 11
 
@@ -195,7 +195,7 @@ parallels:
 *Uplifted and elated, full of rapture and happiness, he asked this question.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 12
 
@@ -211,7 +211,7 @@ parallels:
 *May the Buddha please answer my question.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 13
 
@@ -227,7 +227,7 @@ parallels:
 *their journey complete, their rebirths ended: <j>that is a mendicant.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 14
 
@@ -241,7 +241,7 @@ parallels:
 *who has no pretensions, is gentle.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 15
 
@@ -255,7 +255,7 @@ parallels:
 *tamed, they await their time.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 16
 
@@ -269,7 +269,7 @@ parallels:
 *the one they call ‘awakened’ has attained <j>the end of rebirth.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 17
 
@@ -277,7 +277,7 @@ parallels:
 *And then, having approved and agreed with what the Buddha said, uplifted and elated, full of rapture and happiness, Sabhiya asked another question:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 18
 
@@ -293,7 +293,7 @@ parallels:
 *May the Buddha please answer my question.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 19
 
@@ -309,7 +309,7 @@ parallels:
 *unattached, one such is called ‘brahmin’.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 20
 
@@ -323,7 +323,7 @@ parallels:
 *one such is rightly called ‘ascetic’.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 21
 
@@ -337,7 +337,7 @@ parallels:
 *the one they call ‘washed’ does not return to creation.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 22
 
@@ -351,7 +351,7 @@ parallels:
 *one such is rightly called ‘giant’.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 23
 
@@ -359,7 +359,7 @@ parallels:
 *And then Sabhiya asked another question:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 24
 
@@ -375,7 +375,7 @@ parallels:
 *May the Buddha please answer my question.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 25
 
@@ -391,7 +391,7 @@ parallels:
 *one such is rightly called ‘field-victor’.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 26
 
@@ -405,7 +405,7 @@ parallels:
 *one such is rightly called ‘skillful’.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 27
 
@@ -419,7 +419,7 @@ parallels:
 *one such is rightly called ‘a wise scholar’.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 28
 
@@ -433,7 +433,7 @@ parallels:
 *who has escaped from the net and the chain: that is a sage.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 29
 
@@ -441,7 +441,7 @@ parallels:
 *And then Sabhiya asked another question:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 30
 
@@ -457,7 +457,7 @@ parallels:
 *May the Buddha please answer my question.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 31
 
@@ -473,7 +473,7 @@ parallels:
 *having left all knowledges behind: <j>that is a knowledge master.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 32
 
@@ -487,7 +487,7 @@ parallels:
 *one such is rightly called ‘studied’.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 33
 
@@ -501,7 +501,7 @@ parallels:
 *one such is rightly called ‘hero’.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 34
 
@@ -515,7 +515,7 @@ parallels:
 *one such is rightly called ‘thoroughbred’.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 35
 
@@ -523,7 +523,7 @@ parallels:
 *And then Sabhiya asked another question:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 36
 
@@ -539,7 +539,7 @@ parallels:
 *May the Buddha please answer my question.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 37
 
@@ -555,7 +555,7 @@ parallels:
 *untroubled everywhere: they call them ‘scholar’.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 38
 
@@ -569,7 +569,7 @@ parallels:
 *the one they call ‘noble’ does not return to creation.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 39
 
@@ -583,7 +583,7 @@ parallels:
 *who has no aversion: they are ‘well-conducted’.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 40
 
@@ -601,7 +601,7 @@ parallels:
 *the one they call a ‘wanderer’ <j>has reached their destination.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 41
 
@@ -609,7 +609,7 @@ parallels:
 *And then, having approved and agreed with what the Buddha said, uplifted and elated, full of rapture and happiness, Sabhiya got up from his seat, arranged his robe over one shoulder, raised his cupped palms toward the Buddha, and extolled the Buddha in his presence with fitting verses:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 42
 
@@ -623,7 +623,7 @@ parallels:
 *Having dispelled them all, <j>you passed over the dark flood.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 43
 
@@ -637,7 +637,7 @@ parallels:
 *ender of suffering—you brought me across!*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 44
 
@@ -651,7 +651,7 @@ parallels:
 *you are gentle, not hardhearted, O Kinsman of the Sun.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 45
 
@@ -665,7 +665,7 @@ parallels:
 *there are no hindrances in you.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 46
 
@@ -679,7 +679,7 @@ parallels:
 *truth is your strength.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 47
 
@@ -693,7 +693,7 @@ parallels:
 *including both Nārada and Pabbata.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 48
 
@@ -707,7 +707,7 @@ parallels:
 *you have no rival.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 49
 
@@ -721,7 +721,7 @@ parallels:
 *you’ve crossed over, and you bring humanity across.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 50
 
@@ -735,7 +735,7 @@ parallels:
 *with fear and dread given up.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 51
 
@@ -753,7 +753,7 @@ parallels:
 *Sabhiya bows to the Teacher.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 52
 
@@ -767,7 +767,7 @@ parallels:
 *Sir, may I receive the going forth, the ordination in the Buddha’s presence?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 53
 
@@ -777,7 +777,7 @@ parallels:
 *However, I recognize individual differences in this matter.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 ### Section 54
 
@@ -790,7 +790,7 @@ parallels:
 *Sabhiyasuttaṁ chaṭṭhaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_6_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

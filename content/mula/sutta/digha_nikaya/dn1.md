@@ -29,7 +29,7 @@ parallels:
 # Dīgha Nikāya 1: Brahmajālasutta
 **Navigation**: [[mula/sutta/digha_nikaya/Mula-Digha-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/digha_nikaya/Mula-Digha-Index|Dīgha Nikāya]]
 
-**Related Texts**: Commentary (Atthakathā) | Sub-commentary (Tīkā)
+**Related Texts**: [[dn1_att|Commentary (Atthakathā)]] | [[dn1_tik|Sub-commentary (Tīkā)]]
 **Mātikā**: [[three_marks|Three Marks]] · [[dependent_origination|Dependent Origination]]
 
 ## Brahmajālasutta
@@ -40,7 +40,7 @@ parallels:
 
 
 > [!info]- Commentary — Opening — Evaṁ me sutaṁ
-> **Atthakathā**: Brahmajālasuttavaṇṇanā §1  ·  **Tīkā**: Ṭīkā §1
+> **Atthakathā**: [[dn1_att#§1|Brahmajālasuttavaṇṇanā §1]]  ·  **Tīkā**: [[dn1_tik#§1|Ṭīkā §1]]
 
 **Evaṁ me sutaṁ—**  
 *So I have heard.*
@@ -62,7 +62,7 @@ parallels:
 
 
 > [!info]- Commentary — Wanderers Suppiya and Brahmadatta
-> **Atthakathā**: Brahmajālasuttavaṇṇanā §2  ·  **Tīkā**: Ṭīkā §2
+> **Atthakathā**: [[dn1_att#§2|Brahmajālasuttavaṇṇanā §2]]  ·  **Tīkā**: [[dn1_tik#§2|Ṭīkā §2]]
 
 **Atha kho bhagavā ambalaṭṭhikāyaṁ rājāgārake ekarattivāsaṁ upagacchi saddhiṁ bhikkhusaṅghena.**  
 *Then the Buddha took up residence for the night in the royal rest-house in Ambalaṭṭhikā together with the Saṅgha of mendicants.*
@@ -81,7 +81,7 @@ parallels:
 
 
 > [!info]- Commentary — The monks' conversation in the pavilion
-> **Atthakathā**: Brahmajālasuttavaṇṇanā §3  ·  **Tīkā**: Ṭīkā §3
+> **Atthakathā**: [[dn1_att#§3|Brahmajālasuttavaṇṇanā §3]]  ·  **Tīkā**: [[dn1_tik#§3|Ṭīkā §3]]
 
 **Atha kho sambahulānaṁ bhikkhūnaṁ rattiyā paccūsasamayaṁ paccuṭṭhitānaṁ maṇḍalamāḷe sannisinnānaṁ sannipatitānaṁ ayaṁ saṅkhiyadhammo udapādi:**  
 *Then several mendicants rose at the crack of dawn and sat together in the pavilion, where the topic of judgmentalism came up:*
@@ -100,7 +100,7 @@ parallels:
 
 
 > [!info]- Commentary — The Buddha addresses the monks
-> **Atthakathā**: Brahmajālasuttavaṇṇanā §4  ·  **Tīkā**: Ṭīkā §4
+> **Atthakathā**: [[dn1_att#§4|Brahmajālasuttavaṇṇanā §4]]  ·  **Tīkā**: [[dn1_tik#§4|Ṭīkā §4]]
 
 **Atha kho bhagavā tesaṁ bhikkhūnaṁ imaṁ saṅkhiyadhammaṁ viditvā yena maṇḍalamāḷo tenupasaṅkami; upasaṅkamitvā paññatte āsane nisīdi. Nisajja kho bhagavā bhikkhū āmantesi:**  
 *When the Buddha found out about this discussion on judgmentalism among the mendicants, he went to the pavilion, where he sat on the seat spread out and addressed the mendicants,*
@@ -1982,7 +1982,7 @@ parallels:
 
 
 > [!info]- Commentary — Ānanda asks for the name of the discourse
-> **Atthakathā**: Brahmajālasuttavaṇṇanā §148  ·  **Tīkā**: Ṭīkā §148
+> **Atthakathā**: [[dn1_att#§148|Brahmajālasuttavaṇṇanā §148]]  ·  **Tīkā**: [[dn1_tik#§148|Ṭīkā §148]]
 
 **Evaṁ vutte, āyasmā ānando bhagavantaṁ etadavoca:**  
 *When he had spoken, Venerable Ānanda said to the Buddha,*
@@ -1998,7 +1998,7 @@ parallels:
 
 
 > [!info]- Commentary — Conclusion of the Brahmajālasutta
-> **Atthakathā**: Brahmajālasuttavaṇṇanā §149  ·  **Tīkā**: Ṭīkā §149
+> **Atthakathā**: [[dn1_att#§149|Brahmajālasuttavaṇṇanā §149]]  ·  **Tīkā**: [[dn1_tik#§149|Ṭīkā §149]]
 
 **Attamanā te bhikkhū bhagavato bhāsitaṁ abhinandunti.**  
 *Satisfied, the mendicants approved what the Buddha said.*

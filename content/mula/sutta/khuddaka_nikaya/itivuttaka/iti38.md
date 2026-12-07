@@ -35,7 +35,7 @@ parallels:
 # Khuddaka Nikāya: Itivuttaka
 **Navigation**: [[mula/sutta/khuddaka_nikaya/itivuttaka/Mula-Itivuttaka-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/itivuttaka/Mula-Itivuttaka-Index|Itivuttaka]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[iti38_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[five_precepts|Five Precepts]]
 
 ## ITI38: Vitakkasutta — *Thoughts*
@@ -46,7 +46,7 @@ parallels:
 *This was said by the Buddha, the Perfected One: that is what I heard.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti38_att|Commentary]]
 
 ### Section 2
 
@@ -62,7 +62,7 @@ parallels:
 *‘Through this behavior, I shall not hurt any creature firm or frail.’*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti38_att|Commentary]]
 
 ### Section 3
 
@@ -74,7 +74,7 @@ parallels:
 *‘What is unskillful has been given up.’*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti38_att|Commentary]]
 
 ### Section 4
 
@@ -86,7 +86,7 @@ parallels:
 *‘Through this behavior, I shall not hurt any creature firm or frail.’*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti38_att|Commentary]]
 
 ### Section 5
 
@@ -102,7 +102,7 @@ parallels:
 *On this it is said:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti38_att|Commentary]]
 
 ### Section 6
 
@@ -116,7 +116,7 @@ parallels:
 *then the second made clear was seclusion.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti38_att|Commentary]]
 
 ### Section 7
 
@@ -132,7 +132,7 @@ parallels:
 *He has disposed of Māra, I declare, <j>and gone beyond old age.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti38_att|Commentary]]
 
 ### Section 8
 
@@ -150,7 +150,7 @@ parallels:
 *swamped with sorrow, overcome by rebirth and old age.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti38_att|Commentary]]
 
 ### Section 9
 
@@ -159,7 +159,7 @@ parallels:
 *Paṭhamaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti38_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

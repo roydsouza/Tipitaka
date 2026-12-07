@@ -36,7 +36,7 @@ The Pāḷi canon: the three baskets, with their commentaries. Each text is the 
 - 📖 All the root texts: [[mula/Mula-Index|Mūla]] · the canon index [[Texts-Index]]
 
 ## 🪔 Commentaries and handbooks
-- Aṭṭhakathā (commentaries) · Ṭīkā (sub-commentaries)
+- [[atthakatha/Atthakatha-Index|Aṭṭhakathā (commentaries)]] · [[tika/Tika-Index|Ṭīkā (sub-commentaries)]]
 - [[pakarana/Pakarana-Index|Pakaraṇa]]: the Visuddhimagga and other handbooks
 - [[matika/Matika-Index|Mātikā]]: the analytical matrices and glossaries
 

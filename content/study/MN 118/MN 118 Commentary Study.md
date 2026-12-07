@@ -9,7 +9,7 @@ notes: "study/notes/MN 118 Commentary Notes.md"
 created: 2026-11-28
 ---
 
-[[index|Tipitaka]] › [[Study Index|Study]] › [[study/MN 118/MN 118 Study|MN 118]] › MN 118 Commentary › Study
+[[index|Tipitaka]] › [[Study Index|Study]] › [[study/MN 118/MN 118 Study|MN 118]] › [[mn118_att|MN 118 Commentary]] › Study
 
 ![[assets/banners/mn118_atthakatha_banner.jpg]]
 

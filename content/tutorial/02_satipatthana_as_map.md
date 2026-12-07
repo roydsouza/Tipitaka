@@ -82,7 +82,7 @@ The map is not a sequential programme. You do not work through all thirteen cont
 
 ## The commentary on MN 10
 
-Open MN 10 Commentary in a third pane or consult it serially. This is Buddhaghosa's *Papañcasūdanī* — 362 paragraphs, the most detailed canonical treatment of satipaṭṭhāna practice.
+Open [[mn10_att|MN 10 Commentary]] in a third pane or consult it serially. This is Buddhaghosa's *Papañcasūdanī* — 362 paragraphs, the most detailed canonical treatment of satipaṭṭhāna practice.
 
 Three sections are especially valuable for practitioners:
 
@@ -97,7 +97,7 @@ Three sections are especially valuable for practitioners:
 The two suttas are identical through Foundation 3 and most of Foundation 4. DN 22 expands the final contemplation (the Four Noble Truths) with a full treatment of each truth, including the standard definition of the eight path factors under the fourth truth. If you are reading the Four Noble Truths section:
 
 - Use **MN 10** for the compressed, meditative version
-- Use **DN 22** for the doctrinally complete version — and follow the link to DN 22 Commentary for Buddhaghosa's expansion of the truths
+- Use **DN 22** for the doctrinally complete version — and follow the link to [[dn22_att|DN 22 Commentary]] for Buddhaghosa's expansion of the truths
 
 Both suttas link back to the [[four_foundations_of_mindfulness]] mātikā, which lists every vault sutta connected to satipaṭṭhāna.
 

@@ -25,7 +25,7 @@ parallels:
 # Khuddaka Nikāya: Sutta Nipāta
 **Navigation**: [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Sutta Nipāta]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[snp1_7_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[five_precepts|Five Precepts]]
 
 ## SNP1.7: Vasalasutta — *The Outcast*
@@ -44,7 +44,7 @@ parallels:
 *Wandering indiscriminately for almsfood in Sāvatthī, the Buddha approached Bhāradvāja the Fire-Worshiper’s house.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Aggikabhāradvājasuttavaṇṇanā §116
+> - **Commentary (Atthakathā)**: [[snp1_7_att#§116|Aggikabhāradvājasuttavaṇṇanā §116]]
 
 ### Section 2
 
@@ -60,7 +60,7 @@ parallels:
 *Right there, lowlife!”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Aggikabhāradvājasuttavaṇṇanā §116
+> - **Commentary (Atthakathā)**: [[snp1_7_att#§116|Aggikabhāradvājasuttavaṇṇanā §116]]
 
 ### Section 3
 
@@ -80,7 +80,7 @@ parallels:
 *The Buddha said this:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Aggikabhāradvājasuttavaṇṇanā §117
+> - **Commentary (Atthakathā)**: [[snp1_7_att#§117|Aggikabhāradvājasuttavaṇṇanā §117]]
 
 ### Section 4
 
@@ -94,7 +94,7 @@ parallels:
 *know him as a lowlife.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Aggikabhāradvājasuttavaṇṇanā §118
+> - **Commentary (Atthakathā)**: [[snp1_7_att#§118|Aggikabhāradvājasuttavaṇṇanā §118]]
 
 ### Section 5
 
@@ -108,7 +108,7 @@ parallels:
 *know him as a lowlife.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Aggikabhāradvājasuttavaṇṇanā §119
+> - **Commentary (Atthakathā)**: [[snp1_7_att#§119|Aggikabhāradvājasuttavaṇṇanā §119]]
 
 ### Section 6
 
@@ -122,7 +122,7 @@ parallels:
 *know him as a lowlife.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Aggikabhāradvājasuttavaṇṇanā §120
+> - **Commentary (Atthakathā)**: [[snp1_7_att#§120|Aggikabhāradvājasuttavaṇṇanā §120]]
 
 ### Section 7
 
@@ -136,7 +136,7 @@ parallels:
 *know him as a lowlife.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Aggikabhāradvājasuttavaṇṇanā §121
+> - **Commentary (Atthakathā)**: [[snp1_7_att#§121|Aggikabhāradvājasuttavaṇṇanā §121]]
 
 ### Section 8
 
@@ -150,7 +150,7 @@ parallels:
 *know him as a lowlife.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Aggikabhāradvājasuttavaṇṇanā §122
+> - **Commentary (Atthakathā)**: [[snp1_7_att#§122|Aggikabhāradvājasuttavaṇṇanā §122]]
 
 ### Section 9
 
@@ -164,7 +164,7 @@ parallels:
 *know him as a lowlife.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Aggikabhāradvājasuttavaṇṇanā §123
+> - **Commentary (Atthakathā)**: [[snp1_7_att#§123|Aggikabhāradvājasuttavaṇṇanā §123]]
 
 ### Section 10
 
@@ -178,7 +178,7 @@ parallels:
 *know him as a lowlife.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Aggikabhāradvājasuttavaṇṇanā §124
+> - **Commentary (Atthakathā)**: [[snp1_7_att#§124|Aggikabhāradvājasuttavaṇṇanā §124]]
 
 ### Section 11
 
@@ -192,7 +192,7 @@ parallels:
 *know him as a lowlife.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Aggikabhāradvājasuttavaṇṇanā §125
+> - **Commentary (Atthakathā)**: [[snp1_7_att#§125|Aggikabhāradvājasuttavaṇṇanā §125]]
 
 ### Section 12
 
@@ -206,7 +206,7 @@ parallels:
 *know him as a lowlife.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Aggikabhāradvājasuttavaṇṇanā §126
+> - **Commentary (Atthakathā)**: [[snp1_7_att#§126|Aggikabhāradvājasuttavaṇṇanā §126]]
 
 ### Section 13
 
@@ -220,7 +220,7 @@ parallels:
 *know him as a lowlife.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Aggikabhāradvājasuttavaṇṇanā §127
+> - **Commentary (Atthakathā)**: [[snp1_7_att#§127|Aggikabhāradvājasuttavaṇṇanā §127]]
 
 ### Section 14
 
@@ -234,7 +234,7 @@ parallels:
 *know him as a lowlife.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Aggikabhāradvājasuttavaṇṇanā §128
+> - **Commentary (Atthakathā)**: [[snp1_7_att#§128|Aggikabhāradvājasuttavaṇṇanā §128]]
 
 ### Section 15
 
@@ -248,7 +248,7 @@ parallels:
 *know him as a lowlife.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Aggikabhāradvājasuttavaṇṇanā §129
+> - **Commentary (Atthakathā)**: [[snp1_7_att#§129|Aggikabhāradvājasuttavaṇṇanā §129]]
 
 ### Section 16
 
@@ -262,7 +262,7 @@ parallels:
 *know him as a lowlife.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Aggikabhāradvājasuttavaṇṇanā §130
+> - **Commentary (Atthakathā)**: [[snp1_7_att#§130|Aggikabhāradvājasuttavaṇṇanā §130]]
 
 ### Section 17
 
@@ -276,7 +276,7 @@ parallels:
 *know him as a lowlife.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Aggikabhāradvājasuttavaṇṇanā §131
+> - **Commentary (Atthakathā)**: [[snp1_7_att#§131|Aggikabhāradvājasuttavaṇṇanā §131]]
 
 ### Section 18
 
@@ -290,7 +290,7 @@ parallels:
 *know him as a lowlife.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Aggikabhāradvājasuttavaṇṇanā §132
+> - **Commentary (Atthakathā)**: [[snp1_7_att#§132|Aggikabhāradvājasuttavaṇṇanā §132]]
 
 ### Section 19
 
@@ -304,7 +304,7 @@ parallels:
 *know him as a lowlife.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Aggikabhāradvājasuttavaṇṇanā §133
+> - **Commentary (Atthakathā)**: [[snp1_7_att#§133|Aggikabhāradvājasuttavaṇṇanā §133]]
 
 ### Section 20
 
@@ -318,7 +318,7 @@ parallels:
 *know him as a lowlife.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Aggikabhāradvājasuttavaṇṇanā §134
+> - **Commentary (Atthakathā)**: [[snp1_7_att#§134|Aggikabhāradvājasuttavaṇṇanā §134]]
 
 ### Section 21
 
@@ -332,7 +332,7 @@ parallels:
 *know him as a lowlife.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Aggikabhāradvājasuttavaṇṇanā §135
+> - **Commentary (Atthakathā)**: [[snp1_7_att#§135|Aggikabhāradvājasuttavaṇṇanā §135]]
 
 ### Section 22
 
@@ -346,7 +346,7 @@ parallels:
 *know him as a lowlife.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Aggikabhāradvājasuttavaṇṇanā §136
+> - **Commentary (Atthakathā)**: [[snp1_7_att#§136|Aggikabhāradvājasuttavaṇṇanā §136]]
 
 ### Section 23
 
@@ -364,7 +364,7 @@ parallels:
 *I have explained to you.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Aggikabhāradvājasuttavaṇṇanā §137-139
+> - **Commentary (Atthakathā)**: [[snp1_7_att#§137-139|Aggikabhāradvājasuttavaṇṇanā §137-139]]
 
 ### Section 24
 
@@ -378,7 +378,7 @@ parallels:
 *by deeds you’re a brahmin.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Aggikabhāradvājasuttavaṇṇanā §137-139
+> - **Commentary (Atthakathā)**: [[snp1_7_att#§137-139|Aggikabhāradvājasuttavaṇṇanā §137-139]]
 
 ### Section 25
 
@@ -392,7 +392,7 @@ parallels:
 *became renowned as Mātaṅga.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Aggikabhāradvājasuttavaṇṇanā §137-139
+> - **Commentary (Atthakathā)**: [[snp1_7_att#§137-139|Aggikabhāradvājasuttavaṇṇanā §137-139]]
 
 ### Section 26
 
@@ -406,7 +406,7 @@ parallels:
 *came to serve him.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Aggikabhāradvājasuttavaṇṇanā §140-141
+> - **Commentary (Atthakathā)**: [[snp1_7_att#§140-141|Aggikabhāradvājasuttavaṇṇanā §140-141]]
 
 ### Section 27
 
@@ -424,7 +424,7 @@ parallels:
 *from rebirth in the realm of divinity.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Aggikabhāradvājasuttavaṇṇanā §140-141
+> - **Commentary (Atthakathā)**: [[snp1_7_att#§140-141|Aggikabhāradvājasuttavaṇṇanā §140-141]]
 
 ### Section 28
 
@@ -438,7 +438,7 @@ parallels:
 *in the midst of wicked deeds.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Aggikabhāradvājasuttavaṇṇanā §142
+> - **Commentary (Atthakathā)**: [[snp1_7_att#§142|Aggikabhāradvājasuttavaṇṇanā §142]]
 
 ### Section 29
 
@@ -452,7 +452,7 @@ parallels:
 *from blame or bad destiny.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Aggikabhāradvājasuttavaṇṇanā §142
+> - **Commentary (Atthakathā)**: [[snp1_7_att#§142|Aggikabhāradvājasuttavaṇṇanā §142]]
 
 ### Section 30
 
@@ -466,7 +466,7 @@ parallels:
 *by deeds you’re a brahmin.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Aggikabhāradvājasuttavaṇṇanā §142
+> - **Commentary (Atthakathā)**: [[snp1_7_att#§142|Aggikabhāradvājasuttavaṇṇanā §142]]
 
 ### Section 31
 
@@ -479,7 +479,7 @@ parallels:
 *Vasalasuttaṁ sattamaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Aggikabhāradvājasuttavaṇṇanā §142
+> - **Commentary (Atthakathā)**: [[snp1_7_att#§142|Aggikabhāradvājasuttavaṇṇanā §142]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

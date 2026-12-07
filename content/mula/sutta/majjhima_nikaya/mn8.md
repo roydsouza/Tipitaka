@@ -24,7 +24,7 @@ parallels:
 # Majjhima Nikāya: MN 8 — Sallekhasutta
 **Navigation**: [[mula/sutta/majjhima_nikaya/Mula-Majjhima-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/majjhima_nikaya/Mula-Majjhima-Index|Majjhima Nikāya]]
 
-**Related Texts**: Commentary (Atthakathā) | Sub-commentary (Tīkā)
+**Related Texts**: [[mn8_att|Commentary (Atthakathā)]] | [[mn8_tik|Sub-commentary (Tīkā)]]
 
 ---
 
@@ -32,8 +32,8 @@ parallels:
 *Self-Effacement*
 
 > [!info]- Related Commentary & Sub-commentary
-> - **Commentary (Atthakathā)**: Sallekhasuttavaṇṇanā (Commentary)
-> - **Sub-commentary (Ṭīkā)**: Sallekhasuttavaṇṇanāṭīkā (Sub-commentary)
+> - **Commentary (Atthakathā)**: [[mn8_att#8. Sallekhasuttavaṇṇanā|Sallekhasuttavaṇṇanā (Commentary)]]
+> - **Sub-commentary (Ṭīkā)**: [[mn8_tik#8. Sallekhasuttavaṇṇanā|Sallekhasuttavaṇṇanāṭīkā (Sub-commentary)]]
 
 **Evaṁ me sutaṁ—**  
 *So I have heard.*

@@ -23,7 +23,7 @@ parallels:
 # Khuddaka Nikāya: Itivuttaka
 **Navigation**: [[mula/sutta/khuddaka_nikaya/itivuttaka/Mula-Itivuttaka-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/itivuttaka/Mula-Itivuttaka-Index|Itivuttaka]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[iti22_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[four_sublime_states|Four Sublime States]]
 
 ## ITI22: Mettasutta — *The Benefits of Love*
@@ -34,7 +34,7 @@ parallels:
 *This was said by the Buddha, the Perfected One: that is what I heard.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti22_att|Commentary]]
 
 ### Section 2
 
@@ -52,7 +52,7 @@ parallels:
 *As it expanded I was reborn in an empty mansion of divinity.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti22_att|Commentary]]
 
 ### Section 3
 
@@ -66,7 +66,7 @@ parallels:
 *Not to mention regional kingship!*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti22_att|Commentary]]
 
 ### Section 4
 
@@ -86,7 +86,7 @@ parallels:
 *On this it is said:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti22_att|Commentary]]
 
 ### Section 5
 
@@ -100,7 +100,7 @@ parallels:
 *developing a mind of love:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti22_att|Commentary]]
 
 ### Section 6
 
@@ -114,7 +114,7 @@ parallels:
 *in a happy, pleasing world.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti22_att|Commentary]]
 
 ### Section 7
 
@@ -123,7 +123,7 @@ parallels:
 *Dutiyaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti22_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

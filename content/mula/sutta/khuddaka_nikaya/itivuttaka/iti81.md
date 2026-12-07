@@ -23,7 +23,7 @@ parallels:
 # Khuddaka Nikāya: Itivuttaka
 **Navigation**: [[mula/sutta/khuddaka_nikaya/itivuttaka/Mula-Itivuttaka-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/itivuttaka/Mula-Itivuttaka-Index|Itivuttaka]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[iti81_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[noble_eightfold_path|Noble Eightfold Path]]
 
 ## ITI81: Sakkārasutta — *Esteem*
@@ -34,7 +34,7 @@ parallels:
 *This was said by the Buddha, the Perfected One: that is what I heard.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti81_att|Commentary]]
 
 ### Section 2
 
@@ -42,7 +42,7 @@ parallels:
 *“I’ve seen, mendicants, sentient beings whose minds are overcome and overwhelmed by honor. When their body breaks up, after death, they’re reborn in a place of loss, a bad place, the underworld, hell.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti81_att|Commentary]]
 
 ### Section 3
 
@@ -50,7 +50,7 @@ parallels:
 *I’ve seen sentient beings whose minds are overcome and overwhelmed by not being honored. When their body breaks up, after death, they’re reborn in a place of loss, a bad place, the underworld, hell.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti81_att|Commentary]]
 
 ### Section 4
 
@@ -58,7 +58,7 @@ parallels:
 *I’ve seen sentient beings whose minds are overcome and overwhelmed by both honor and by not being honored. When their body breaks up, after death, they’re reborn in a place of loss, a bad place, the underworld, hell.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti81_att|Commentary]]
 
 ### Section 5
 
@@ -68,21 +68,21 @@ parallels:
 *I only say it because I’ve known, seen, and realized it for myself.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti81_att|Commentary]]
 
 ### Section 6
 
 *Diṭṭhā mayā, bhikkhave, sattā sakkārena abhibhūtā, pariyādinnacittā, kāyassa bhedā paraṁ maraṇā apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapannā.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti81_att|Commentary]]
 
 ### Section 7
 
 *Diṭṭhā mayā, bhikkhave, sattā asakkārena abhibhūtā, pariyādinnacittā, kāyassa bhedā paraṁ maraṇā apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapannā.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti81_att|Commentary]]
 
 ### Section 8
 
@@ -93,7 +93,7 @@ parallels:
 *On this it is said:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti81_att|Commentary]]
 
 ### Section 9
 
@@ -107,7 +107,7 @@ parallels:
 *as they abide in the immeasurables.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti81_att|Commentary]]
 
 ### Section 10
 
@@ -121,7 +121,7 @@ parallels:
 *they’re said to be a true person.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti81_att|Commentary]]
 
 ### Section 11
 
@@ -130,7 +130,7 @@ parallels:
 *Dutiyaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti81_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (56 entries, rarest first)

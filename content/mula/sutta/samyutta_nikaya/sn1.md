@@ -19,7 +19,7 @@ tags:
 *Linked Discourses with Devas*
 
 **Navigation**: [[index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/samyutta_nikaya/Mula-Samyutta-Index|Saṃyutta Nikāya]]
-**Related Texts**: Commentary (Atthakathā) | Sub-commentary (Tīkā)
+**Related Texts**: [[sn1_att|Commentary (Atthakathā)]] | [[sn1_tik|Sub-commentary (Tīkā)]]
 
 ---
 ## SN 1.1: 1. Naḷavagga — *1. A Reed*

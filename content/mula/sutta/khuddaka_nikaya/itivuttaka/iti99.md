@@ -25,7 +25,7 @@ parallels:
 # Khuddaka Nikāya: Itivuttaka
 **Navigation**: [[mula/sutta/khuddaka_nikaya/itivuttaka/Mula-Itivuttaka-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/itivuttaka/Mula-Itivuttaka-Index|Itivuttaka]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[iti99_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[noble_eightfold_path|Noble Eightfold Path]]
 
 ## ITI99: Tevijjasutta — *The Three Knowledges*
@@ -36,7 +36,7 @@ parallels:
 *This was said by the Buddha, the Perfected One: that is what I heard.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti99_att|Commentary]]
 
 ### Section 2
 
@@ -44,7 +44,7 @@ parallels:
 *“Mendicants, I define a brahmin in terms of the teaching as one who is master of the three knowledges, not the other who merely repeats what they are told.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti99_att|Commentary]]
 
 ### Section 3
 
@@ -56,7 +56,7 @@ parallels:
 *This is the first knowledge they achieved. Ignorance was banished and knowledge arose; darkness was banished and light arose, as happens for a meditator who is diligent, keen, and resolute.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti99_att|Commentary]]
 
 ### Section 4
 
@@ -66,7 +66,7 @@ parallels:
 *This is the second knowledge they achieved. Ignorance was banished and knowledge arose; darkness was banished and light arose, as happens for a meditator who is diligent, keen, and resolute.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti99_att|Commentary]]
 
 ### Section 5
 
@@ -82,7 +82,7 @@ parallels:
 *On this it is said:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti99_att|Commentary]]
 
 ### Section 6
 
@@ -96,7 +96,7 @@ parallels:
 *is a sage of perfect insight.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti99_att|Commentary]]
 
 ### Section 7
 
@@ -110,7 +110,7 @@ parallels:
 *and not the other <j>who repeats what they are told.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti99_att|Commentary]]
 
 ### Section 8
 
@@ -120,7 +120,7 @@ parallels:
 *Pañcamo vaggo.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti99_att|Commentary]]
 
 ### Section 9
 
@@ -132,7 +132,7 @@ parallels:
 *Tikanipāto niṭṭhito.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[iti99_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

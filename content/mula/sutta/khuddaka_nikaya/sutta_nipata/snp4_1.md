@@ -24,7 +24,7 @@ parallels:
 # Khuddaka Nikāya: Sutta Nipāta
 **Navigation**: [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Sutta Nipāta]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[snp4_1_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[three_marks|Three Marks]] | [[five_aggregates|Five Aggregates]]
 
 ## SNP4.1: Kāmasutta — *Sensual Pleasures*
@@ -41,7 +41,7 @@ parallels:
 *having got what they want.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_1_att|Commentary]]
 
 ### Section 2
 
@@ -55,7 +55,7 @@ parallels:
 *it inflicts them like an arrow strike.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_1_att|Commentary]]
 
 ### Section 3
 
@@ -69,7 +69,7 @@ parallels:
 *transcends attachment to the world.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_1_att|Commentary]]
 
 ### Section 4
 
@@ -83,7 +83,7 @@ parallels:
 *When a man lusts over these,*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_1_att|Commentary]]
 
 ### Section 5
 
@@ -97,7 +97,7 @@ parallels:
 *like water in a leaky boat.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_1_att|Commentary]]
 
 ### Section 6
 
@@ -112,7 +112,7 @@ parallels:
 *Kāmasuttaṁ paṭhamaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_1_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (51 entries, rarest first)

@@ -26,7 +26,7 @@ parallels:
 # Khuddaka Nikāya: Sutta Nipāta
 **Navigation**: [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Sutta Nipāta]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[snp3_7_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[noble_eightfold_path|Noble Eightfold Path]]
 
 ## SNP3.7: Selasutta — *With Sela*
@@ -53,7 +53,7 @@ parallels:
 *It’s good to see such perfected ones.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 2
 
@@ -73,7 +73,7 @@ parallels:
 *“The Saṅgha is large, Keṇiya; there are 1,250 mendicants. And you are devoted to the brahmins.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 3
 
@@ -88,7 +88,7 @@ parallels:
 *“mahā kho, keṇiya, bhikkhusaṅgho aḍḍhateḷasāni bhikkhusatāni; tvañca brāhmaṇesu abhippasanno”ti.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 4
 
@@ -114,7 +114,7 @@ parallels:
 *Meanwhile, Keṇiya set up the pavilion himself.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 5
 
@@ -122,7 +122,7 @@ parallels:
 *Now at that time the brahmin Sela was residing in Āpaṇa. He had mastered the three Vedas, together with their vocabularies and ritual performance, their phonology and word classification, and the testaments as fifth. He knew them word-by-word, and their grammar. He was well versed in cosmology and the marks of a great man. And he was teaching three hundred young students to recite the hymns.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 6
 
@@ -138,7 +138,7 @@ parallels:
 *“Keṇiya, is your son or daughter being married? Or are you setting up a big sacrifice? Or has King Seniya Bimbisāra of Magadha been invited for tomorrow’s meal?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 7
 
@@ -164,7 +164,7 @@ parallels:
 *“I said ‘the awakened one’.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 8
 
@@ -190,7 +190,7 @@ parallels:
 *“But Keṇiya, where is the Blessed One at present, the perfected one, the fully awakened Buddha?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 9
 
@@ -212,7 +212,7 @@ parallels:
 *Wait until I’ve finished speaking.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 10
 
@@ -230,7 +230,7 @@ parallels:
 *whether the private parts were covered in a foreskin, and the largeness of the tongue.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 11
 
@@ -248,7 +248,7 @@ parallels:
 *And he stuck out his tongue and stroked back and forth on his ear holes and nostrils, and covered his entire forehead with his tongue.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 12
 
@@ -268,7 +268,7 @@ parallels:
 *Then Sela extolled the Buddha in his presence with fitting verses:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 13
 
@@ -282,7 +282,7 @@ parallels:
 *with teeth so white; you’re strong.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 14
 
@@ -296,7 +296,7 @@ parallels:
 *are all found on your body.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 15
 
@@ -310,7 +310,7 @@ parallels:
 *you shine like the sun.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 16
 
@@ -324,7 +324,7 @@ parallels:
 *what do you want with the ascetic life?*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 17
 
@@ -338,7 +338,7 @@ parallels:
 *lord of the Black Plum Tree Land.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 18
 
@@ -352,7 +352,7 @@ parallels:
 *as king of kings, lord of mankind!”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 19
 
@@ -368,7 +368,7 @@ parallels:
 *which cannot be rolled back.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 20
 
@@ -384,7 +384,7 @@ parallels:
 *so you say, Gotama.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 21
 
@@ -398,7 +398,7 @@ parallels:
 *of the teaching you rolled forth?”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 22
 
@@ -414,7 +414,7 @@ parallels:
 *keeps it rolling on.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 23
 
@@ -428,7 +428,7 @@ parallels:
 *and so, brahmin, I am a Buddha.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 24
 
@@ -442,7 +442,7 @@ parallels:
 *is hard to find again.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 25
 
@@ -456,7 +456,7 @@ parallels:
 *is hard to find again.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 26
 
@@ -470,7 +470,7 @@ parallels:
 *I rejoice, fearing nothing from any quarter.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 27
 
@@ -484,7 +484,7 @@ parallels:
 *roars like a lion in the jungle.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 28
 
@@ -498,7 +498,7 @@ parallels:
 *even one born in a dark class?*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 29
 
@@ -512,7 +512,7 @@ parallels:
 *the one of such outstanding wisdom.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 30
 
@@ -526,7 +526,7 @@ parallels:
 *the one of such outstanding wisdom.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 31
 
@@ -540,7 +540,7 @@ parallels:
 *in your presence, Blessed One?’”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 32
 
@@ -556,7 +556,7 @@ parallels:
 *for one who trains with diligence.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 33
 
@@ -570,7 +570,7 @@ parallels:
 *Then the Buddha robed up in the morning and, taking his bowl and robe, went to Keṇiya’s hermitage, where he sat on the seat spread out, together with the Saṅgha of mendicants.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 34
 
@@ -582,7 +582,7 @@ parallels:
 *The Buddha expressed his appreciation with these verses:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 35
 
@@ -596,7 +596,7 @@ parallels:
 *the ocean’s the foremost of rivers;*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 36
 
@@ -610,7 +610,7 @@ parallels:
 *the Saṅgha is the foremost.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 37
 
@@ -622,7 +622,7 @@ parallels:
 *And Venerable Sela together with his assembly became perfected.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 38
 
@@ -630,7 +630,7 @@ parallels:
 *Then Sela with his assembly went to see the Buddha. He arranged his robe over one shoulder, raised his cupped palms toward the Buddha, and said:*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 39
 
@@ -644,7 +644,7 @@ parallels:
 *we’ve become tamed in your teaching.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 40
 
@@ -658,7 +658,7 @@ parallels:
 *you’ve crossed over, and you bring humanity across.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 41
 
@@ -672,7 +672,7 @@ parallels:
 *with fear and dread given up.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 ### Section 42
 
@@ -687,7 +687,7 @@ parallels:
 *Selasuttaṁ sattamaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp3_7_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

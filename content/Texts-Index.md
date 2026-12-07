@@ -30,12 +30,12 @@
 
   <div class="db-card vipassana">
     <div>
-      <span class="db-badge vipassana">Aṭṭhakathā & Tīkā</span>
+      <a class="internal-link" href="/atthakatha/Atthakatha-Index"><span class="db-badge vipassana">Aṭṭhakathā & Tīkā</span></a>
       <h3>Traditional Exegesis</h3>
       <p>Classical commentaries and sub-commentaries linked paragraph-by-paragraph to Mūla suttas.</p>
       <ul class="db-link-list">
-        <li>Aṭṭhakathā (Commentaries)</li>
-        <li>Tīkā (Sub-commentaries)</li>
+        <li><a class="internal-link" href="/atthakatha/Atthakatha-Index">Aṭṭhakathā (Commentaries)</a></li>
+        <li><a class="internal-link" href="/tika/Tika-Index">Tīkā (Sub-commentaries)</a></li>
         <li><a class="internal-link" href="/pakarana/Pakarana-Index">Pakaraṇa (Treatises — Visuddhimagga)</a></li>
         <li><a class="internal-link" href="/mula/vinaya/Mula-Vinaya-Index">Vinaya Piṭaka (Monastic Rules)</a></li>
         <li><a class="internal-link" href="/people/People-Index">People (Prosopography)</a> &amp; <a class="internal-link" href="/places/Places-Index">Places (Geography)</a></li>

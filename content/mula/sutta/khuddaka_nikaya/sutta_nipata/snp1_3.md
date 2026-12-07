@@ -26,7 +26,7 @@ parallels:
 # Khuddaka Nikāya: Sutta Nipāta
 **Navigation**: [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Sutta Nipāta]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[snp1_3_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[five_hindrances|Five Hindrances]] | [[three_marks|Three Marks]]
 
 ## SNP 1.3: Khaggavisāṇasutta — *The Rhinoceros Horn*
@@ -43,7 +43,7 @@ parallels:
 *live alone like a horned rhino.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §35
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§35|Khaggavisāṇasuttavaṇṇanā §35]]
 
 ### Verse 2
 
@@ -57,7 +57,7 @@ parallels:
 *live alone like a horned rhino.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §36
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§36|Khaggavisāṇasuttavaṇṇanā §36]]
 
 ### Verse 3
 
@@ -71,7 +71,7 @@ parallels:
 *live alone like a horned rhino.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §37
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§37|Khaggavisāṇasuttavaṇṇanā §37]]
 
 ### Verse 4
 
@@ -85,7 +85,7 @@ parallels:
 *live alone like a horned rhino.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §38
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§38|Khaggavisāṇasuttavaṇṇanā §38]]
 
 ### Verse 5
 
@@ -99,7 +99,7 @@ parallels:
 *live alone like a horned rhino.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §39
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§39|Khaggavisāṇasuttavaṇṇanā §39]]
 
 ### Verse 6
 
@@ -113,7 +113,7 @@ parallels:
 *live alone like a horned rhino.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §40
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§40|Khaggavisāṇasuttavaṇṇanā §40]]
 
 ### Verse 7
 
@@ -127,7 +127,7 @@ parallels:
 *live alone like a horned rhino.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §41
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§41|Khaggavisāṇasuttavaṇṇanā §41]]
 
 ### Verse 8
 
@@ -141,7 +141,7 @@ parallels:
 *live alone like a horned rhino.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §42
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§42|Khaggavisāṇasuttavaṇṇanā §42]]
 
 ### Verse 9
 
@@ -155,7 +155,7 @@ parallels:
 *live alone like a horned rhino.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §43
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§43|Khaggavisāṇasuttavaṇṇanā §43]]
 
 ### Verse 10
 
@@ -169,7 +169,7 @@ parallels:
 *live alone like a horned rhino.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §44
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§44|Khaggavisāṇasuttavaṇṇanā §44]]
 
 ### Verse 11
 
@@ -183,7 +183,7 @@ parallels:
 *wander with them, joyful and mindful.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §45-46
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§45-46|Khaggavisāṇasuttavaṇṇanā §45-46]]
 
 ### Verse 12
 
@@ -197,7 +197,7 @@ parallels:
 *wander alone like a tusker in the wilds.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §45-46
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§45-46|Khaggavisāṇasuttavaṇṇanā §45-46]]
 
 ### Verse 13
 
@@ -211,7 +211,7 @@ parallels:
 *live alone like a horned rhino.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §47
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§47|Khaggavisāṇasuttavaṇṇanā §47]]
 
 ### Verse 14
 
@@ -225,7 +225,7 @@ parallels:
 *live alone like a horned rhino.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §48
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§48|Khaggavisāṇasuttavaṇṇanā §48]]
 
 ### Verse 15
 
@@ -239,7 +239,7 @@ parallels:
 *live alone like a horned rhino.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §49
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§49|Khaggavisāṇasuttavaṇṇanā §49]]
 
 ### Verse 16
 
@@ -253,7 +253,7 @@ parallels:
 *live alone like a horned rhino.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §50
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§50|Khaggavisāṇasuttavaṇṇanā §50]]
 
 ### Verse 17
 
@@ -267,7 +267,7 @@ parallels:
 *live alone like a horned rhino.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §51
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§51|Khaggavisāṇasuttavaṇṇanā §51]]
 
 ### Verse 18
 
@@ -281,7 +281,7 @@ parallels:
 *live alone like a horned rhino.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §52
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§52|Khaggavisāṇasuttavaṇṇanā §52]]
 
 ### Verse 19
 
@@ -295,7 +295,7 @@ parallels:
 *live alone like a horned rhino.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §53
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§53|Khaggavisāṇasuttavaṇṇanā §53]]
 
 ### Verse 20
 
@@ -309,7 +309,7 @@ parallels:
 *live alone like a horned rhino.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §54
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§54|Khaggavisāṇasuttavaṇṇanā §54]]
 
 ### Verse 21
 
@@ -323,7 +323,7 @@ parallels:
 *live alone like a horned rhino.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §55
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§55|Khaggavisāṇasuttavaṇṇanā §55]]
 
 ### Verse 22
 
@@ -337,7 +337,7 @@ parallels:
 *live alone like a horned rhino.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §56
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§56|Khaggavisāṇasuttavaṇṇanā §56]]
 
 ### Verse 23
 
@@ -351,7 +351,7 @@ parallels:
 *live alone like a horned rhino.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §57
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§57|Khaggavisāṇasuttavaṇṇanā §57]]
 
 ### Verse 24
 
@@ -365,7 +365,7 @@ parallels:
 *live alone like a horned rhino.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §58
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§58|Khaggavisāṇasuttavaṇṇanā §58]]
 
 ### Verse 25
 
@@ -379,7 +379,7 @@ parallels:
 *live alone like a horned rhino.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §59
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§59|Khaggavisāṇasuttavaṇṇanā §59]]
 
 ### Verse 26
 
@@ -393,7 +393,7 @@ parallels:
 *live alone like a horned rhino.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §60
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§60|Khaggavisāṇasuttavaṇṇanā §60]]
 
 ### Verse 27
 
@@ -407,7 +407,7 @@ parallels:
 *live alone like a horned rhino.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §61
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§61|Khaggavisāṇasuttavaṇṇanā §61]]
 
 ### Verse 28
 
@@ -421,7 +421,7 @@ parallels:
 *live alone like a horned rhino.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §62
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§62|Khaggavisāṇasuttavaṇṇanā §62]]
 
 ### Verse 29
 
@@ -435,7 +435,7 @@ parallels:
 *live alone like a horned rhino.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §63
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§63|Khaggavisāṇasuttavaṇṇanā §63]]
 
 ### Verse 30
 
@@ -449,7 +449,7 @@ parallels:
 *live alone like a horned rhino.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §64
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§64|Khaggavisāṇasuttavaṇṇanā §64]]
 
 ### Verse 31
 
@@ -463,7 +463,7 @@ parallels:
 *live alone like a horned rhino.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §65
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§65|Khaggavisāṇasuttavaṇṇanā §65]]
 
 ### Verse 32
 
@@ -477,7 +477,7 @@ parallels:
 *live alone like a horned rhino.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §66
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§66|Khaggavisāṇasuttavaṇṇanā §66]]
 
 ### Verse 33
 
@@ -491,7 +491,7 @@ parallels:
 *live alone like a horned rhino.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §67
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§67|Khaggavisāṇasuttavaṇṇanā §67]]
 
 ### Verse 34
 
@@ -505,7 +505,7 @@ parallels:
 *live alone like a horned rhino.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §68
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§68|Khaggavisāṇasuttavaṇṇanā §68]]
 
 ### Verse 35
 
@@ -519,7 +519,7 @@ parallels:
 *live alone like a horned rhino.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §69
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§69|Khaggavisāṇasuttavaṇṇanā §69]]
 
 ### Verse 36
 
@@ -533,7 +533,7 @@ parallels:
 *live alone like a horned rhino.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §70
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§70|Khaggavisāṇasuttavaṇṇanā §70]]
 
 ### Verse 37
 
@@ -547,7 +547,7 @@ parallels:
 *live alone like a horned rhino.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §71
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§71|Khaggavisāṇasuttavaṇṇanā §71]]
 
 ### Verse 38
 
@@ -561,7 +561,7 @@ parallels:
 *live alone like a horned rhino.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §72
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§72|Khaggavisāṇasuttavaṇṇanā §72]]
 
 ### Verse 39
 
@@ -575,7 +575,7 @@ parallels:
 *live alone like a horned rhino.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §73
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§73|Khaggavisāṇasuttavaṇṇanā §73]]
 
 ### Verse 40
 
@@ -589,7 +589,7 @@ parallels:
 *live alone like a horned rhino.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §74
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§74|Khaggavisāṇasuttavaṇṇanā §74]]
 
 ### Verse 41
 
@@ -604,7 +604,7 @@ parallels:
 *Khaggavisāṇasuttaṁ tatiyaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Khaggavisāṇasuttavaṇṇanā §75
+> - **Commentary (Atthakathā)**: [[snp1_3_att#§75|Khaggavisāṇasuttavaṇṇanā §75]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

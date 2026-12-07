@@ -24,7 +24,7 @@ parallels:
 # Khuddaka Nikāya: Sutta Nipāta
 **Navigation**: [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Sutta Nipāta]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[snp5_4_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[four_noble_truths|Four Noble Truths]] | [[dependent_origination|Dependent Origination]]
 
 ## SNP5.4: Puṇṇakamāṇavapucchā — *The Questions of Puṇṇaka*
@@ -47,7 +47,7 @@ parallels:
 *I ask you, Blessed One; please tell me this.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_4_att|Commentary]]
 
 ### Section 2
 
@@ -65,7 +65,7 @@ parallels:
 *longing for this place.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_4_att|Commentary]]
 
 ### Section 3
 
@@ -85,7 +85,7 @@ parallels:
 *I ask you, Blessed One; please tell me this.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_4_att|Commentary]]
 
 ### Section 4
 
@@ -101,7 +101,7 @@ parallels:
 *they’ve not crossed over rebirth and old age, <j>I declare.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_4_att|Commentary]]
 
 ### Section 5
 
@@ -119,7 +119,7 @@ parallels:
 *I ask you, Blessed One; please tell me this.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_4_att|Commentary]]
 
 ### Section 6
 
@@ -136,7 +136,7 @@ parallels:
 *Puṇṇakamāṇavapucchā tatiyā.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp5_4_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)

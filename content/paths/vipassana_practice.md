@@ -51,7 +51,7 @@ Establishing the right mental orientation and methods for guarding the mind agai
 
 *   **[[mn2|MN 2: Sabbāsavasutta]]**  
     *Practice Focus*: The seven methods for abandoning the taints (*āsavas*): seeing, restraining, using, enduring, avoiding, removing, and developing. Helps the practitioner build a comprehensive strategy for mental purity.  
-    *Commentaries*: Commentary · Sub-commentary
+    *Commentaries*: [[mn2_att|Commentary]] · [[mn2_tik|Sub-commentary]]
 
 ---
 
@@ -60,7 +60,7 @@ Contemplating the experience of the six senses to dismantle the illusion of a pe
 
 *   **[[mn148|MN 148: Chachakkasutta]]**  
     *Practice Focus*: The "Six Sets of Six." A highly analytical discourse tracking the path of sense experience: eye, forms, eye-consciousness, eye-contact, feeling, and craving. Contemplating all 36 factors as impermanent, suffering, and not-self.  
-    *Commentaries*: Commentary · Sub-commentary
+    *Commentaries*: [[mn148_att|Commentary]] · [[mn148_tik|Sub-commentary]]
 
 ---
 
@@ -72,7 +72,7 @@ Contemplating feeling (*vedanā*) to break the chain of dependent origination be
     *   **SN 36.6 (Sallatthasutta)**: Explains the difference between the physical dart of pain and the mental dart of reaction, urging the practitioner to feel pain without suffering.
     *   **SN 36.11 (Rahogatasutta)**: Describes the progressive quietude and cessation of feelings through the jhānas and formless attainments.
     *   **SN 36.21 (Sīvakasutta)**: Explains that not all experiences are the result of past kamma, dismantling fatalism.  
-    *Commentaries*: Commentary · Sub-commentary
+    *Commentaries*: [[sn36_att|Commentary]] · [[sn36_tik|Sub-commentary]]
 
 ---
 
@@ -81,10 +81,10 @@ Contemplating the body not as a solid entity, but as a temporary assembly of mat
 
 *   **[[mn28|MN 28: Mahāhatthipadopamasutta]]**  
     *Practice Focus*: The four elements (earth, water, fire, wind). Sāriputta describes how the external elements change and decay, prompting the practitioner to contemplate the internal elements as impermanent, not-self, and free from clinging.  
-    *Commentaries*: Commentary · Sub-commentary
+    *Commentaries*: [[mn28_att|Commentary]] · [[mn28_tik|Sub-commentary]]
 *   **[[mn140|MN 140: Dhātuvibhaṅgasutta]]**  
     *Practice Focus*: The six elements (adding space and consciousness). The Buddha instructs Pukkusāti on element analysis, resolving into equanimity and the realization of final peace.  
-    *Commentaries*: Commentary · Sub-commentary
+    *Commentaries*: [[mn140_att|Commentary]] · [[mn140_tik|Sub-commentary]]
 
 ---
 

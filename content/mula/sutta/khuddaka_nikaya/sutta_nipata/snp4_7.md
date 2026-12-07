@@ -23,7 +23,7 @@ parallels:
 # Khuddaka Nikāya: Sutta Nipāta
 **Navigation**: [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Pali Canon Vault]] / [[mula/Mula-Index|Mūla]] / [[mula/sutta/Mula-Sutta-Index|Sutta]] / [[mula/sutta/khuddaka_nikaya/Mula-Khuddaka-Index|Khuddaka Nikāya]] / [[mula/sutta/khuddaka_nikaya/sutta_nipata/Mula-Sutta-Nipata-Index|Sutta Nipāta]]
 
-**Related Texts**: Commentary (Atthakathā) | (No Ṭīkā available)
+**Related Texts**: [[snp4_7_att|Commentary (Atthakathā)]] | (No Ṭīkā available)
 **Mātikā**: [[three_marks|Three Marks]] | [[five_aggregates|Five Aggregates]]
 
 ## SNP4.7: Tissametteyyasutta — *With Tissametteyya*
@@ -42,7 +42,7 @@ parallels:
 *we shall train in seclusion.”*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_7_att|Commentary]]
 
 ### Section 2
 
@@ -58,7 +58,7 @@ parallels:
 *that is something ignoble in them.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_7_att|Commentary]]
 
 ### Section 3
 
@@ -72,7 +72,7 @@ parallels:
 *in the world they call them a low, ordinary person.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_7_att|Commentary]]
 
 ### Section 4
 
@@ -86,7 +86,7 @@ parallels:
 *to give up sex.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_7_att|Commentary]]
 
 ### Section 5
 
@@ -100,7 +100,7 @@ parallels:
 *that sort is embarrassed.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_7_att|Commentary]]
 
 ### Section 6
 
@@ -114,7 +114,7 @@ parallels:
 *they sink to lies.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_7_att|Commentary]]
 
 ### Section 7
 
@@ -128,7 +128,7 @@ parallels:
 *dragged along by desire like a dullard.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_7_att|Commentary]]
 
 ### Section 8
 
@@ -142,7 +142,7 @@ parallels:
 *and would not resort to sex.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_7_att|Commentary]]
 
 ### Section 9
 
@@ -156,7 +156,7 @@ parallels:
 *has truly drawn near to extinguishment.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_7_att|Commentary]]
 
 ### Section 10
 
@@ -171,7 +171,7 @@ parallels:
 *Tissametteyyasuttaṁ sattamaṁ.*
 
 > [!info]- Related Commentary
-> - **Commentary (Atthakathā)**: Commentary
+> - **Commentary (Atthakathā)**: [[snp4_7_att|Commentary]]
 
 <!-- pali-nlp:vocab-start -->
 > [!NOTE]- Vocabulary (60 entries, rarest first)
