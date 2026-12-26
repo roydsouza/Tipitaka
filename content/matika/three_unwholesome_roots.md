@@ -27,7 +27,7 @@ Also known as the Three Poisons or Fires that drive the cycle of existence.
 
 ## Canonical References
 * ⚠️ ~~[[mn118|MN 118: Ānāpānasati Sutta]] (insight meditation is practiced to eradicate these roots by seeing things as they really are)~~
-  **UNVERIFIED ASSOCIATION — struck 2026-08-24.** MN 118 contains no three-root list presentation. It is retained here as a **thematic** pointer only and **must not be read as a canonical presentation of this list.** → [[matika/MN 118 Citation Role Audit]]
+  **UNVERIFIED ASSOCIATION — struck 2026-08-24.** MN 118 contains no three-root list presentation. It is retained here as a **thematic** pointer only and **must not be read as a canonical presentation of this list.** → MN 118 Citation Role Audit
 * [[dhp_17_kodhavagga|Dhp Ch. 17: Kodhavagga (Anger)]] — v. 254: "rāgañca dosañca pahāya mohaṁ" explicitly lists abandoning greed, hate, and delusion as the mark of the one who has crossed the flood; the chapter traces all moral failures to anger (dosa) as the entry point to the three roots
 * [[dhp_24_tanhavagga|Dhp Ch. 24: Taṇhāvagga (Craving)]] — devoted to taṇhā (lobha root) as the fuel of saṃsāra; v. 338-339 compare craving to a tree regrown from an uncut root; v. 356 connects craving, intoxication, and clinging across all three roots
 * [[mn19|MN 19: Dvedhāvitakkasutta]] — describes how the Bodhisatta divided his thoughts into two categories: unwholesome thoughts (sensual desire, ill-will, and harmfulness) which stem from the three unwholesome roots, and wholesome thoughts, showing how to abandon the unwholesome and cultivate the wholesome.

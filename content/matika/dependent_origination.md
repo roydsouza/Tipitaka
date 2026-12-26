@@ -43,7 +43,7 @@ category: list_note
 ## Canonical References
 * [[dn15|DN 15: Mahānidāna Sutta]] (The locus classicus for the detailed analysis and mutual conditioning of name-and-form and consciousness)
 * ⚠️ ~~[[mn118|MN 118: Ānāpānasati Sutta]] (referenced implicitly in the section on contemplation of feeling and mind, and commentarial discussions on the cessation of suffering)~~
-  **UNVERIFIED ASSOCIATION — struck 2026-08-24.** MN 118 contains no twelve-link presentation. It is retained here as a **thematic** pointer only and **must not be read as a canonical presentation of this list.** → [[matika/MN 118 Citation Role Audit]]
+  **UNVERIFIED ASSOCIATION — struck 2026-08-24.** MN 118 contains no twelve-link presentation. It is retained here as a **thematic** pointer only and **must not be read as a canonical presentation of this list.** → MN 118 Citation Role Audit
 * [[mn43|MN 43: Mahāvedallasutta]] — avijjā and taṇhā identified as the two bonds (saṃyojana) that keep beings roaming in saṃsāra; cessation of avijjā and taṇhā leads to liberation; the sutta's discussion of feeling and consciousness touches the central links of the chain
 * [[dhp_24_tanhavagga|Dhp Ch. 24: Taṇhāvagga (Craving)]] — the entire chapter is a poetic treatment of taṇhā (link 7 in the chain) as the engine of continued existence; v. 338-339 use the tree-root simile to show why craving must be uprooted entirely, not merely cut back
 * [[sn35|SN 35: Saḷāyatanasaṃyutta]] — the six sense bases (saḷāyatana = link 4) are the pivot of the chain; SN 35 consistently shows how contact (phassa = link 5) and feeling (vedanā = link 6) arising through the āyatanā drive taṇhā; the Fire Sermon (sn35.28) teaches dispassion toward the burning āyatanā as the way to break the chain

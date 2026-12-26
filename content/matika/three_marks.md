@@ -74,7 +74,7 @@ Full register in **[Canonical References](#canonical-references)** below. Two ar
 - **SN 22.59 · Anattalakkhaṇa Sutta** — the canonical locus for all three applied together, worked through each of the [[matika/five_aggregates|five aggregates]] in turn. **This is the discourse to read**, not a summary of it.
 - **Dhp 277–279** — the scope split quoted above.
 
-> [!NOTE] ✅ **Verified independently 2026-08-24** — [[matika/Sutta Citation Verification]]. Dhp 277–279 confirmed at source, **and the scope split confirmed as explicit in the passage**: *saṅkhārā* for the first two, *dhammā* for the third. **`Tilakkhaṇa` independently confirmed as commentarial packaging, not the title of the canonical passage.** Individual numbering elsewhere on this page remains provisional.
+> [!NOTE] ✅ **Verified independently 2026-08-24** — Sutta Citation Verification. Dhp 277–279 confirmed at source, **and the scope split confirmed as explicit in the passage**: *saṅkhārā* for the first two, *dhammā* for the third. **`Tilakkhaṇa` independently confirmed as commentarial packaging, not the title of the canonical passage.** Individual numbering elsewhere on this page remains provisional.
 
 ## Related Lists
 * Related: [[matika/four_noble_truths|Four Noble Truths]] — the truth of dukkha and the mark of dukkha are the same observation in two settings. *(Stated without a causal claim: the suttas present dukkha as following from impermanence — what changes cannot be leaned on — rather than as **caused by** it.)*
@@ -83,7 +83,7 @@ Full register in **[Canonical References](#canonical-references)** below. Two ar
 ## Canonical References
 
 > [!NOTE] 📚 **These are not all of equal weight — read the labels**
-> **Direct presentations of the three-mark formula:** **Dhp 277–279** (the scope split, verified) and **SN 22.59 *Anattalakkhaṇa*** (all three applied to each aggregate, verified) — [[matika/Sutta Citation Verification]].
+> **Direct presentations of the three-mark formula:** **Dhp 277–279** (the scope split, verified) and **SN 22.59 *Anattalakkhaṇa*** (all three applied to each aggregate, verified) — Sutta Citation Verification.
 > **Supplementary or provisional:** everything else below. **MN 118 in particular supports contemplation of impermanence but does not carry the full three-mark formula** — it is an ancillary reference, not a locus. Section numbering elsewhere in this list is unverified.
 > *(Flagged by Minerva, 2026-08-24: the heading alone implied equal source status.)*
 * [[mn118|MN 118: Ānāpānasati Sutta]] (referenced in the commentary and sub-commentary under insight-meditation on impermanence)

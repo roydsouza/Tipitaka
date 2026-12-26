@@ -81,7 +81,7 @@ The set name is **Ariyo Aṭṭhaṅgiko Maggo**, and each of the three words is
 
 ## Where it appears
 
-**SN 45.8 · *Vibhaṅga* ("Analysis")** — ✅ **verified at source**, enumerating and analysing all eight factors ([[matika/Sutta Citation Verification]]).
+**SN 45.8 · *Vibhaṅga* ("Analysis")** — ✅ **verified at source**, enumerating and analysing all eight factors (Sutta Citation Verification).
 
 The path is also the **fourth** of the [[matika/four_noble_truths|Four Noble Truths]] — *dukkhanirodhagāminī paṭipadā*, "the way going to the cessation of dukkha". That page's word-by-word covers the grammar of the phrase.
 
@@ -92,7 +92,7 @@ The path is also the **fourth** of the [[matika/four_noble_truths|Four Noble Tru
 
 ## Canonical References
 
-> [!NOTE] 📚 **Not all of equal weight.** The **direct presentation** is **SN 45.8 *Vibhaṅga***, verified at source ([[matika/Sutta Citation Verification]]). Everything below is **supplementary or provisional** — thematically related, but not a presentation of the eight-factor list, and section numbering is unverified. *(Same heading issue flagged on [[matika/three_marks]]; see the open MN 118 finding.)*
+> [!NOTE] 📚 **Not all of equal weight.** The **direct presentation** is **SN 45.8 *Vibhaṅga***, verified at source (Sutta Citation Verification). Everything below is **supplementary or provisional** — thematically related, but not a presentation of the eight-factor list, and section numbering is unverified. *(Same heading issue flagged on [[matika/three_marks]]; see the open MN 118 finding.)*
 * [[dn22#4.5.4. The Path|DN 22: Mahāsatipaṭṭhānasutta §4.5.4]] — the fullest canonical exposition of all eight path factors within the dhammānupassanā section on the Four Noble Truths
 * [[mn118|MN 118: Ānāpānasatisutta]] — Right Mindfulness developed via ānāpānasati, which in turn develops the awakening factors and fulfills knowledge and liberation
 * [[an3_100|AN 3.100: Loṇakapallasutta]] — Right Effort and Right Concentration; the sutta shows how the developed (bhāvita) mind — one on the path — transforms the weight of kamma rather than simply experiencing it proportionally

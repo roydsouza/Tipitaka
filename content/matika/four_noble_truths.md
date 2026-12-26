@@ -83,7 +83,7 @@ The full canonical register is in **[Canonical References](#canonical-references
 
 ## Canonical References
 
-> [!NOTE] ✅ **Canonical presentation verified 2026-08-24.** **SN 56.11 (*Dhammacakkappavattana*) confirmed at source** as the full four-truth register, including the path as the fourth — [[matika/Sutta Citation Verification]] (Minerva, with SuttaCentral links).
+> [!NOTE] ✅ **Canonical presentation verified 2026-08-24.** **SN 56.11 (*Dhammacakkappavattana*) confirmed at source** as the full four-truth register, including the path as the fourth — Sutta Citation Verification (Minerva, with SuttaCentral links).
 > ⚠️ **That confirms the *list*, not every reference below.** Individual §-numbers in this section remain provisional, and **MN 118 is still a loose attribution** — the truths appear there only obliquely, under the awakening factors.
 
 * [[dn22#4.5. The Truths|DN 22: Mahāsatipaṭṭhānasutta §4.5]] — the most extensive canonical treatment; §4.5.1–4 covers each truth in full with the Noble Eightfold Path as the fourth

@@ -32,7 +32,7 @@ updated: 2026-08-24
 | **The aggregates** | **pañcakkhandhā** | form, feeling, perception, formations, consciousness — **of every kind** |
 | **The clinging-aggregates** | **pañcupādānakkhandhā** | *those same five* **in so far as they are objects of clinging** |
 
-The page's frontmatter says `Pañcupādānakkhandhā`; its heading and list items say the plain *khandhas*. **Those are different lists**, and **SN 22.48 (*Khandha*) distinguishes them explicitly** — this is the sutta's own distinction, not an inference of ours ✅ *(verified — [[matika/Sutta Citation Verification]])*.
+The page's frontmatter says `Pañcupādānakkhandhā`; its heading and list items say the plain *khandhas*. **Those are different lists**, and **SN 22.48 (*Khandha*) distinguishes them explicitly** — this is the sutta's own distinction, not an inference of ours ✅ *(verified — Sutta Citation Verification)*.
 
 > [!IMPORTANT] 🔑 **The relationship, stated precisely**
 > **Every clinging-aggregate is an aggregate. Not every aggregate is a clinging-aggregate.** The narrower set is the five *in so far as they are* **with taints and subject to grasping**.
@@ -76,7 +76,7 @@ The page's frontmatter says `Pañcupādānakkhandhā`; its heading and list item
 **SN 22.48 · *Khandha*** — ✅ **verified at source**; gives the five and **distinguishes the aggregates from the clinging-aggregates**.
 **SN 22.59 · *Anattalakkhaṇa*** — ✅ verified; applies all [[matika/three_marks|three marks]] to each aggregate in turn.
 
-> [!NOTE] 📚 **Weight note.** The two above are direct presentations. Everything under *Canonical References* below is **supplementary or provisional** unless labelled otherwise, and section numbering there is unverified. MN 118 is **supplementary** on this page — its four tetrads touch body, feeling, mind and principles but do **not** present the five aggregates → [[matika/MN 118 Citation Role Audit]].
+> [!NOTE] 📚 **Weight note.** The two above are direct presentations. Everything under *Canonical References* below is **supplementary or provisional** unless labelled otherwise, and section numbering there is unverified. MN 118 is **supplementary** on this page — its four tetrads touch body, feeling, mind and principles but do **not** present the five aggregates → MN 118 Citation Role Audit.
 
 ## Abhidhamma Analysis
 

@@ -29,4 +29,4 @@ category: list_note
 
 ## Canonical References
 * ⚠️ ~~[[mn118|MN 118: Ānāpānasati Sutta]] (cultivating mindfulness of breathing develops several perfections, including wisdom, energy, determination, and equanimity)~~
-  **UNVERIFIED ASSOCIATION — struck 2026-08-24.** MN 118 contains no perfection list or mapping. It is retained here as a **thematic** pointer only and **must not be read as a canonical presentation of this list.** → [[matika/MN 118 Citation Role Audit]]
+  **UNVERIFIED ASSOCIATION — struck 2026-08-24.** MN 118 contains no perfection list or mapping. It is retained here as a **thematic** pointer only and **must not be read as a canonical presentation of this list.** → MN 118 Citation Role Audit
